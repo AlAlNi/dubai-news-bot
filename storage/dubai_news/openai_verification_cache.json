@@ -1,82 +1,4 @@
 {
-  "742f66ec68d59abb1e0ff2eb0a9babca40cfba9c4c277ea8346ae76f90c98cdd": {
-    "saved_at": "2026-11-22T22:13:45.814969+00:00",
-    "result": {
-      "id": "chatcmpl-EnA6aAGgQsMjqS8lnHJ97sppY6wuQ",
-      "object": "chat.completion",
-      "created": 1795385624,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Ras Al Khaimah has launched a nationwide delivery service for vehicle number plates across all seven emirates of the UAE.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Motorists can receive their vehicle number plates at a location of their choice without visiting a collection centre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Delivery requests can be made through the Ministry of Interior’s mobile application or the TAMM digital government services platform.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"To receive the delivery, motorists must present their Emirates ID.\",\"supported\":true,\"evidence\":[2,1]},{\"claim\":\"Number plate installation in Ras Al Khaimah remains free of charge.\",\"supported\":true,\"evidence\":[1]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1034,
-        "completion_tokens": 185,
-        "total_tokens": 1219,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
-  "e48049906b154e2481ca268cf39749c57fa017d64a8e106c98e7e4ef61170272": {
-    "saved_at": "2026-11-23T03:20:45.703302+00:00",
-    "result": {
-      "id": "chatcmpl-EnEtftCUTjgvi7f7JyOgxDtgBDisF",
-      "object": "chat.completion",
-      "created": 1795404043,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В ОАЭ школьникам с диабетом разрешили пользоваться телефонами и брать перекусы на экзаменах\",\"supported\":true,\"evidence\":[0,2,3]},{\"claim\":\"Министерство образования ОАЭ утвердило меры для поддержки учеников с диабетом\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Им разрешено использовать глюкометры и мобильные телефоны с датчиками сахара во время экзаменов\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"Им разрешено приносить воду и еду на экзамены\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Если уровень сахара нарушается, время экзамена приостанавливается\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"При необходимости допускается пересдача экзамена\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"В классе ученики могут проверять сахар и пить воду без ограничений\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Учителя должны уважать их приватность и не делать замечаний перед одноклассниками\",\"supported\":true,\"evidence\":[4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1527,
-        "completion_tokens": 267,
-        "total_tokens": 1794,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "63e93ee4045e084bf23fdbda17e0d1a92101a1b6ab3a46b30f134f836b521eee": {
     "saved_at": "2026-11-23T13:49:41.406653+00:00",
     "result": {
@@ -803,6 +725,45 @@
         "prompt_tokens": 1737,
         "completion_tokens": 343,
         "total_tokens": 2080,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_fefa4ad383"
+    }
+  },
+  "6eb032fa3e7cc94993f9275d38fcbecacd87f6f43a8bab3c7d1002541cb99889": {
+    "saved_at": "2026-11-30T04:59:12.586612+00:00",
+    "result": {
+      "id": "chatcmpl-EpnlmykKBczX8H9JZbfulsl8pAqau",
+      "object": "chat.completion",
+      "created": 1796014750,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the Russian post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Free parking will be available in Abu Dhabi, Dubai, and Sharjah during Eid Al Etihad on December 2 and 3.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Free parking will be available at several malls, commercial zones, and streets in Abu Dhabi, Dubai, and Sharjah.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The free parking offer applies only to selected Parkonic-operated parking locations and does not cover all public parking areas.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Motorists are advised to pay attention to road signs and restrictions.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 834,
+        "completion_tokens": 159,
+        "total_tokens": 993,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
