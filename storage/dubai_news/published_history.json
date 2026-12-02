@@ -1,316 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "UAE fuel, diesel prices fall for November 2026",
-      "text": "ABU DHABI, 31st October, 2026 (WAM) -- The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for November 2026.Petrol prices fell by 5.6 percent, while diesel prices declined by 1.04 percent compared with October.The prices were approved under the UAE's monthly fuel pricing mechanism, which is based on global fuel price movements, with changes reflected in the domestic market.The approved prices are as follows:Super “98”: AED4.16 per litre. Special “95”: AED4.04 per litre.E-Plus “91”: AED3.97 per litre. Diesel: AED4.75 per litre.",
-      "url": "https://www.wam.ae/en/article/17i2n96-uae-fuel-prices-for-november-2026-announced",
-      "published_at": "2026-10-31T06:32:11+00:00"
-    },
-    "source_published_at": "2026-10-31T06:32:11+00:00",
-    "source_retrieved_at": "2026-11-01T08:20:44.928813+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "In the UAE, new fuel prices for November 2026 were approved.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The price of petrol fell by 5.6% compared to October 2026.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The price of diesel fell by 1.04% compared to October 2026.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The new prices are: Super 98 - 4.16 AED per litre.",
-          "supported": true,
-          "evidence": [
-            1,
-            2
-          ]
-        },
-        {
-          "claim": "The new prices are: Special 95 - 4.04 AED per litre.",
-          "supported": true,
-          "evidence": [
-            2
-          ]
-        },
-        {
-          "claim": "The new prices are: E-Plus 91 - 3.97 AED per litre.",
-          "supported": true,
-          "evidence": [
-            2
-          ]
-        },
-        {
-          "claim": "The new price for diesel is 4.75 AED per litre.",
-          "supported": true,
-          "evidence": [
-            3
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "UAE fuel, diesel prices fall for November 2026"
-        },
-        {
-          "id": 1,
-          "text": "ABU DHABI, 31st October, 2026 (WAM) -- The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for November 2026.Petrol prices fell by 5.6 percent, while diesel prices declined by 1.04 percent compared with October.The prices were approved under the UAE's monthly fuel pricing mechanism, which is based on global fuel price movements, with changes reflected in the domestic market.The approved prices are as follows:Super “98”: AED4.16 per litre."
-        },
-        {
-          "id": 2,
-          "text": "Special “95”: AED4.04 per litre.E-Plus “91”: AED3.97 per litre."
-        },
-        {
-          "id": 3,
-          "text": "Diesel: AED4.75 per litre."
-        }
-      ],
-      "source_hash": "8cb092889257a635427433e7942d30fe7dd6450fcf1c5068330d31cfef1ed197",
-      "summary_hash": "c58c81bf4776cbf8844d08adc6efcea9ff62e78ad1c3e8bc81a52ddf715add5a",
-      "checked_at": "2026-11-01T08:21:11.731953+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "wam.ae",
-    "title": "UAE fuel, diesel prices fall for November 2026",
-    "summary_ru": "<b>🚗 Цены на бензин и дизель в ОАЭ снизятся в ноябре 2026</b>\n\n💰 В ОАЭ утвердили новые цены на топливо на ноябрь 2026 года. Стоимость бензина упала на 5,6%, дизеля — на 1,04% по сравнению с октябрем.\n\n<b>Новые цены:</b> Супер 98 — 4,16 дирхамов за литр, Специальный 95 — 4,04 дирхамов, E-Plus 91 — 3,97 дирхамов, дизель — 4,75 дирхамов за литр.",
-    "published": "2026-11-01T08:20:55.613949+00:00",
-    "source_urls": [
-      "https://www.wam.ae/en/article/17i2n96-uae-fuel-prices-for-november-2026-announced"
-    ],
-    "lang": "en",
-    "content_hash": "685f23ec980534348fe637096111c9b1",
-    "strict_hash": "685f23ec980534348fe637096111c9b1",
-    "fuzzy_hash": "9d23255d881b517e00271070d81c9a9f",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о снижении цен на топливо в ОАЭ соответствует тематике транспорта и услуг."
-      }
-    },
-    "image_url": "",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-01T08:21:37.877049+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1727
-    },
-    "published_at": "2026-11-01T08:21:37.893686+00:00",
-    "source_url": "https://www.wam.ae/en/article/17i2n96-uae-fuel-prices-for-november-2026-announced",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "Thousands pedal into action as Dubai Ride takes over Sheikh Zayed Road",
-      "text": "Dubai Ride 2026 is under way, with thousands of cyclists taking to the streets as Sheikh Zayed Road swaps cars for bicycles for this year's edition of the popular community event.Held as part of the opening weekend of the Dubai Fitness Challenge 2026, the free event features two routes: a 12km ride along Sheikh Zayed Road and a 4km family-friendly loop through Downtown Dubai..From Azerbaijan to El Salvador: Dubai Ride 2026 brings together families from across the world.Dubai Ride 2026 in pictures: Thousands cycle along Sheikh Zayed Road.Get updated faster and for FREE: Download the Gulf News app now - simply click here..Participants on the routes will pass some of the city's landmarks, including the Museum of the Future, Dubai Water Canal, Burj Khalifa and Dubai Opera..The Roads and Transport Authority (RTA) has announced temporary closures on three major roads from 3am to 9.30am on Sunday, November 1, to facilitate the event. Motorists have been advised to use alternative routes, including Upper Financial Centre Street, Zabeel Palace Street, Al Wasl Road and Al Khail Road.. Dubai Metro is also operating extended hours, from 3am until midnight, to help participants travel to and from the event.Gulf News wants to see your Dubai Ride moments. Whether you're cycling with family, riding with friends or taking part for the first time, share your pictures and videos with us..Dubai Ride 2026: RTA announces designated car parks for cyclists, here’s where to park on Sunday.Dubai Ride 2026: RTA announces extended Metro hours, parking locations.Dubai Ride: Share your photos with Gulf News.Dubai Ride on Sunday: Where to hire a bike, rental prices and when to get your bib",
-      "url": "https://gulfnews.com/uae/dubai/thousands-pedal-into-action-as-dubai-ride-takes-over-sheikh-zayed-road-1.500731318",
-      "published_at": "2026-11-01T02:42:31+00:00"
-    },
-    "source_published_at": "2026-11-01T02:42:31+00:00",
-    "source_retrieved_at": "2026-11-02T03:14:13.161539+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "Dubai Ride 2026 is underway with thousands of cyclists on the streets.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Sheikh Zayed Road is temporarily closed to cars for the event.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The routes include a 12 km ride along Sheikh Zayed Road and a 4 km family loop through Downtown Dubai.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Participants pass landmarks including the Museum of the Future, Dubai Water Canal, Burj Khalifa, and Dubai Opera.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Authorities closed three major roads from 3:00 to 9:30 on November 1.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Dubai Metro operates extended hours from 3:00 to midnight for participants.",
-          "supported": true,
-          "evidence": [
-            3
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Thousands pedal into action as Dubai Ride takes over Sheikh Zayed Road"
-        },
-        {
-          "id": 1,
-          "text": "Dubai Ride 2026 is under way, with thousands of cyclists taking to the streets as Sheikh Zayed Road swaps cars for bicycles for this year's edition of the popular community event.Held as part of the opening weekend of the Dubai Fitness Challenge 2026, the free event features two routes: a 12km ride along Sheikh Zayed Road and a 4km family-friendly loop through Downtown Dubai..From Azerbaijan to El Salvador: Dubai Ride 2026 brings together families from across the world.Dubai Ride 2026 in pictures: Thousands cycle along Sheikh Zayed Road.Get updated faster and for FREE: Download the Gulf News app now - simply click here..Participants on the routes will pass some of the city's landmarks, including the Museum of the Future, Dubai Water Canal, Burj Khalifa and Dubai Opera..The Roads and Transport Authority (RTA) has announced temporary closures on three major roads from 3am to 9.30am on Sunday, November 1, to facilitate the event."
-        },
-        {
-          "id": 2,
-          "text": "Motorists have been advised to use alternative routes, including Upper Financial Centre Street, Zabeel Palace Street, Al Wasl Road and Al Khail Road.."
-        },
-        {
-          "id": 3,
-          "text": "Dubai Metro is also operating extended hours, from 3am until midnight, to help participants travel to and from the event.Gulf News wants to see your Dubai Ride moments."
-        },
-        {
-          "id": 4,
-          "text": "Whether you're cycling with family, riding with friends or taking part for the first time, share your pictures and videos with us..Dubai Ride 2026: RTA announces designated car parks for cyclists, here’s where to park on Sunday.Dubai Ride 2026: RTA announces extended Metro hours, parking locations.Dubai Ride: Share your photos with Gulf News.Dubai Ride on Sunday: Where to hire a bike, rental prices and when to get your bib"
-        }
-      ],
-      "source_hash": "dbb6d99a0d5b16c0b306b5af4c5acac5deea72499ba074ec1a9eb68be61e9345",
-      "summary_hash": "4eb25758860e0c2dd6c5d1624f006a1ec631a98a5907ee4258130c4f2d0b41ee",
-      "checked_at": "2026-11-02T03:14:25.490954+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "gulfnews.com",
-    "title": "Thousands pedal into action as Dubai Ride takes over Sheikh Zayed Road",
-    "summary_ru": "<b>🚴‍♂️ Велопробег Dubai Ride 2026 перекрыл Шейх Зайед Роуд</b>\n\n🚌 В Дубае проходит Dubai Ride 2026: тысячи велосипедистов выехали на улицы, а Шейх Зайед Роуд временно закрыт для автомобилей. Маршруты включают 12 км по главной дороге и 4 км семейный круг по центру города.\n\n📅 Участники проезжают мимо музея будущего, канала Дубай Уотер, Бурдж Халифы и оперы. Власти закрыли три крупных дороги с 3:00 до 9:30 1 ноября, а метро работает с 3:00 до полуночи для удобства участников.",
-    "published": "2026-11-02T03:14:22.123376+00:00",
-    "source_urls": [
-      "https://gulfnews.com/uae/dubai/thousands-pedal-into-action-as-dubai-ride-takes-over-sheikh-zayed-road-1.500731318"
-    ],
-    "lang": "en",
-    "content_hash": "7c1571047b3814673ac52da0a0a971dc",
-    "strict_hash": "7c1571047b3814673ac52da0a0a971dc",
-    "fuzzy_hash": "fbdea9083710b18949dc55f51ea151c3",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 75,
-      "ad_readiness_score": 85,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о массовом велопробеге в Дубае с подробностями маршрутов и организацией транспорта."
-      }
-    },
-    "image_url": "https://media.assettype.com/gulfnews%2F2026-11-01%2Fggl9ary0%2FWhatsApp_Image_2026_11_01_at_07_09_41.jpeg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-11-02T03:14:52.012348+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1728
-    },
-    "published_at": "2026-11-02T03:14:52.029206+00:00",
-    "source_url": "https://gulfnews.com/uae/dubai/thousands-pedal-into-action-as-dubai-ride-takes-over-sheikh-zayed-road-1.500731318",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "Hamdan bin Mohammed announces new initiatives to further enhance competitiveness of Dubai’s tourism sector",
       "text": "DUBAI, 1st November, 2026 (WAM) -- H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, Deputy Prime Minister and Minister of Defence, and Chairman of The Executive Council of Dubai, has announced two new initiatives to further enhance the competitiveness of Dubai’s tourism sector.Aimed at facilitating access for visitors, strengthening visitors’ connection with the city and providing a seamless travel experience, the initiatives support the goals of the Dubai Economic Agenda, D33, to position Dubai among the world’s top three global destinations for business and leisure.The measures include the launch of the world’s first city-led, invitation-only tourism membership programme, and a new option to apply for tourist visas through Visit Dubai, the city’s official tourism website. Both initiatives, which will be implemented during November 2026, have been developed through a collaboration between the General Directorate of Identity and Foreigners Affairs – Dubai (GDRFA Dubai), the Dubai Department of Economy and Tourism (DET) and Digital Dubai under the Shared Digital Channels Initiative, which brings government services together through unified digital platforms.Sheikh Hamdan bin Mohammed bin Rashid said, “Under the wise leadership of His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice President and Prime Minister and Ruler of Dubai, the emirate continues to enhance its appeal as a leading global tourism hub through innovation, outstanding services and memorable experiences.We are committed to positioning Dubai among the world’s top three tourism destinations through initiatives that enrich every stage of the visitor journey and set new standards for hospitality and service excellence. Our goal is to make the city the preferred choice for travellers worldwide and a global benchmark for quality and convenience.”Sheikh Hamdan added, “Tourism is a key pillar of Dubai’s economy. By harnessing technology, fostering innovation and strengthening public-private partnerships, we aim to attract more investment, open up new opportunities and strengthen the sector’s contribution to long-term growth, in line with the Dubai Economic Agenda, D33.”Dubai Access Club, a membership programme for repeat visitors, will provide invited members with exclusive experiences, services and benefits. Designed to encourage repeat visitation, the programme will make returning to Dubai easier and more rewarding.Dubai Access Club will bring together exclusive offers and benefits that enrich the visitor experience and give travellers more reasons to come back to the city. Its launch builds on Dubai’s long-term approach to deepening visitors’ connection with the destination, fostering lasting relationships that encourage recommendations, repeat visits and engagement with the city’s economy and business community.Under the Shared Digital Channels Initiative, more government services, including tourist visa applications, are being integrated into Visit Dubai, the city’s official tourism website. The platform is bringing these services together with the information and tools that support every stage of the visitor journey, from discovering attractions and experiences to booking tickets, exploring events and planning itineraries. Visitors will be able to access the services they need through a single channel, without navigating multiple websites, applications, or entities.As part of this, Visit Dubai will offer applications for single-entry and multiple-entry tourist visas, with plans to introduce further visa categories in the future. GDRFA Dubai remains responsible for assessing visa applications and issuing visas, with further service details to be announced in due course.The initiatives reflect Dubai’s continued efforts to advance its tourism ecosystem, enhance the visitor experience, and further strengthen the city’s global appeal, driving the sector’s growth and its contribution to the goals of the Dubai Economic Agenda, D33.Helal Saeed Almarri, Director-General of the Dubai Department of Economy and Tourism, said, “Guided by the vision of His Highness Sheikh Mohammed bin Rashid Al Maktoum and the directives of H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Dubai continues to focus on creating new opportunities for growth, strengthening its global connectivity and making it easier for people to visit, do business and invest in the city.Tourism plays a critical role in this ambition, generating economic value well beyond the sector itself. These initiatives are about removing barriers, creating greater value for visitors and giving people more reasons to return to Dubai. Equally important is the collaboration between government and the private sector to translate these opportunities into tangible economic impact, supporting businesses, stimulating demand and contributing to the wider objectives of the Dubai Economic Agenda, D33.”Lieutenant General Mohammed Ahmed Al Marri, Director-General of the General Directorate of Identity and Foreigners Affairs – Dubai, said the initiatives launched by Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum reflect Dubai’s vision to provide visitors with an exceptional, seamless experience from the moment they plan their journey until their departure.He said, “At GDRFA Dubai, we work closely with our strategic partners to simplify procedures, improve access to government services and harness advanced digital solutions. Enabling visitors to apply for tourist visas through the Visit Dubai platform is an important step towards integrating services into a single digital journey while maintaining the highest standards of security and efficiency.”He added, “Excellence in government services is measured not only by speed and technology, but also by the ease and confidence visitors experience. Through stronger government integration and public-private partnerships, we aim to deliver a seamless journey that reflects Dubai’s hospitality and innovation, encourages repeat visits and supports the objectives of the Dubai Economic Agenda, D33.Hamad Obaid Al Mansoori, Director-General of Digital Dubai, said, “These initiatives reflect the vision of His Highness Sheikh Mohammed bin Rashid Al Maktoum to build a government that anticipates people’s needs, and the directives of Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum to develop a more integrated and efficient digital government ecosystem. The Shared Digital Channels Initiative brings services together through connected platforms, enabling people to access what they need through a seamless experience, regardless of the entity providing the service.”He added, “Enabling visitors to apply for tourist visas through the Visit Dubai platform, in collaboration with the Dubai Department of Economy and Tourism and GDRFA Dubai, is a practical example of this approach. By harnessing data and AI, we aim to make services more personalised and proactive, enhancing the visitor experience, strengthening Dubai’s global competitiveness and supporting the Dubai Economic Agenda D33 and the emirate’s ambition to rank among the world’s top three tourist destinations.”In February 2025, Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum approved the Shared Digital Channels Initiative, led by Digital Dubai, to establish a more integrated, user-centric model for delivering government services. The initiative brings together public and private sector services across seven unified platforms and harnesses advanced technologies, including artificial intelligence, to personalise services and proactively meet users’ needs, reinforcing Dubai’s global leadership in digital government and innovation.",
       "url": "https://www.wam.ae/en/article/c31bwfa-hamdan-bin-mohammed-announces-new-initiatives",
@@ -18082,6 +17772,220 @@
     },
     "published_at": "2026-12-01T07:25:30.620807+00:00",
     "source_url": "https://www.wam.ae/en/article/c3ilgt6-uae-petrol-diesel-prices-for-december-2026",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "Dubai residents can renew or cancel residency visas through WhatsApp",
+      "text": "Dubai residents will be able to renew or cancel their residency visas through WhatsApp from December 7, as the emirate expands its use of artificial intelligence for government services. An AI-powered service called Salama that allows residents to complete visa procedures without visiting a service centre has been introduced by the emirate's General Directorate of Residency and Foreigners Affairs (GDRFA). Residency permit renewals can take as little as one minute through the service, which is available via the WhatsApp 04 313 9999, Mohammed Al Marri, director general of GDRFA- Dubai , said on Tuesday. “The new service is part of the efforts in Dubai to use digital technology to simplify government procedures and improve the customer experience,” Lt Gen Al Marri said. Customers can also pay transaction fees through WhatsApp using Apple Pay or bank cards. The authority plans to introduce instalment payments through Tabby in the future. Lt Gen Al Marri said the details and privacy of customers using the service would be protected. The service, which will be fully available from December 7, will allow residents to communicate with Salama through WhatsApp and verify their identity using UAE Pass. They can then review their details before applying to renew or cancel their residence permits. Applications can also be made on behalf of spouses, children and other dependants registered under the resident's sponsorship. Applicants need to submit documents including a copy of their passport and a photograph to complete the transaction. “It is a full process journey through WhatsApp. A customer can follow the transaction and receive notification on WhatsApp,” Fatima Al Mazrouei, director of the project management office at GDRFA-Dubai, told The National. “We have a plan in place to expand Salama to include additional transactions and services next year. “Once the customer applies for the service, the system will send the form so the customer can review, fill in and submit it. Payment can also be made through the Salama AI service.” GDRFA-Dubai said its wider use of artificial intelligence had helped to speed up processing some immigration services to as little as 10 seconds, while cutting visits to customer service centres by 70 per cent. Officials also outlined plans to use AI to give travellers arriving in the emirate personalised welcome messages. The initiative, called Dubai Welcomes You, creates greetings based on travellers' interests and personalises them with their names within seconds. The messages will appear on immigration officers' screens when passengers reach passport control, allowing officers to welcome travellers or congratulate them on special occasions in person, the authority said. The initiative reflects Dubai's wider ambition to use AI to improve the visitor experience and make government services more personalised.",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/01/dubai-residents-can-renew-or-cancel-residency-visas-through-whatsapp/",
+      "published_at": "2026-12-01T11:32:48.664000+00:00"
+    },
+    "source_published_at": "2026-12-01T11:32:48.664000+00:00",
+    "source_retrieved_at": "2026-12-02T05:09:52.702901+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "From December 7, Dubai residents can renew or cancel their residency visas through the Salama service on WhatsApp at number 04 313 9999.",
+          "supported": true,
+          "evidence": [
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "claim": "The procedure takes about one minute and does not require visiting a service center.",
+          "supported": true,
+          "evidence": [
+            3,
+            2
+          ]
+        },
+        {
+          "claim": "Identity verification is done using UAE Pass.",
+          "supported": true,
+          "evidence": [
+            8
+          ]
+        },
+        {
+          "claim": "Payment can be made via Apple Pay or bank cards.",
+          "supported": true,
+          "evidence": [
+            5
+          ]
+        },
+        {
+          "claim": "In the future, installment payments through Tabby are planned.",
+          "supported": true,
+          "evidence": [
+            6
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Dubai residents can renew or cancel residency visas through WhatsApp"
+        },
+        {
+          "id": 1,
+          "text": "Dubai residents will be able to renew or cancel their residency visas through WhatsApp from December 7, as the emirate expands its use of artificial intelligence for government services."
+        },
+        {
+          "id": 2,
+          "text": "An AI-powered service called Salama that allows residents to complete visa procedures without visiting a service centre has been introduced by the emirate's General Directorate of Residency and Foreigners Affairs (GDRFA)."
+        },
+        {
+          "id": 3,
+          "text": "Residency permit renewals can take as little as one minute through the service, which is available via the WhatsApp 04 313 9999, Mohammed Al Marri, director general of GDRFA- Dubai , said on Tuesday."
+        },
+        {
+          "id": 4,
+          "text": "“The new service is part of the efforts in Dubai to use digital technology to simplify government procedures and improve the customer experience,” Lt Gen Al Marri said."
+        },
+        {
+          "id": 5,
+          "text": "Customers can also pay transaction fees through WhatsApp using Apple Pay or bank cards."
+        },
+        {
+          "id": 6,
+          "text": "The authority plans to introduce instalment payments through Tabby in the future."
+        },
+        {
+          "id": 7,
+          "text": "Lt Gen Al Marri said the details and privacy of customers using the service would be protected."
+        },
+        {
+          "id": 8,
+          "text": "The service, which will be fully available from December 7, will allow residents to communicate with Salama through WhatsApp and verify their identity using UAE Pass."
+        },
+        {
+          "id": 9,
+          "text": "They can then review their details before applying to renew or cancel their residence permits."
+        },
+        {
+          "id": 10,
+          "text": "Applications can also be made on behalf of spouses, children and other dependants registered under the resident's sponsorship."
+        },
+        {
+          "id": 11,
+          "text": "Applicants need to submit documents including a copy of their passport and a photograph to complete the transaction."
+        },
+        {
+          "id": 12,
+          "text": "“It is a full process journey through WhatsApp."
+        },
+        {
+          "id": 13,
+          "text": "A customer can follow the transaction and receive notification on WhatsApp,” Fatima Al Mazrouei, director of the project management office at GDRFA-Dubai, told The National."
+        },
+        {
+          "id": 14,
+          "text": "“We have a plan in place to expand Salama to include additional transactions and services next year."
+        },
+        {
+          "id": 15,
+          "text": "“Once the customer applies for the service, the system will send the form so the customer can review, fill in and submit it."
+        },
+        {
+          "id": 16,
+          "text": "Payment can also be made through the Salama AI service.” GDRFA-Dubai said its wider use of artificial intelligence had helped to speed up processing some immigration services to as little as 10 seconds, while cutting visits to customer service centres by 70 per cent."
+        },
+        {
+          "id": 17,
+          "text": "Officials also outlined plans to use AI to give travellers arriving in the emirate personalised welcome messages."
+        },
+        {
+          "id": 18,
+          "text": "The initiative, called Dubai Welcomes You, creates greetings based on travellers' interests and personalises them with their names within seconds."
+        },
+        {
+          "id": 19,
+          "text": "The messages will appear on immigration officers' screens when passengers reach passport control, allowing officers to welcome travellers or congratulate them on special occasions in person, the authority said."
+        },
+        {
+          "id": 20,
+          "text": "The initiative reflects Dubai's wider ambition to use AI to improve the visitor experience and make government services more personalised."
+        }
+      ],
+      "source_hash": "316ff281d5f7e087f1018cfd6ea5d8140b04b1964b3fe3f987a3fe8cf64a9751",
+      "summary_hash": "fb85dcfb9debbff3108814a03e66f12238c74ce19bf2475a47bfff6d72ef19c1",
+      "checked_at": "2026-12-02T05:10:03.406848+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "thenationalnews.com",
+    "title": "Dubai residents can renew or cancel residency visas through WhatsApp",
+    "summary_ru": "<b>🚇 В Дубае продление виз теперь доступно через WhatsApp</b>\n\n📅 С 7 декабря жители Дубая смогут продлевать или отменять свои виды на жительство через сервис Salama в WhatsApp по номеру 04 313 9999. Процедура занимает около минуты и не требует посещения сервисного центра.\n\n💳 Для подтверждения личности используется UAE Pass, а оплата возможна через Apple Pay или банковские карты. В будущем планируется добавить оплату в рассрочку через Tabby.",
+    "published": "2026-12-02T05:09:59.701581+00:00",
+    "source_urls": [
+      "https://www.thenationalnews.com/news/uae/2026/12/01/dubai-residents-can-renew-or-cancel-residency-visas-through-whatsapp/"
+    ],
+    "lang": "en",
+    "content_hash": "363c9330642a917a7b3856491e5f3e02",
+    "strict_hash": "363c9330642a917a7b3856491e5f3e02",
+    "fuzzy_hash": "7ebeb351dbb554d1fb14b99ddb7fa994",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 90,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "standard_news"
+    },
+    "content_format": "standard_news",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о запуске услуги продления и отмены виз через WhatsApp в Дубае соответствует тематике транспорта, услуг и технологий."
+      }
+    },
+    "image_url": "",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-02T05:10:30.756530+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1824
+    },
+    "published_at": "2026-12-02T05:10:30.771938+00:00",
+    "source_url": "https://www.thenationalnews.com/news/uae/2026/12/01/dubai-residents-can-renew-or-cancel-residency-visas-through-whatsapp",
     "summary": "",
     "summary_en": "",
     "source_names": [],
