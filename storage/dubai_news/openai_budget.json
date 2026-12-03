@@ -583,7 +583,7 @@
       }
     },
     "2026-12": {
-      "reserved_microusd": 42240,
+      "reserved_microusd": 52800,
       "days": {
         "2026-12-01": {
           "calls": 2,
@@ -598,6 +598,13 @@
           "input_tokens": 3329,
           "output_tokens": 325,
           "estimated_microusd": 1853
+        },
+        "2026-12-03": {
+          "calls": 1,
+          "reserved_microusd": 10560,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "estimated_microusd": 0
         }
       }
     }
