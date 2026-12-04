@@ -1,43 +1,4 @@
 {
-  "902b44be8fde1fb9d7896cd6629b47a5af209e22bb3bbb847d740073bb882dc1": {
-    "saved_at": "2026-11-27T09:15:02.738265+00:00",
-    "result": {
-      "id": "chatcmpl-EomKjXhpqm3sJe0nXTEhiikkoFXaW",
-      "object": "chat.completion",
-      "created": 1795770901,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Власти Дубая объявили о заключении контрактов на развитие Международного аэропорта Аль-Мактум на сумму около AED56,5 млрд.\",\"supported\":true,\"evidence\":[0,2,4,15]},{\"claim\":\"Работы охватят пассажирские терминалы, транспортную инфраструктуру и электроснабжение.\",\"supported\":true,\"evidence\":[2,15]},{\"claim\":\"Общий объем контрактов по проекту достигнет примерно AED80 млрд.\",\"supported\":true,\"evidence\":[13,15]},{\"claim\":\"Строительство ведется на нескольких ключевых объектах, включая терминалы и подземные коммуникации, с участием около 14 тысяч рабочих.\",\"supported\":true,\"evidence\":[13,15]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2418,
-        "completion_tokens": 183,
-        "total_tokens": 2601,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "c2fc18c76bd7a98988810000b8dfa7e1e318cd2492f17a61072b9bc8cddf5163": {
     "saved_at": "2026-11-27T19:14:49.151384+00:00",
     "result": {
@@ -491,6 +452,45 @@
         "prompt_tokens": 1130,
         "completion_tokens": 182,
         "total_tokens": 1312,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
+    }
+  },
+  "3e283e2388fbcf6cd47d39fa2fe584643fd7174ab203bbb7dd4393b05b4c6a3e": {
+    "saved_at": "2026-12-04T15:30:01.452593+00:00",
+    "result": {
+      "id": "chatcmpl-ErPWQVOfoYJWD7LeMkcbjMbmSq5aJ",
+      "object": "chat.completion",
+      "created": 1796398198,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"DEWA полностью перевела услуги на ИИ за пять месяцев\",\"supported\":true,\"evidence\":[0,1,4]},{\"claim\":\"Власти Дубая объявили о полной трансформации 21 услуги Dubai Electricity and Water Authority (DEWA) в агентские сервисы на базе искусственного интеллекта за менее чем пять месяцев\",\"supported\":true,\"evidence\":[1,4]},{\"claim\":\"Это значительно превышает правительственную цель — 50% за два года\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"ИИ помогает ускорить обработку заявок, проверку документов и анализ данных, снижая участие человека и повышая качество обслуживания\",\"supported\":true,\"evidence\":[11,12]},{\"claim\":\"Время обработки разрешений на инфраструктурные проекты сократилось на 95%, что экономит более 4700 рабочих часов в год\",\"supported\":true,\"evidence\":[12,13]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1590,
+        "completion_tokens": 221,
+        "total_tokens": 1811,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
