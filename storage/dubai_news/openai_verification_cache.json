@@ -1,199 +1,4 @@
 {
-  "2847296828e23b2527001861659004a92c25f820777693c0d5579bc862bb2beb": {
-    "saved_at": "2026-11-25T15:07:11.611366+00:00",
-    "result": {
-      "id": "chatcmpl-Eo8sPxO3whHRPYy1XUkL3LZLC6Z1E",
-      "object": "chat.completion",
-      "created": 1795619229,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai, from February to September 2026, 8,251 transactions were approved under the 'Self-License for Citizens’ Villas' initiative.\",\"supported\":true,\"evidence\":[1,6]},{\"claim\":\"The time to obtain villa building permits was reduced by 37.5%, now taking five working days.\",\"supported\":true,\"evidence\":[1,6]},{\"claim\":\"The initiative allows accredited engineering consulting offices to independently obtain building permits, simplifying and accelerating the process.\",\"supported\":true,\"evidence\":[5,11,13]},{\"claim\":\"After implementing the post-investigation mechanism, 36 violations were detected and corrected.\",\"supported\":true,\"evidence\":[3,7]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1638,
-        "completion_tokens": 168,
-        "total_tokens": 1806,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
-  "bbab26661c946e5b3c53b24b6f78ef72197d785703de49f726cd81a299bb8cea": {
-    "saved_at": "2026-11-25T23:52:22.998897+00:00",
-    "result": {
-      "id": "chatcmpl-EoH4fvdkegtQXKcg5z08lOjesOBor",
-      "object": "chat.completion",
-      "created": 1795650741,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In the UAE, Meta smart glasses with hands-free photo and video recording functions have become available.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The availability of these glasses raises privacy concerns in public places.\",\"supported\":true,\"evidence\":[2,9]},{\"claim\":\"UAE legislation provides for liability for recording without consent, including fines up to 500,000 dirhams and imprisonment.\",\"supported\":true,\"evidence\":[14]},{\"claim\":\"Experts warn about data leakage risks and the need for responsible use of the device.\",\"supported\":true,\"evidence\":[3,4,5,7,15,17,18]},{\"claim\":\"The owner must respect the rights of others and comply with security settings.\",\"supported\":true,\"evidence\":[17,18]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2299,
-        "completion_tokens": 186,
-        "total_tokens": 2485,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
-  "34620e96553b9cc7cf2bfb2a0a20f773065c4f29b7f0e4b13db8a7d44db81cdd": {
-    "saved_at": "2026-11-26T05:52:09.203161+00:00",
-    "result": {
-      "id": "chatcmpl-EoMgpQRUeL6yrRLmra56RpWpvumsL",
-      "object": "chat.completion",
-      "created": 1795672327,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Umm Al Quwain, fines will be introduced for trucks using prohibited roads.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"From December 1, 2026, truck drivers heading to Umm Al Thuoob Industrial Area will be fined 1000 dirhams and receive four black traffic points for using prohibited roads or restricted entrances.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The entrance opposite Exit 103 on Highway 311 is closed to heavy vehicles.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Truck drivers must continue to Exit 110 and take a return route to the industrial area through a designated entrance to the Free Trade Zone.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Signs and cameras have been installed at the closed entrance to monitor compliance.\",\"supported\":true,\"evidence\":[4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1149,
-        "completion_tokens": 204,
-        "total_tokens": 1353,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
-  "9fd26f22f0dacd2d8d6023fc4c10298c43471c2775b9c53413062858f553cbcb": {
-    "saved_at": "2026-11-26T15:58:41.348820+00:00",
-    "result": {
-      "id": "chatcmpl-EoW9nMmFzqc0eQGYPtCUAov2ihnax",
-      "object": "chat.completion",
-      "created": 1795708719,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В международном аэропорту Дубая (DXB) обновили мобильную сеть до 5G+, обеспечив пиковую скорость загрузки более 3 Гбит/с.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Улучшение направлено на повышение скорости интернета и пропускной способности сети в помещениях аэропорта, где большое число пассажиров создает нагрузку на связь.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Обновленная сеть поддержит не только мобильный интернет для пассажиров, но и цифровые операции аэропорта, способствуя внедрению новых технологий.\",\"supported\":true,\"evidence\":[3,4]},{\"claim\":\"Скорость зависит от совместимости устройств и загруженности сети.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1103,
-        "completion_tokens": 195,
-        "total_tokens": 1298,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
-  "17d0ac2ce4e7d34c89515199390bec6c6fb9d26c9858182d986bf1dd924d3f66": {
-    "saved_at": "2026-11-27T00:18:19.588354+00:00",
-    "result": {
-      "id": "chatcmpl-EodxJLKxzGC6phWkEBAsy4XeQrQCV",
-      "object": "chat.completion",
-      "created": 1795738697,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"flydubai увеличивает число рейсов в Бангкок до трёх в день\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"С 27 ноября flydubai запускает третий ежедневный рейс из Дубая в международный аэропорт Дон Мыанг в Бангкоке\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Это решение связано с высоким спросом на перелёты между двумя городами\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"Общее количество рейсов в Таиланд достигнет 35 в неделю, включая 21 рейс в Бангкок и 14 в Краби\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Все рейсы будут отправляться из Терминала 3 аэропорта Дубая\",\"supported\":true,\"evidence\":[10]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1424,
-        "completion_tokens": 209,
-        "total_tokens": 1633,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "902b44be8fde1fb9d7896cd6629b47a5af209e22bb3bbb847d740073bb882dc1": {
     "saved_at": "2026-11-27T09:15:02.738265+00:00",
     "result": {
@@ -660,6 +465,45 @@
       },
       "service_tier": "default",
       "system_fingerprint": "fp_fefa4ad383"
+    }
+  },
+  "144d70038eb2f998f0d21a4458fe0a8e76eefb598c3965f1d3eb6103f5573270": {
+    "saved_at": "2026-12-04T06:32:45.106048+00:00",
+    "result": {
+      "id": "chatcmpl-ErH8VDYDpHrN5YtpV35tGuU76h509",
+      "object": "chat.completion",
+      "created": 1796365963,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In 2026, the number of beneficiaries of Salik's toll fee exemption exceeded 21 thousand people.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The renewal process for toll fee exemption became automatic without requiring submission of additional documents.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The service is available to holders of People of Determination Card and Sanad Card.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Salik notifies customers about renewal and the need to update documents in advance.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Salik improved service accessibility through its website and app supporting W3C Level A accessibility standards, and also via call center.\",\"supported\":true,\"evidence\":[4,5]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1130,
+        "completion_tokens": 182,
+        "total_tokens": 1312,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
     }
   }
 }
