@@ -1,10 +1,12 @@
 name: Dubai News Collector
 
 on:
-  # Validate deployed discovery changes through the normal budget-limited pipeline.
+  # Process fresh digests as soon as they arrive, using the normal budget-limited pipeline.
   push:
     branches: [main]
-    paths: ['src/openai_news_search.py']
+    paths:
+      - 'src/openai_news_search.py'
+      - 'config/news_discovery.json'
   # Расписание - каждый час
   schedule:
     - cron: '0 * * * *'
