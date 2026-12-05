@@ -156,6 +156,11 @@ def save_photo(url, path):
 def printable(value):
     return " ".join(html.unescape(re.sub("<[^>]+>","",value)).split())
 
+RELATIVE_DATE = re.compile(
+    r"\b(?:сегодня(?:шн\w*)?|вчера(?:шн\w*)?|завтра(?:шн\w*)?|послезавтра|позавчера|"
+    r"на\s+этой\s+неделе|в\s+эти\s+выходные|на\s+следующей\s+неделе)\b", re.I
+)
+
 def copy(item):
     parts = (item.get("summary_ru") or "").splitlines()
     title = re.sub(r"^[\W_]+","",printable(next((p for p in parts if printable(p)),"")))
@@ -168,6 +173,9 @@ def copy(item):
         if 18 <= len(sentence) <= 88 and sentence.endswith((".", "!", "?")):
             deck = sentence
             break
+    # Stories are seen after the publication day, so date-relative copy can mislead.
+    if RELATIVE_DATE.search(title) or RELATIVE_DATE.search(deck):
+        raise ValueError("Story needs self-contained dates")
     topic = "Город"
     for pattern, label in [(r"дорог|метро|объезд|парков|транспорт|движен","Транспорт"),
                            (r"фестив|выстав|музе|концерт|шоу","События"),
@@ -214,9 +222,10 @@ def run(mode):
         photo, card = Path(scratch)/"photo", Path(scratch)/"story.jpg"
         for item in options:
             try:
+                story_copy = copy(item)
                 if not save_photo(photo_url(item),photo):
                     continue
-                render(photo,*copy(item),card)
+                render(photo,*story_copy,card)
             except (OSError, ValueError, Image.DecompressionBombError, requests.RequestException):
                 continue
             msg = item["publication"]["message_id"]
