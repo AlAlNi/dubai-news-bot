@@ -206,7 +206,27 @@ def _mark_dedupe_status(
     registry[dedupe_key] = payload
     _save_dedupe_registry(registry)
 
-def send_telegram_message(text: str, image_url: str = None, retry_without_image: bool = True):
+NEWS_HEADLINE_EMOJI_ID = "5434144690511290129"
+_LEADING_HEADLINE_EMOJI = re.compile(
+    r"^<(?:b|strong)>[ \t]*(?:[\U0001F1E6-\U0001FAFF\u2300-\u27FF]"
+    r"[\ufe0e\ufe0f]*(?:\u200d[\U0001F1E6-\U0001FAFF\u2300-\u27FF][\ufe0e\ufe0f]*)*[ \t]+)?"
+)
+
+
+def with_animated_headline(text: str) -> str:
+    """Use one custom emoji in the bold title, leaving the body and links alone."""
+    if re.match(r"^<(b|strong)>\s*<tg-emoji\b", text):
+        return text
+    opening = _LEADING_HEADLINE_EMOJI.match(text)
+    if not opening:
+        return text
+    tag_end = text.index(">") + 1
+    badge = f'<tg-emoji emoji-id="{NEWS_HEADLINE_EMOJI_ID}">📰</tg-emoji> '
+    return text[:tag_end] + badge + text[opening.end():]
+
+
+def send_telegram_message(text: str, image_url: str = None, retry_without_image: bool = True,
+                          *, use_animated_headline: bool = True):
     """
     Отправляет сообщение в Telegram.
     Если с фото возникает ошибка, автоматически пробует отправить без фото.
@@ -219,12 +239,17 @@ def send_telegram_message(text: str, image_url: str = None, retry_without_image:
         "parse_mode": "HTML",
     }
 
+    prepared_text = (with_animated_headline(text)
+                     if use_animated_headline and (TELEGRAM_CHANNEL_ID or "").lower() == "@rudubainews"
+                     else text)
+    added_custom_emoji = prepared_text != text
+
     if image_url:
         payload["photo"] = image_url
-        payload["caption"] = text
+        payload["caption"] = prepared_text
         print(f"📸 Отправка с фото: {image_url}")
     else:
-        payload["text"] = text
+        payload["text"] = prepared_text
         print("📝 Отправка без фото")
 
     print(f"📨 Отправляем в Telegram...")
@@ -236,21 +261,38 @@ def send_telegram_message(text: str, image_url: str = None, retry_without_image:
         
         if resp.status_code == 200:
             result = resp.json()
-            print(f"✅ Успешно опубликовано! Message ID: {result.get('result', {}).get('message_id')}")
+            message = result.get("result", {})
+            entities = message.get("caption_entities" if image_url else "entities") or []
+            animated_headline = added_custom_emoji and any(
+                entity.get("type") == "custom_emoji"
+                and entity.get("custom_emoji_id") == NEWS_HEADLINE_EMOJI_ID
+                for entity in entities
+            )
+            if added_custom_emoji:
+                print("Telegram custom headline emoji: " + ("accepted" if animated_headline else "not returned"))
+            print(f"✅ Успешно опубликовано! Message ID: {message.get('message_id')}")
             return {
                 "success": True,
                 "with_image": bool(image_url),
-                "message_id": result.get('result', {}).get('message_id'),
+                "message_id": message.get("message_id"),
+                "animated_headline": animated_headline,
                 "response": result
             }
         else:
             print(f"❌ Ошибка Telegram API: {resp.status_code}")
             print(f"   Ответ: {resp.text[:200]}")
             
+            # Retry only a definite Telegram rejection, never an uncertain delivery.
+            if added_custom_emoji and resp.status_code == 400:
+                print("Retrying the same post with the original Unicode emoji.")
+                return send_telegram_message(text, image_url, retry_without_image,
+                                             use_animated_headline=False)
+
             # Если фото отклонено Telegram, пробуем отправить пост без фото.
             if image_url and retry_without_image and resp.status_code == 400:
                 print("🔄 Фото отклонено Telegram, пробуем отправить без фото...")
-                return send_telegram_message(text, image_url=None, retry_without_image=False)
+                return send_telegram_message(text, image_url=None, retry_without_image=False,
+                                             use_animated_headline=False)
             
             return {
                 "success": False,
@@ -413,6 +455,7 @@ def handler(event, context):
                     "published_at": datetime.now(timezone.utc).isoformat(),
                     "telegram_channel_id": TELEGRAM_CHANNEL_ID,
                     "message_id": result.get("message_id"),
+                    "animated_headline": result.get("animated_headline", False),
                 }
                 history = add_to_published_history(selected_draft)
                 save_published_history(history)
