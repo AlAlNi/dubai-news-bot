@@ -2,7 +2,7 @@ name: Telegram Stories single approved test
 on:
   push:
     branches: [main]
-    paths: [config/telegram_story_single_test.approved]
+    paths: [config/telegram_story_reconnected_test.approved]
 permissions:
   contents: read
 concurrency:
@@ -20,8 +20,8 @@ jobs:
           persist-credentials: false
       - name: Require the one-time approval marker to be newly added
         run: |
-          git diff-tree --no-commit-id --name-only -r --diff-filter=A HEAD | grep -Fx config/telegram_story_single_test.approved
-          grep -Fx 'ONE TEST: @DubaiNewsHub, news post 1829' config/telegram_story_single_test.approved
+          git diff-tree --no-commit-id --name-only -r --diff-filter=A HEAD | grep -Fx config/telegram_story_reconnected_test.approved
+          grep -Fx 'ONE TEST: @DubaiNewsHub, news post 1829' config/telegram_story_reconnected_test.approved
       - name: Verify story rights and submit only the approved preview
         env:
           STORIES_BOT_TOKEN: ${{ secrets.STORIES_BOT_TOKEN }}
