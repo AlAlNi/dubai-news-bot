@@ -206,7 +206,28 @@ def _mark_dedupe_status(
     registry[dedupe_key] = payload
     _save_dedupe_registry(registry)
 
-NEWS_HEADLINE_EMOJI_ID = "5434144690511290129"
+_DEFAULT_HEADLINE_EMOJI = ("📰", "5434144690511290129")
+_HEADLINE_EMOJI_TOPICS = (
+    (r"метро|трамва|поезд|железнодорож|метрополитен|\brail\b|\bmetro\b", "🚂", "5350497316203668441"),
+    (r"дорог|объезд|парков|движени|пробк|транспорт|такси|перекро|salik|rta", "🚗", "5312322066328853156"),
+    (r"жил[ьё]|квартир|недвижим|ипотек|аренд|застрой|строительств|ejari", "🏠", "5312486108309757006"),
+    (r"gitex|фестивал|выстав|концерт|ярмарк|конференц|мероприяти|шоу|билет", "🎟", "5377624166436445368"),
+    (r"погод|туман|дожд|жар[аые]|температур|ливен|песчан", "⛅️", "5350424168615649565"),
+    (r"кибер|цифров|приложени|искусственн.{0,5} интеллект|нейросет|\bии\b|\bai\b", "💻", "5350554349074391003"),
+    (r"школ|студент|образован|учени|университет|khda", "🎓", "5357419403325481346"),
+    (r"цен[аыуе]|зарплат|налог|бюджет|инвестици|экономик", "💰", "5350452584119279096"),
+    (r"скидк|распродаж|магазин|ритейл|торгов|шопинг", "🛍", "5350699789551935589"),
+    (r"виз[аыуе]|паспорт|резидент|миграц", "🪪", "5418115271267197333"),
+    (r"бизнес|компани|предприним|лицензи", "💼", "5348227245599105972"),
+)
+
+
+def headline_emoji(text: str) -> tuple[str, str]:
+    heading = re.split(r"</(?:b|strong)>|\n", text, maxsplit=1)[0].casefold()
+    for pattern, glyph, emoji_id in _HEADLINE_EMOJI_TOPICS:
+        if re.search(pattern, heading):
+            return glyph, emoji_id
+    return _DEFAULT_HEADLINE_EMOJI
 _LEADING_HEADLINE_EMOJI = re.compile(
     r"^<(?:b|strong)>[ \t]*(?:[\U0001F1E6-\U0001FAFF\u2300-\u27FF]"
     r"[\ufe0e\ufe0f]*(?:\u200d[\U0001F1E6-\U0001FAFF\u2300-\u27FF][\ufe0e\ufe0f]*)*[ \t]+)?"
@@ -215,13 +236,14 @@ _LEADING_HEADLINE_EMOJI = re.compile(
 
 def with_animated_headline(text: str) -> str:
     """Use one custom emoji in the bold title, leaving the body and links alone."""
-    if re.match(r"^<(b|strong)>\s*<tg-emoji\b", text):
-        return text
+    # Existing custom emoji become their text fallback so only the title animates.
+    text = re.sub(r"<tg-emoji\b[^>]*>(.*?)</tg-emoji>", r"\1", text, flags=re.I | re.S)
+    glyph, emoji_id = headline_emoji(text)
+    badge = f'<tg-emoji emoji-id="{emoji_id}">{glyph}</tg-emoji> '
     opening = _LEADING_HEADLINE_EMOJI.match(text)
     if not opening:
-        return text
+        return badge + text
     tag_end = text.index(">") + 1
-    badge = f'<tg-emoji emoji-id="{NEWS_HEADLINE_EMOJI_ID}">📰</tg-emoji> '
     return text[:tag_end] + badge + text[opening.end():]
 
 
@@ -242,7 +264,8 @@ def send_telegram_message(text: str, image_url: str = None, retry_without_image:
     prepared_text = (with_animated_headline(text)
                      if use_animated_headline and (TELEGRAM_CHANNEL_ID or "").lower() == "@rudubainews"
                      else text)
-    added_custom_emoji = prepared_text != text
+    animation_attempt = re.search(r'<tg-emoji emoji-id="(\d+)"', prepared_text) if prepared_text != text else None
+    attempted_emoji_id = animation_attempt.group(1) if animation_attempt else None
 
     if image_url:
         payload["photo"] = image_url
@@ -263,12 +286,12 @@ def send_telegram_message(text: str, image_url: str = None, retry_without_image:
             result = resp.json()
             message = result.get("result", {})
             entities = message.get("caption_entities" if image_url else "entities") or []
-            animated_headline = added_custom_emoji and any(
+            animated_headline = bool(attempted_emoji_id) and any(
                 entity.get("type") == "custom_emoji"
-                and entity.get("custom_emoji_id") == NEWS_HEADLINE_EMOJI_ID
+                and entity.get("custom_emoji_id") == attempted_emoji_id
                 for entity in entities
             )
-            if added_custom_emoji:
+            if attempted_emoji_id:
                 print("Telegram custom headline emoji: " + ("accepted" if animated_headline else "not returned"))
             print(f"✅ Успешно опубликовано! Message ID: {message.get('message_id')}")
             return {
@@ -283,7 +306,7 @@ def send_telegram_message(text: str, image_url: str = None, retry_without_image:
             print(f"   Ответ: {resp.text[:200]}")
             
             # Retry only a definite Telegram rejection, never an uncertain delivery.
-            if added_custom_emoji and resp.status_code == 400:
+            if attempted_emoji_id and resp.status_code == 400:
                 print("Retrying the same post with the original Unicode emoji.")
                 return send_telegram_message(text, image_url, retry_without_image,
                                              use_animated_headline=False)
