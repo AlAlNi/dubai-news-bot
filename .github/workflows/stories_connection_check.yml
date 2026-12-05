@@ -1,0 +1,70 @@
+name: Telegram Stories connection check
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/stories_connection_check.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the dedicated bot and story permission without sending
+        env:
+          STORIES_BOT_TOKEN: ${{ secrets.STORIES_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request, re
+
+          def stop(message):
+              print(message)
+              raise SystemExit(1)
+
+          token = os.environ.get("STORIES_BOT_TOKEN", "")
+          if not token:
+              stop("Blocked: STORIES_BOT_TOKEN is not configured.")
+          if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token):
+              stop("Blocked: token is not in Telegram's expected format.")
+
+          def bot(method, **data):
+              req = urllib.request.Request(
+                  f"https://api.telegram.org/bot{token}/{method}",
+                  data=json.dumps(data).encode(), method="POST",
+                  headers={"Content-Type": "application/json"}
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as response:
+                      body = json.load(response)
+              except urllib.error.HTTPError as error:
+                  stop(f"Telegram rejected {method}: HTTP {error.code}. No publication attempted.")
+              except Exception:
+                  stop(f"Unable to check {method}. No publication attempted.")
+              if not body.get("ok"):
+                  stop(f"Telegram did not confirm {method}. No publication attempted.")
+              return body["result"]
+
+          if str(bot("getMe").get("username", "")).lower() != "secretarymodedubaibot":
+              stop("Blocked: token does not belong to the intended Stories bot.")
+          updates = bot("getUpdates", limit=100, timeout=0, allowed_updates=["business_connection"])
+          connections = [row["business_connection"] for row in updates if "business_connection" in row]
+          matching = [
+              row for row in connections
+              if row.get("user", {}).get("username", "").lower() == "dubainewshub"
+          ]
+          if not matching:
+              stop("Blocked: no current connection event for the expected profile. No publication attempted.")
+          connection = bot("getBusinessConnection", business_connection_id=matching[-1]["id"])
+          if connection.get("user", {}).get("username", "").lower() != "dubainewshub":
+              stop("Blocked: the profile does not match. No publication attempted.")
+          rights = connection.get("rights") or {}
+          if not connection.get("is_enabled") or not rights.get("can_manage_stories"):
+              stop("Blocked: the bot has no active story permission. No publication attempted.")
+          # The selected empty-chat read scope is confirmed in the app; never request message updates.
+          other = {k for k,v in rights.items() if v} - {"can_manage_stories", "can_view_messages"}
+          if other:
+              stop("Blocked: the bot has additional active rights. No publication attempted.")
+          print("Connected: intended bot and profile, story permission verified. No publication attempted.")
+          PY
