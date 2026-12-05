@@ -479,6 +479,7 @@ def handler(event, context):
                     "telegram_channel_id": TELEGRAM_CHANNEL_ID,
                     "message_id": result.get("message_id"),
                     "animated_headline": result.get("animated_headline", False),
+                    "with_image": bool(result.get("with_image")),
                 }
                 history = add_to_published_history(selected_draft)
                 save_published_history(history)
