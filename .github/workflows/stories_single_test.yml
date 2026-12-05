@@ -1,0 +1,115 @@
+name: Telegram Stories single approved test
+on:
+  push:
+    branches: [main]
+    paths: [config/telegram_story_single_test.approved]
+permissions:
+  contents: read
+concurrency:
+  group: telegram-stories-single-test
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Require the one-time approval marker to be newly added
+        run: |
+          git diff-tree --no-commit-id --name-only -r --diff-filter=A HEAD | grep -Fx config/telegram_story_single_test.approved
+          grep -Fx 'ONE TEST: @DubaiNewsHub, news post 1829' config/telegram_story_single_test.approved
+      - name: Verify story rights and submit only the approved preview
+        env:
+          STORIES_BOT_TOKEN: ${{ secrets.STORIES_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import base64, datetime, json, os, re, urllib.error, urllib.request, uuid
+          from pathlib import Path
+
+          def stop(msg):
+              print(msg)
+              raise SystemExit(1)
+
+          if datetime.datetime.now(datetime.timezone.utc) >= datetime.datetime(2026, 12, 5, 20, tzinfo=datetime.timezone.utc):
+              stop("Preview date expired; no story sent.")
+          token = os.environ.get("STORIES_BOT_TOKEN", "")
+          if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token):
+              stop("Stories token missing or invalid. No story sent.")
+
+          def call(method, fields, files=None):
+              if not files:
+                  raw = json.dumps(fields).encode()
+                  content_type = "application/json"
+              else:
+                  boundary = "story" + uuid.uuid4().hex
+                  body = bytearray()
+                  for key, value in fields.items():
+                      header = f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"\r\n\r\n'
+                      body.extend(header.encode() + value.encode() + b"\r\n")
+                  for key, value in files.items():
+                      header = (f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"; '
+                                'filename="story.jpg"\r\nContent-Type: image/jpeg\r\n\r\n')
+                      body.extend(header.encode() + value + b"\r\n")
+                  body.extend(f"--{boundary}--\r\n".encode())
+                  raw = bytes(body)
+                  content_type = f"multipart/form-data; boundary={boundary}"
+              req = urllib.request.Request(
+                  f"https://api.telegram.org/bot{token}/{method}",
+                  data=raw, method="POST", headers={"Content-Type": content_type}
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      data = json.load(response)
+              except urllib.error.HTTPError as error:
+                  try:
+                      description = str(json.load(error).get("description", "")).lower()
+                  except Exception:
+                      description = ""
+                  reason = next((k for k in ("premium", "link", "story", "business", "rights", "permission", "media", "photo", "chat", "forbidden")
+                                 if k in description), "unspecified")
+                  stop(f"Telegram rejected {method} with HTTP {error.code}, class: {reason}. No retries.")
+              except Exception:
+                  stop(f"{method} outcome uncertain. No retries; check Telegram before repeating.")
+              if not data.get("ok"):
+                  stop(f"{method} did not return success. No retries.")
+              return data["result"]
+
+          if str(call("getMe", {}).get("username", "")).lower() != "secretarymodedubaibot":
+              stop("Wrong bot; no story sent.")
+          updates = call("getUpdates", {"limit":100, "timeout":0, "allowed_updates":["business_connection"]})
+          events = [row["business_connection"] for row in updates if "business_connection" in row]
+          matching = [row for row in events if row.get("user", {}).get("username", "").lower() == "dubainewshub"]
+          if not matching:
+              stop(f"No expected connection event ({len(events)} story connection events). No story sent.")
+          connection = call("getBusinessConnection", {"business_connection_id": matching[-1]["id"]})
+          rights = connection.get("rights") or {}
+          if (connection.get("user", {}).get("username", "").lower() != "dubainewshub"
+                  or not connection.get("is_enabled") or not rights.get("can_manage_stories")):
+              stop("Target or Stories permission was not verified. No story sent.")
+          extra = {name for name, enabled in rights.items() if enabled} - {"can_manage_stories", "can_view_messages"}
+          if extra:
+              stop("Extra business permissions are enabled; no story sent.")
+
+          photo = base64.b64decode(Path("assets/story_test_mamzar.jpg.b64").read_bytes(), validate=False)
+          if not photo.startswith(b"\xff\xd8\xff") or not 0 < len(photo) < 10_000_000:
+              stop("The approved JPEG is missing or invalid; no story sent.")
+          url = "https://t.me/rudubainews/1829"
+          area = {"type":{"type":"link","url":url}, "position":{
+              "x_percentage":50, "y_percentage":78.5, "width_percentage":79.6,
+              "height_percentage":4.7, "rotation_angle":0, "corner_radius_percentage":2
+          }}
+          print("Confirmed intended bot, profile and story rights. Sending one approved story.")
+          result = call("postStory", {
+              "business_connection_id": connection["id"], "active_period":"86400",
+              "content":json.dumps({"type":"photo","photo":"attach://card"}),
+              "caption": "В Аль-Мамзаре завтра изменят движение. " + url,
+              "areas":json.dumps([area]), "post_to_chat_page":"false"
+          }, {"card":photo})
+          if not isinstance(result.get("id"), int) or result.get("chat", {}).get("username", "").lower() != "dubainewshub":
+              stop("Telegram response did not verify the destination and Story ID; do not retry.")
+          print(f"Telegram confirmed Story ID {result['id']} for @DubaiNewsHub.")
+          PY
