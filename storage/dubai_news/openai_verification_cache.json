@@ -505,5 +505,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_09d456114b"
     }
+  },
+  "f5e62ac28675ed971e541439a3e919287a84714a9f1a33d9129b9aa2c2781b12": {
+    "saved_at": "2026-12-05T12:52:00.646848+00:00",
+    "result": {
+      "id": "chatcmpl-ErjX38yjV2HKPuuYS0ch5gNmbOaxS",
+      "object": "chat.completion",
+      "created": 1796475117,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае с 5 декабря 2026 года вводится объезд на перекрёстке Al Wasl Road и Al Urouba Street из-за строительных работ.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Водителям рекомендуют заранее планировать маршруты и следовать указателям.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Проект включает строительство 565-метрового туннеля с двумя полосами движения и рассчитан на пропуск 1400 автомобилей в час.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"После завершения работы пропускная способность дороги увеличится до 12 000 автомобилей в час в обе стороны.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1017,
+        "completion_tokens": 180,
+        "total_tokens": 1197,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_09d456114b"
+    }
   }
 }
