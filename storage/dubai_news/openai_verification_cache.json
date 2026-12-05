@@ -1,43 +1,4 @@
 {
-  "7c6f6f612393653c64d02a2afb3c7b9752aa30974a8a1bc7f48cafcd0d8149a9": {
-    "saved_at": "2026-11-28T19:16:27.384157+00:00",
-    "result": {
-      "id": "chatcmpl-EpICGBDgNsPd8jBe3RsVrJVkZqYFp",
-      "object": "chat.completion",
-      "created": 1795893384,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В ОАЭ запущен «Умный паспорт жилья».\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"В Mohammed Bin Rashid Housing Establishment представили цифровой паспорт для домов, который объединяет все данные и документы недвижимости в одном месте.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Паспорт позволяет владельцам получать доступ к информации о проекте, строительстве, эксплуатации и обслуживании жилья.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"Он уже доступен для новых домов в проектах Al Awir и Wadi Al Amardi.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"В будущем планируется внедрение сервисов с искусственным интеллектом для прогнозирования обслуживания и повышения энергоэффективности.\",\"supported\":true,\"evidence\":[3,4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1092,
-        "completion_tokens": 203,
-        "total_tokens": 1295,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "e9f612cf14763b25196d62174b754296f4fa0c8eb2d40760f319aadb22e5ebc3": {
     "saved_at": "2026-11-29T00:54:18.135750+00:00",
     "result": {
@@ -530,6 +491,45 @@
         "prompt_tokens": 1017,
         "completion_tokens": 180,
         "total_tokens": 1197,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_09d456114b"
+    }
+  },
+  "8f027b369b1c1d7811a4f54e2963f49e2473640f999a2faa2f96709f8abc3d6e": {
+    "saved_at": "2026-12-05T21:00:44.770472+00:00",
+    "result": {
+      "id": "chatcmpl-ErrA2IEPbF6Q0DCM1ksGmFwycWPMZ",
+      "object": "chat.completion",
+      "created": 1796504442,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai announced the 11th annual retail events calendar.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The calendar includes 19 festivals and events aimed at developing trade, entertainment, and culture in the city.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The calendar starts with the 32nd Dubai Shopping Festival from 4 December 2026 to 17 January 2027.\",\"supported\":true,\"evidence\":[1,3,4]},{\"claim\":\"The calendar ends with the Eid Al Etihad celebrations from 29 November to 3 December 2027.\",\"supported\":true,\"evidence\":[1,11]},{\"claim\":\"The program also includes esports festivals, cultural holidays, and seasonal sales.\",\"supported\":true,\"evidence\":[7,8,11]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2507,
+        "completion_tokens": 188,
+        "total_tokens": 2695,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
