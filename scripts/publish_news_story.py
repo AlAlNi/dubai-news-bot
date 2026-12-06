@@ -161,6 +161,37 @@ RELATIVE_DATE = re.compile(
     r"на\s+этой\s+неделе|в\s+эти\s+выходные|на\s+следующей\s+неделе)\b", re.I
 )
 
+MONTH_PATTERN = "|".join(MONTH)
+DATE_WINDOW = re.compile(
+    rf"\bс\s+\d{{1,2}}(?:\s+(?:{MONTH_PATTERN}))?\s+(?:по|до)\s+"
+    rf"(?P<day>\d{{1,2}})\s+(?P<month>{MONTH_PATTERN})(?:\s+(?P<year>20\d{{2}}))?\b",
+    re.I,
+)
+
+def window_ends_during_story(card_copy, published, now):
+    # Do not turn a dated guide into a 24-hour recommendation after it ends.
+    # Without a printed year, use the valid calendar date nearest the original post.
+    published = published.astimezone(DUBAI)
+    story_end = now.astimezone(DUBAI) + timedelta(hours=24)
+    for line in card_copy[:2]:
+        for match in DATE_WINDOW.finditer(line):
+            day = int(match["day"])
+            month = MONTH.index(match["month"].lower()) + 1
+            years = ([int(match["year"])] if match["year"] else
+                     range(published.year - 1, published.year + 2))
+            dates = []
+            for year in years:
+                try:
+                    dates.append(datetime(year, month, day, tzinfo=DUBAI))
+                except ValueError:
+                    continue
+            if not dates:
+                return True
+            end = min(dates, key=lambda value: abs(value - published))
+            if end + timedelta(days=1) <= story_end:
+                return True
+    return False
+
 def copy(item):
     parts = (item.get("summary_ru") or "").splitlines()
     title = re.sub(r"^[\W_]+","",printable(next((p for p in parts if printable(p)),"")))
@@ -223,6 +254,9 @@ def run(mode):
         for item in options:
             try:
                 story_copy = copy(item)
+                published = parse(item["publication"]["published_at"])
+                if window_ends_during_story(story_copy, published, now):
+                    continue
                 if not save_photo(photo_url(item),photo):
                     continue
                 render(photo,*story_copy,card)
