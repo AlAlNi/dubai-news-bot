@@ -1,43 +1,4 @@
 {
-  "341e141a517a4ab8767e5cdc5e89d2919831e45b680a403d55ab65fbc5a968e4": {
-    "saved_at": "2026-11-29T08:05:46.181059+00:00",
-    "result": {
-      "id": "chatcmpl-EpUClsUYo2HcFZ9aoLW3NqX5ATAEN",
-      "object": "chat.completion",
-      "created": 1795939543,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"KHDA совместно с правительственными структурами Дубая начала Dubai Cyclist Programme для школьников частных школ.\",\"supported\":true,\"evidence\":[1,2,7]},{\"claim\":\"Программа включает теоретические и практические занятия, направленные на развитие навыков безопасного передвижения на велосипеде.\",\"supported\":true,\"evidence\":[1,18,19]},{\"claim\":\"Программа рассчитана на охват более 250 000 студентов к 2033 году.\",\"supported\":true,\"evidence\":[2,8]},{\"claim\":\"Программа поддерживается RTA, полицией, муниципалитетом и другими ведомствами.\",\"supported\":true,\"evidence\":[2,8,11,15]},{\"claim\":\"Программа способствует формированию культуры устойчивой мобильности и здорового образа жизни среди молодежи.\",\"supported\":true,\"evidence\":[3,7,8,9,16,19,20]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2266,
-        "completion_tokens": 223,
-        "total_tokens": 2489,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "d3e2ed02b38e12d278c91206047caf87142f86fdf4efd1eb9df9aa08f3c7b3fa": {
     "saved_at": "2026-11-29T17:16:44.486483+00:00",
     "result": {
@@ -569,6 +530,45 @@
         "prompt_tokens": 1267,
         "completion_tokens": 210,
         "total_tokens": 1477,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
+    }
+  },
+  "9dddc0e60d71381eb81a301dec4a19fa69b2d13f33a490323fd4910664ca6279": {
+    "saved_at": "2026-12-06T08:50:30.954518+00:00",
+    "result": {
+      "id": "chatcmpl-Es2EuQxv9AdJ1pDbX8rvtM8NiEISB",
+      "object": "chat.completion",
+      "created": 1796547028,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"RTA will present 13 AI initiatives for Dubai transport at GITEX GLOBAL 2026.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The exhibition will be at Dubai Exhibition Centre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The initiatives aim to improve mobility, traffic management, and customer services.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The initiatives include autonomous driving tests with 248 scenarios.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"There is a smart licensing system and digital services for residents and visitors' convenience.\",\"supported\":true,\"evidence\":[7,8]},{\"claim\":\"By the end of 2027, AI will be deployed in 50% of RTA operations.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Dubai Glydways automated transit system will be presented.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Intelligent monitoring of transport and platforms for managing road infrastructure and bus depots will be presented.\",\"supported\":true,\"evidence\":[4,5,10,11,13]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1889,
+        "completion_tokens": 253,
+        "total_tokens": 2142,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
