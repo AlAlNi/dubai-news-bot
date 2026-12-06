@@ -544,5 +544,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_0f260f07ec"
     }
+  },
+  "35d9f30f40cc7f654ab95ac88401cdaa02cc6a2b991166e04eefdfef3e691f96": {
+    "saved_at": "2026-12-06T04:52:42.206189+00:00",
+    "result": {
+      "id": "chatcmpl-EryWmDaQcafO2APqJhGvaukNRvov8",
+      "object": "chat.completion",
+      "created": 1796532760,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Since December 4, 2026, a bus route between Ras Al Khaimah and Global Village in Dubai has been launched.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Trips are available on Fridays, Saturdays, and Sundays.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Departure from Ras Al Khaimah is at 16:00 and return from Global Village is at 23:00.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"The ticket price is 30 dirhams one way, and 60 dirhams round trip.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Booking is possible through the Sayr application.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"The route supports inter-emirate transport connections and helps avoid parking problems.\",\"supported\":true,\"evidence\":[8,11]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1267,
+        "completion_tokens": 210,
+        "total_tokens": 1477,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
+    }
   }
 }
