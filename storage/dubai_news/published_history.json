@@ -1,274 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "Ajman introduces paid parking on three streets from November 7",
-      "text": "Ajman: The Ajman Municipality and Planning Department announced that public parking will be subject to fees on three streets in the emirate, starting Saturday, November 7, 2026. These streets include Sheikh Zayed Street, Al Salam Street, and Al Hajin Street. The initiative is part of its efforts to regulate the public parking system and enhance the efficiency of its use, which will contribute to facilitating traffic flow and improving the quality of life in the emirate. The department explained, through its digital platforms, that the application of fees will include public parking on Sheikh Zayed Street, Al Salam Street, and Al Hajin Street, starting from the specified date, and published explanatory maps of the areas covered by the decision, to identify the locations of parking spaces subject to fees. It added that the decision comes within the framework of the department’s efforts to develop the public parking system, regulate its use, enhance traffic flow, and improve the quality of services provided to the public.",
-      "url": "https://www.emirates247.com/uae/ajman-introduces-paid-parking-on-three-streets-from-november-7/7462",
-      "published_at": "2026-11-04T22:02:00+00:00"
-    },
-    "source_published_at": "2026-11-04T22:02:00+00:00",
-    "source_retrieved_at": "2026-11-05T21:40:14.412791+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All claims in the post are directly supported by the source passages.",
-      "claims": [
-        {
-          "claim": "In Ajman, paid parking will be introduced from November 7.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "From November 7, 2026, paid parking will start on three streets: Sheikh Zayed, Al Salam, and Al Hajin.",
-          "supported": true,
-          "evidence": [
-            1,
-            2,
-            4
-          ]
-        },
-        {
-          "claim": "This decision aims to regulate the public parking system and improve traffic flow in the emirate.",
-          "supported": true,
-          "evidence": [
-            3,
-            5
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Ajman introduces paid parking on three streets from November 7"
-        },
-        {
-          "id": 1,
-          "text": "Ajman: The Ajman Municipality and Planning Department announced that public parking will be subject to fees on three streets in the emirate, starting Saturday, November 7, 2026."
-        },
-        {
-          "id": 2,
-          "text": "These streets include Sheikh Zayed Street, Al Salam Street, and Al Hajin Street."
-        },
-        {
-          "id": 3,
-          "text": "The initiative is part of its efforts to regulate the public parking system and enhance the efficiency of its use, which will contribute to facilitating traffic flow and improving the quality of life in the emirate."
-        },
-        {
-          "id": 4,
-          "text": "The department explained, through its digital platforms, that the application of fees will include public parking on Sheikh Zayed Street, Al Salam Street, and Al Hajin Street, starting from the specified date, and published explanatory maps of the areas covered by the decision, to identify the locations of parking spaces subject to fees."
-        },
-        {
-          "id": 5,
-          "text": "It added that the decision comes within the framework of the department’s efforts to develop the public parking system, regulate its use, enhance traffic flow, and improve the quality of services provided to the public."
-        }
-      ],
-      "source_hash": "a0da63f0088b25ec7a57a370488dc182302c05481067579eb2534a77f5a86863",
-      "summary_hash": "0f6f379ea74618c7cef19f0bd42e8bb9cc43894b16c1b157b2743a3dcb8849d6",
-      "checked_at": "2026-11-05T21:40:25.529652+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "Ajman introduces paid parking on three streets from November 7",
-    "summary_ru": "<b>🚗 В Аджмане с 7 ноября вводят платную парковку</b>\n\n📅 С 7 ноября 2026 года в Аджмане начнёт действовать платная парковка на трёх улицах: Шейха Зайеда, Аль Салам и Аль Хаджин.\n\nЭто решение направлено на регулирование системы общественной парковки и улучшение дорожного движения в эмирате.",
-    "published": "2026-11-05T21:40:22.325754+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae/ajman-introduces-paid-parking-on-three-streets-from-november-7/7462"
-    ],
-    "lang": "en",
-    "content_hash": "3eefea2e4b7ee1ecc0f2441973a16cf8",
-    "strict_hash": "3eefea2e4b7ee1ecc0f2441973a16cf8",
-    "fuzzy_hash": "aee498009f93fd71da14fea9d0c60eea",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 85,
-      "ad_readiness_score": 95,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о введении платной парковки в Аджмане на трёх улицах с конкретной датой и деталями важна для жителей и гостей эмирата."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/04/11686.webp",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-05T21:40:54.073030+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1740
-    },
-    "published_at": "2026-11-05T21:40:54.090847+00:00",
-    "source_url": "https://www.emirates247.com/uae/ajman-introduces-paid-parking-on-three-streets-from-november-7/7462",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "Sharjah’s Al Dhaid Bridge set to open on November 15 as final works near completion",
-      "text": "Dubai: Sharjah’s Al Dhaid Bridge is set to open to traffic on November 15, with final construction works nearing completion on the 320-metre structure designed to improve traffic flow and connectivity in the emirate’s Central Region.The Sharjah Roads and Transport Authority (SRTA), in cooperation with the Sharjah Initiatives Implementation Authority (Mubadara), is putting the finishing touches on the project ahead of its scheduled opening..Get updated faster and for FREE: Download the Gulf News app now - simply click here..The bridge is expected to enhance traffic movement and provide smoother connections between key routes in Al Dhaid, forming part of wider efforts to modernise the region’s road network and infrastructure, as announced during the Direct Line programme..Viewers were also given a glimpse of the bridge's design and architectural features through images shown during the Direct Line programme on Sharjah Radio and TelevisionBeyond its transport function, the bridge features four lifts, balconies and dedicated viewing areas overlooking Al Dhaid Lake beneath the structure, combining improved mobility with recreational and architectural features.The project is in line with the development vision of His Highness Sheikh Dr Sultan bin Mohammed Al Qasimi, Supreme Council Member and Ruler of Sharjah, to strengthen infrastructure, support urban development and improve quality of life across the emirate.The authority said it continues to coordinate with relevant government entities to implement road development projects across Sharjah, focusing on improving road safety, traffic efficiency and connectivity to meet the needs of the emirate’s growing communities..Sharjah completes Dh30 million Al Hisn Island Bridge in Dibba Al Hisn.Sharjah launches Dh750m road project to ease Dubai commute, first opening due in November 2026.Dh750 million Sharjah–Dubai road projects to ease traffic, boost connectivity.Sharjah Ruler approves Dh140 million bridge linking Khalifa bin Zayed Road to Maliha Road",
-      "url": "https://gulfnews.com/uae/transport/sharjahs-al-dhaid-bridge-set-to-open-on-november-15-as-final-works-near-completion-1.500735106",
-      "published_at": "2026-11-04T05:55:17+00:00"
-    },
-    "source_published_at": "2026-11-04T05:55:17+00:00",
-    "source_retrieved_at": "2026-11-06T01:53:45.440352+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "The Al Dhaid Bridge in Sharjah will open on November 15.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "The Al Dhaid Bridge is 320 meters long.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The bridge will improve transport communication and connectivity between key routes in the emirate's central region.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The project includes four lifts, balconies, and viewing platforms overlooking Al Dhaid Lake, combining transport function with architectural and recreational elements.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Sharjah’s Al Dhaid Bridge set to open on November 15 as final works near completion"
-        },
-        {
-          "id": 1,
-          "text": "Dubai: Sharjah’s Al Dhaid Bridge is set to open to traffic on November 15, with final construction works nearing completion on the 320-metre structure designed to improve traffic flow and connectivity in the emirate’s Central Region.The Sharjah Roads and Transport Authority (SRTA), in cooperation with the Sharjah Initiatives Implementation Authority (Mubadara), is putting the finishing touches on the project ahead of its scheduled opening..Get updated faster and for FREE: Download the Gulf News app now - simply click here..The bridge is expected to enhance traffic movement and provide smoother connections between key routes in Al Dhaid, forming part of wider efforts to modernise the region’s road network and infrastructure, as announced during the Direct Line programme..Viewers were also given a glimpse of the bridge's design and architectural features through images shown during the Direct Line programme on Sharjah Radio and TelevisionBeyond its transport function, the bridge features four lifts, balconies and dedicated viewing areas overlooking Al Dhaid Lake beneath the structure, combining improved mobility with recreational and architectural features.The project is in line with the development vision of His Highness Sheikh Dr Sultan bin Mohammed Al Qasimi, Supreme Council Member and Ruler of Sharjah, to strengthen infrastructure, support urban development and improve quality of life across the emirate.The authority said it continues to coordinate with relevant government entities to implement road development projects across Sharjah, focusing on improving road safety, traffic efficiency and connectivity to meet the needs of the emirate’s growing communities..Sharjah completes Dh30 million Al Hisn Island Bridge in Dibba Al Hisn.Sharjah launches Dh750m road project to ease Dubai commute, first opening due in November 2026.Dh750 million Sharjah–Dubai road projects to ease traffic, boost connectivity.Sharjah Ruler approves Dh140 million bridge linking Khalifa bin Zayed Road to Maliha Road"
-        }
-      ],
-      "source_hash": "da1d1c56673f2ade4cb8fe860d3a327a17b854cdd544a01ba9e70a3ae404e231",
-      "summary_hash": "7c49a018d4fe70aff3cfea77b2340b8f5ab4d64f6a4ae09aa2d0609c46303cd3",
-      "checked_at": "2026-11-06T01:54:03.406245+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "gulfnews.com",
-    "title": "Sharjah’s Al Dhaid Bridge set to open on November 15 as final works near completion",
-    "summary_ru": "<b>🚇 Мост Аль-Дхайд в Шардже откроют 15 ноября</b>\n\n📅 В Шардже завершаются работы на мосту Аль-Дхайд длиной 320 метров, который откроют для движения 15 ноября. Мост улучшит транспортное сообщение и связь между ключевыми маршрутами в центральном регионе эмирата.\n\nПроект включает четыре лифта, балконы и смотровые площадки с видом на озеро Аль-Дхайд, сочетая транспортную функцию с архитектурными и рекреационными элементами.",
-    "published": "2026-11-06T01:54:00.374729+00:00",
-    "source_urls": [
-      "https://gulfnews.com/uae/transport/sharjahs-al-dhaid-bridge-set-to-open-on-november-15-as-final-works-near-completion-1.500735106"
-    ],
-    "lang": "en",
-    "content_hash": "2043a861ff067540611892650ef4672b",
-    "strict_hash": "2043a861ff067540611892650ef4672b",
-    "fuzzy_hash": "3671e1e6911b72222c866ebf9532cee2",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 75,
-      "ad_readiness_score": 85,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о строительстве и открытии моста в Шардже соответствует тематике транспорта и инфраструктуры в регионе."
-      }
-    },
-    "image_url": "https://media.assettype.com/gulfnews%2F2026-11-04%2F363s08hb%2FAl-Dhaid-Bridge-to-open-soon.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-11-06T01:54:27.416105+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1741
-    },
-    "published_at": "2026-11-06T01:54:27.427561+00:00",
-    "source_url": "https://gulfnews.com/uae/transport/sharjahs-al-dhaid-bridge-set-to-open-on-november-15-as-final-works-near-completion-1.500735106",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "AI control centre to run all Dubai traffic signals by 2027",
       "text": "Dubai: Dubai’s Roads and Transport Authority (RTA) has revealed a major project under development to link all traffic signals in the emirate to the traffic control centre in Al Barsha, in preparation for employing artificial intelligence(AI) technologies in their dynamic management, enabling the prediction and proactive handling of traffic jams and bottlenecks, and contributing to improving traffic flow and reducing congestion at signals by at least 10%. The RTA explained that it is expected that all traffic signals will be connected to the centre by the beginning of 2027, and that the new system will be supported by available cameras and traffic systems, and artificial intelligence technologies capable of analysing vehicle movement and predicting potential congestion locations, and then dynamically adjusting signal timings, according to the traffic situation, in order to enhance the efficiency of managing the road network in the emirate. Signals that adapt to traffic Ahmed Hashim Bahrozyan, Executive Director of Corporate Technical Support Services at the RTA. Picture credit: Supplied In detail, Ahmed Hashim Bahrozyan, Executive Director of Corporate Technical Support Services at the RTA, said that the authority is currently working on a major project to link all traffic signals in Dubai to the traffic control centre in Al Barsha, noting that the centre manages traffic in general in the emirate, with continuous coordination between the RTA and Dubai Police. He added that work is underway to link traffic signals to the centre, and this process is scheduled to be completed at the beginning of 2027, in conjunction with the introduction of artificial intelligence technologies in signal management. He explained that artificial intelligence will rely on cameras and available systems to monitor and analyse vehicle movement, and predict congestion or bottlenecks that may occur in certain locations. During an interview on the Live Broadcast programme on Noor Dubai Radio, he explained that the new system will allow traffic signal timings to be changed more dynamically than they are currently, so that they are controlled according to vehicle movement and traffic conditions. He pointed out that these systems are expected to contribute to reducing traffic congestion by no less than 10%, in addition to other projects that will also contribute to improving traffic flow in the emirate. AI across 41 areas of work Bahrozyan stressed that traffic signal management is one of the key areas within the RTA’s updated artificial intelligence strategy, which covers 41 areas in the authority’s various sectors and departments, including services provided to the public, internal services, and support areas such as contracts, procurement, finance, and human resources. He said that the rapid development in the field of AI requires a review of the strategy at a faster pace than the review of traditional strategies, explaining that the RTA reviews its strategy in this field within a period ranging between six months and a year at most, to ensure that it keeps pace with the rapid developments in artificial intelligence technologies. He added that the RTA aims, within two and a half years, to radically introduce AI to support its 41 areas of work, explaining that the implementation is distributed over six phases. The authority has begun implementing the first and second phases, and the other four phases will be completed during the next two years, leading to the use of artificial intelligence technologies in planning and covering the authority’s various work. He pointed out that the RTA identified areas of focus according to priorities that balance developing and facilitating services provided to the public on the one hand, and raising institutional efficiency and supporting internal operations on the other hand, noting that these areas include transportation planning in its various forms, including buses, maritime transport, the Metro and other means of mass transit. He explained that one of the main axes is the development of service delivery through an AI assistant, so that services move from traditional digital channels to a more user-friendly and interactive system that allows the customer to complete vital services through an AI-powered assistant agent, such as paying fines, renewing vehicle ownership, renewing driver's licenses, and other services that customers use frequently. Bahrozyan pointed out that the strategy also focuses on managing the authority’s assets, which are worth more than Dh150 billion, especially with the addition of new assets through vital and giant projects, such as the Blue Line Metro project and infrastructure and road projects, noting that managing this volume of assets by traditional means, and through employees and inspectors, will become more difficult as the size and value of the assets increase. He stressed that employing artificial intelligence in asset management will enable the RTA to expand the sc",
       "url": "https://www.emirates247.com/uae/dubai-to-link-all-traffic-signals-to-an-ai-run-control-centre-by-early-2027-aiming-to-cut-congestion-by-at-least-10/7500",
@@ -17222,6 +16954,217 @@
     },
     "published_at": "2026-12-05T21:01:18.020302+00:00",
     "source_url": "https://www.wam.ae/en/article/c3kz7md-dubai-unveils-its-2027-retail-calendar",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "UAE weekend guide: Where to watch fireworks and drone shows in Abu Dhabi and Dubai",
+      "text": "The UAE is set for another weekend of fireworks, spectacular drone displays and family entertainment as Dubai Shopping Festival (DSF) kicks off on Friday, December 4, while the 2026 Formula 1 Etihad Airways Abu Dhabi Grand Prix continues at Yas Marina Circuit.Although the main two-day programme for the UAE's 55th Eid Al Etihad celebrations has concluded, the festive atmosphere continues across the country, with fireworks, waterfront drone shows and cultural activities planned in several locations..Get updated faster and for FREE: Download the Gulf News app now - simply click here.. Dubai Festival City and Global Village will host fireworks displays, while The Beach, JBR and Bluewaters Island will light up with DSF's drone and light shows. In Abu Dhabi, the Sheikh Zayed Festival in Al Wathba will stage another fireworks and drone spectacle, while the Grand Prix weekend builds towards Sunday's season-ending race and fireworks finale.Whether you are planning a family outing or looking for an evening of entertainment, here is where to watch fireworks and drone shows in Abu Dhabi and Dubai from December 4 to 6.Abu Dhabi: Fireworks and drone shows Sheikh Zayed Festival, Al WathbaThe Sheikh Zayed Festival will host another evening of drone displays and fireworks on Friday as part of its celebrations.Date: Friday, December 4Time: 10pmLocation: Sheikh Zayed Festival, Al Wathba, Abu DhabiThe programme features large-scale drone formations, fireworks, glider displays, heritage performances and entertainment for families.The special fireworks and drone programme runs until December 5, with displays scheduled for 10pm.. Abu Dhabi Grand Prix: When to watch the fireworksThe Formula 1 Etihad Airways Abu Dhabi Grand Prix is taking place at Yas Marina Circuit from December 3 to 6.The biggest fireworks spectacle is expected after Sunday's season-ending race on December 6. The race starts at 5pm and will finish under the floodlights, with fireworks lighting up the sky above the circuit after the chequered flag.The Yasalam After-Race Concerts are another major attraction during the weekend:December 3: Kings of Leon and Lewis CapaldiDecember 4: Jennifer Lopez and Alex WarrenDecember 5: Imagine DragonsDecember 6: The Chainsmokers and The ScriptThe after-race concerts are traditionally accompanied by fireworks and pyrotechnic displays.Access to the circuit and concerts requires tickets. Concert admission is available to eligible Grand Prix pass holders.Dubai: Where to watch fireworks and drone shows1. Dubai Festival City MallDubai Festival City Mall will mark the start of DSF with fireworks over Festival Bay.Date: Friday, December 4Time: 9pmLocation: Festival Bay, Dubai Festival CityEntry: Free public viewingThe fireworks will take place nightly from December 4 to 23 as part of Dubai Shopping Festival celebrations.Visitors can also catch a UAE-themed projection show at 8pm on Friday.2. Global VillageGlobal Village will host its popular musical fireworks display on Friday evening.Dates: Every Friday and SaturdayTime: 9pmLocation: Global Village, DubaiThe weekly display combines colourful fireworks with music. Visitors can also enjoy the venue's Light Show in front of the Main Stage, featuring lasers, illuminated effects and music.Show timings may change without prior notice.3. The Beach, JBR and Bluewaters: DSF drone showsOne of the main attractions of DSF 2026/27 is its waterfront drone and light show, presented by Mhero.The bay between The Beach, JBR and Bluewaters Island will become an open-air stage, with illuminated drones, laser effects, animation, architectural projections and immersive sound.Here is what visitors can expect:Drone shows: 8pm and 10pm every eveningShow period: December 4, 2026, to January 17, 2027Viewing locations: The Beach, JBR and Bluewaters IslandEntry: Free public viewingAround 1,600 drones will light up the waterfront, with two different displays inspired by Dubai and nature.The wider entertainment programme, including light and laser effects, will run from 7.30pm to 10.30pm. Visitors can also watch traditional Ayala and Harbiya performances at Bluewaters.Sharjah: Eid Al Etihad celebrations continueEid Al Etihad activities continue at several public parks in Sharjah, including Kshisha Park in Al Rahmaniyah, Al Siyouh Family Park, Al Nouf Park and Sharjah National Park.The Sharjah Investment and Development Authority (Shurooq) is also organising celebrations at eight destinations until December 4. These include:Al Majaz WaterfrontAl QasbaAl Heera BeachKhorfakkan BeachAl Noor IslandThe Flag IslandMleiha National ParkHeart of SharjahVisitors can expect traditional Emirati performances, heritage villages, live cooking demonstrations, cultural workshops, children's entertainment and family activities.No fireworks display has been confirmed in the programme.UAE fireworks and drone show schedule: December 4 to 6Here is a quick look at the weekend viewing schedule:Friday, December 49pm – Festival Bay, Dubai Festival City9pm – Global Village, Dubai10pm – Sheikh Zayed Festival, Al Wathba, Abu Dhabi8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersSaturday, December 59pm – Festival Bay, Dubai Festival City9pm – Global Village, Dubai10pm – Sheikh Zayed Festival, Al Wathba, Abu Dhabi8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersSunday, December 69pm – Festival Bay, Dubai Festival City8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersPost-race, evening – Yas Marina Circuit, Abu Dhabi Grand Prix fireworksSome UAE employees get an extra day offWhile Friday, December 4, is not an official public holiday for private-sector employees, some UAE companies have granted their staff an additional day off, giving them a longer break.For employees who normally have Saturday and Sunday off, the break runs from December 2 to 6. Federal government employees and several emirate government workforces also have Friday off under their respective holiday arrangements.The extended weekend gives residents more time to enjoy Dubai Shopping Festival events, fireworks displays and the Abu Dhabi Grand Prix.Plan your weekend outingWith fireworks, drone displays and Grand Prix entertainment taking place across the UAE, residents have plenty of ways to enjoy the weekend.If you are heading out, check the venue's latest announcements before travelling, as timings and access arrangements may change. Allow extra time for traffic and parking, particularly around Dubai Festival City, Global Village, JBR, Bluewaters and Yas Island.For the Abu Dhabi Grand Prix, check your ticket and concert-access conditions before setting off. Whether you choose a waterfront drone show in Dubai or the fireworks finale at Yas Marina Circuit, plan ahead to make the most of the weekend..UAE weekend guide: Where to watch fireworks, drone shows and air displays.UAE's 55th Eid Al Etihad: Where to watch fireworks, drone shows and parades.Dubai Shopping Festival kicks off today: 45 days of deals, drone shows and events.UAE in December 2026: 10 major events and updates residents need to know",
+      "url": "https://gulfnews.com/uae/dubai/uae-weekend-guide-where-to-watch-fireworks-and-drone-shows-in-abu-dhabi-and-dubai-1.500770881",
+      "published_at": "2026-12-04T04:39:45+00:00"
+    },
+    "source_published_at": "2026-12-04T04:39:45+00:00",
+    "source_retrieved_at": "2026-12-06T02:08:52.451815+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "From December 4 to 6, UAE hosts festive events with fireworks and drone shows in Abu Dhabi and Dubai.",
+          "supported": true,
+          "evidence": [
+            1,
+            3,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "claim": "In Dubai, the shopping festival features drone shows at The Beach, JBR and Bluewaters Island.",
+          "supported": true,
+          "evidence": [
+            2,
+            10
+          ]
+        },
+        {
+          "claim": "In Dubai, musical fireworks take place at Dubai Festival City and Global Village.",
+          "supported": true,
+          "evidence": [
+            2,
+            7,
+            8
+          ]
+        },
+        {
+          "claim": "In Abu Dhabi, the Sheikh Zayed Festival in Al Wathba continues with evening fireworks and drone shows.",
+          "supported": true,
+          "evidence": [
+            3,
+            4
+          ]
+        },
+        {
+          "claim": "The Formula 1 Grand Prix at Yas Marina Circuit in Abu Dhabi concludes with a large fireworks display after the race on December 6.",
+          "supported": true,
+          "evidence": [
+            4,
+            5
+          ]
+        },
+        {
+          "claim": "The festive shows have free public entry, while concerts at the Grand Prix require tickets.",
+          "supported": true,
+          "evidence": [
+            7,
+            10,
+            15
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "UAE weekend guide: Where to watch fireworks and drone shows in Abu Dhabi and Dubai"
+        },
+        {
+          "id": 1,
+          "text": "The UAE is set for another weekend of fireworks, spectacular drone displays and family entertainment as Dubai Shopping Festival (DSF) kicks off on Friday, December 4, while the 2026 Formula 1 Etihad Airways Abu Dhabi Grand Prix continues at Yas Marina Circuit.Although the main two-day programme for the UAE's 55th Eid Al Etihad celebrations has concluded, the festive atmosphere continues across the country, with fireworks, waterfront drone shows and cultural activities planned in several locations..Get updated faster and for FREE: Download the Gulf News app now - simply click here.."
+        },
+        {
+          "id": 2,
+          "text": "Dubai Festival City and Global Village will host fireworks displays, while The Beach, JBR and Bluewaters Island will light up with DSF's drone and light shows."
+        },
+        {
+          "id": 3,
+          "text": "In Abu Dhabi, the Sheikh Zayed Festival in Al Wathba will stage another fireworks and drone spectacle, while the Grand Prix weekend builds towards Sunday's season-ending race and fireworks finale.Whether you are planning a family outing or looking for an evening of entertainment, here is where to watch fireworks and drone shows in Abu Dhabi and Dubai from December 4 to 6.Abu Dhabi: Fireworks and drone shows Sheikh Zayed Festival, Al WathbaThe Sheikh Zayed Festival will host another evening of drone displays and fireworks on Friday as part of its celebrations.Date: Friday, December 4Time: 10pmLocation: Sheikh Zayed Festival, Al Wathba, Abu DhabiThe programme features large-scale drone formations, fireworks, glider displays, heritage performances and entertainment for families.The special fireworks and drone programme runs until December 5, with displays scheduled for 10pm.."
+        },
+        {
+          "id": 4,
+          "text": "Abu Dhabi Grand Prix: When to watch the fireworksThe Formula 1 Etihad Airways Abu Dhabi Grand Prix is taking place at Yas Marina Circuit from December 3 to 6.The biggest fireworks spectacle is expected after Sunday's season-ending race on December 6."
+        },
+        {
+          "id": 5,
+          "text": "The race starts at 5pm and will finish under the floodlights, with fireworks lighting up the sky above the circuit after the chequered flag.The Yasalam After-Race Concerts are another major attraction during the weekend:December 3: Kings of Leon and Lewis CapaldiDecember 4: Jennifer Lopez and Alex WarrenDecember 5: Imagine DragonsDecember 6: The Chainsmokers and The ScriptThe after-race concerts are traditionally accompanied by fireworks and pyrotechnic displays.Access to the circuit and concerts requires tickets."
+        },
+        {
+          "id": 6,
+          "text": "Concert admission is available to eligible Grand Prix pass holders.Dubai: Where to watch fireworks and drone shows1."
+        },
+        {
+          "id": 7,
+          "text": "Dubai Festival City MallDubai Festival City Mall will mark the start of DSF with fireworks over Festival Bay.Date: Friday, December 4Time: 9pmLocation: Festival Bay, Dubai Festival CityEntry: Free public viewingThe fireworks will take place nightly from December 4 to 23 as part of Dubai Shopping Festival celebrations.Visitors can also catch a UAE-themed projection show at 8pm on Friday.2."
+        },
+        {
+          "id": 8,
+          "text": "Global VillageGlobal Village will host its popular musical fireworks display on Friday evening.Dates: Every Friday and SaturdayTime: 9pmLocation: Global Village, DubaiThe weekly display combines colourful fireworks with music."
+        },
+        {
+          "id": 9,
+          "text": "Visitors can also enjoy the venue's Light Show in front of the Main Stage, featuring lasers, illuminated effects and music.Show timings may change without prior notice.3."
+        },
+        {
+          "id": 10,
+          "text": "The Beach, JBR and Bluewaters: DSF drone showsOne of the main attractions of DSF 2026/27 is its waterfront drone and light show, presented by Mhero.The bay between The Beach, JBR and Bluewaters Island will become an open-air stage, with illuminated drones, laser effects, animation, architectural projections and immersive sound.Here is what visitors can expect:Drone shows: 8pm and 10pm every eveningShow period: December 4, 2026, to January 17, 2027Viewing locations: The Beach, JBR and Bluewaters IslandEntry: Free public viewingAround 1,600 drones will light up the waterfront, with two different displays inspired by Dubai and nature.The wider entertainment programme, including light and laser effects, will run from 7.30pm to 10.30pm."
+        },
+        {
+          "id": 11,
+          "text": "Visitors can also watch traditional Ayala and Harbiya performances at Bluewaters.Sharjah: Eid Al Etihad celebrations continueEid Al Etihad activities continue at several public parks in Sharjah, including Kshisha Park in Al Rahmaniyah, Al Siyouh Family Park, Al Nouf Park and Sharjah National Park.The Sharjah Investment and Development Authority (Shurooq) is also organising celebrations at eight destinations until December 4."
+        },
+        {
+          "id": 12,
+          "text": "These include:Al Majaz WaterfrontAl QasbaAl Heera BeachKhorfakkan BeachAl Noor IslandThe Flag IslandMleiha National ParkHeart of SharjahVisitors can expect traditional Emirati performances, heritage villages, live cooking demonstrations, cultural workshops, children's entertainment and family activities.No fireworks display has been confirmed in the programme.UAE fireworks and drone show schedule: December 4 to 6Here is a quick look at the weekend viewing schedule:Friday, December 49pm – Festival Bay, Dubai Festival City9pm – Global Village, Dubai10pm – Sheikh Zayed Festival, Al Wathba, Abu Dhabi8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersSaturday, December 59pm – Festival Bay, Dubai Festival City9pm – Global Village, Dubai10pm – Sheikh Zayed Festival, Al Wathba, Abu Dhabi8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersSunday, December 69pm – Festival Bay, Dubai Festival City8pm and 10pm – DSF drone shows at The Beach, JBR and BluewatersPost-race, evening – Yas Marina Circuit, Abu Dhabi Grand Prix fireworksSome UAE employees get an extra day offWhile Friday, December 4, is not an official public holiday for private-sector employees, some UAE companies have granted their staff an additional day off, giving them a longer break.For employees who normally have Saturday and Sunday off, the break runs from December 2 to 6."
+        },
+        {
+          "id": 13,
+          "text": "Federal government employees and several emirate government workforces also have Friday off under their respective holiday arrangements.The extended weekend gives residents more time to enjoy Dubai Shopping Festival events, fireworks displays and the Abu Dhabi Grand Prix.Plan your weekend outingWith fireworks, drone displays and Grand Prix entertainment taking place across the UAE, residents have plenty of ways to enjoy the weekend.If you are heading out, check the venue's latest announcements before travelling, as timings and access arrangements may change."
+        },
+        {
+          "id": 14,
+          "text": "Allow extra time for traffic and parking, particularly around Dubai Festival City, Global Village, JBR, Bluewaters and Yas Island.For the Abu Dhabi Grand Prix, check your ticket and concert-access conditions before setting off."
+        },
+        {
+          "id": 15,
+          "text": "Whether you choose a waterfront drone show in Dubai or the fireworks finale at Yas Marina Circuit, plan ahead to make the most of the weekend..UAE weekend guide: Where to watch fireworks, drone shows and air displays.UAE's 55th Eid Al Etihad: Where to watch fireworks, drone shows and parades.Dubai Shopping Festival kicks off today: 45 days of deals, drone shows and events.UAE in December 2026: 10 major events and updates residents need to know"
+        }
+      ],
+      "source_hash": "a46c07daba6e83ff85c5cc3ff47c8c37f72e9e104b842e293dcb208ae5557763",
+      "summary_hash": "178fbccba95d465e9350ccec859837c9ff73a25a0baf9ec15a4126f05e391532",
+      "checked_at": "2026-12-06T02:09:05.551282+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "UAE weekend guide: Where to watch fireworks and drone shows in Abu Dhabi and Dubai",
+    "summary_ru": "<b>🎆 Где смотреть фейерверки и шоу дронов в Абу-Даби и Дубае</b>\n\n📅 С 4 по 6 декабря в ОАЭ проходят праздничные мероприятия с фейерверками и дрон-шоу. В Дубае фестиваль шопинга сопровождается шоу дронов на The Beach, JBR и Bluewaters Island, а в Dubai Festival City и Global Village проходят музыкальные фейерверки.\n\n🎭 В Абу-Даби в Al Wathba продолжается фестиваль Шейха Зайеда с вечерними фейерверками и дрон-шоу. На трассе Yas Marina Circuit завершается Гран-при Формулы-1 с большим фейерверком после гонки 6 декабря.\n\nПраздничные шоу проходят с бесплатным входом, концерты на Гран-при доступны по билетам.",
+    "published": "2026-12-06T02:09:00.777346+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/dubai/uae-weekend-guide-where-to-watch-fireworks-and-drone-shows-in-abu-dhabi-and-dubai-1.500770881"
+    ],
+    "lang": "en",
+    "content_hash": "2f90f034e848a2fc3b22cf11dadb5e42",
+    "strict_hash": "2f90f034e848a2fc3b22cf11dadb5e42",
+    "fuzzy_hash": "31fd1bb1762ce344a62dceb217f0db47",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 75,
+      "ad_readiness_score": 85,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о праздничных мероприятиях в ОАЭ с расписанием фейерверков и шоу дронов в Абу-Даби и Дубае соответствует тематике транспорта, туризма и культуры."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2024-11-17%2Fo8d1lni9%2FKids_weekend_176dc974239_original_ratio.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-06T02:09:32.159421+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1833,
+      "animated_headline": false,
+      "with_image": true
+    },
+    "published_at": "2026-12-06T02:09:32.172016+00:00",
+    "source_url": "https://gulfnews.com/uae/dubai/uae-weekend-guide-where-to-watch-fireworks-and-drone-shows-in-abu-dhabi-and-dubai-1.500770881",
     "summary": "",
     "summary_en": "",
     "source_names": [],
