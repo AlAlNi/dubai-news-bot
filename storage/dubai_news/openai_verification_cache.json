@@ -622,5 +622,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_0f260f07ec"
     }
+  },
+  "66ad3ef79a112c597f36a1529c56bd01945981fd33c53b5dbb87febaceaa96a9": {
+    "saved_at": "2026-12-07T12:55:09.899070+00:00",
+    "result": {
+      "id": "chatcmpl-EsSXEZEPQX3LGjtWu7vuxrUsrK5No",
+      "object": "chat.completion",
+      "created": 1796648108,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Jebel Ali Port, the Maritime Advance Cargo Information (ACI) system was launched.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The ACI system started operating on November 4, 2026.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The system allows electronic submission of cargo data before vessel arrival, accelerating customs procedures and reducing delays.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The system's implementation supports Dubai Customs Strategy for 2026–2030 and improves trade and logistics efficiency in the emirate.\",\"supported\":true,\"evidence\":[5]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1240,
+        "completion_tokens": 152,
+        "total_tokens": 1392,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
+    }
   }
 }
