@@ -700,5 +700,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_4237f35631"
     }
+  },
+  "4cea36d807a819304342e898ac67c25bd6a20dcd2831a226164de6607f39c53d": {
+    "saved_at": "2026-12-08T13:18:43.841050+00:00",
+    "result": {
+      "id": "chatcmpl-EspNZ4rQlpSJVHkUunNLb3dr1NQa9",
+      "object": "chat.completion",
+      "created": 1796735921,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"ИИ сэкономил до 40% на ремонте отеля в Дубае\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Основатель Emaar Мохамед Алаббар рассказал о применении искусственного интеллекта для анализа тендерной документации и технических требований, что позволило сэкономить до 40% на ремонте отеля.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Благодаря ИИ удалось избежать затрат около 6 млн евро на замену чиллеров, которые оказались в хорошем состоянии и требовали только обслуживания.\",\"supported\":true,\"evidence\":[1,2,3]},{\"claim\":\"Также выявили, что часть электропроводки не нуждается в замене.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"В рамках саммита GITEX в Дубае подписано соглашение между Emaar и Alibaba Cloud для развития решений на базе ИИ и облачных технологий.\",\"supported\":true,\"evidence\":[5,6]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1646,
+        "completion_tokens": 244,
+        "total_tokens": 1890,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_0f260f07ec"
+    }
   }
 }
