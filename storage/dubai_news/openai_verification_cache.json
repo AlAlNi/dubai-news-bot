@@ -1,43 +1,4 @@
 {
-  "72134e4325667bcde8966fd2a1523080b0cafae3f61a30cd619e5405166306a8": {
-    "saved_at": "2026-11-30T16:36:06.075717+00:00",
-    "result": {
-      "id": "chatcmpl-Epye9e4WeZ0Rgwjsy0IZ5XMXmn68Z",
-      "object": "chat.completion",
-      "created": 1796056561,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае завершены все работы по строительству мостов в рамках проекта развития ключевых перекрёстков на Al Qudra Road.\",\"supported\":true,\"evidence\":[1,3,4]},{\"claim\":\"Открыты три моста и две кольцевые развязки общей длиной 2 660 метров на пересечении с улицей Sheikh Zayed bin Hamdan Al Nahyan.\",\"supported\":true,\"evidence\":[1,4]},{\"claim\":\"Новые сооружения увеличили пропускную способность перекрёстка на 150%, с 7 800 до 19 400 автомобилей в час.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Новые сооружения сократили время ожидания на семь минут.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Проект также включает расширение 11,6 км дороги и улучшение её пропускной способности на 33%.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Проект облегчает движение для более 400 000 жителей и гостей района.\",\"supported\":true,\"evidence\":[4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1301,
-        "completion_tokens": 260,
-        "total_tokens": 1561,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "fafc127e80841f92b68a6381d7839a77fff8a1f12a72cbc34ecd078337f4053d": {
     "saved_at": "2026-12-01T07:25:06.072649+00:00",
     "result": {
@@ -660,6 +621,45 @@
       },
       "service_tier": "default",
       "system_fingerprint": "fp_0f260f07ec"
+    }
+  },
+  "276da618949a26469190d2ad771acac2026a014e54fb95e87a4b3c63871ba442": {
+    "saved_at": "2026-12-08T04:42:58.057545+00:00",
+    "result": {
+      "id": "chatcmpl-EshKRNJCRFJm0MxKG3Kgsjbr1QJSM",
+      "object": "chat.completion",
+      "created": 1796704975,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The schedule for raising Al Maktoum Bridge in Dubai changes from December 14, 2026.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"From December 14, 2026, the bridge will be raised on Mondays and Fridays instead of Sundays and Thursdays.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The change aims to improve passage of ships through Dubai Creek and support maritime trade.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The bridge will be raised from 1:00 to 5:00, and during Ramadan from 2:00 to 6:00.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Drivers are asked to plan trips in advance and use alternative routes during bridge closure.\",\"supported\":true,\"evidence\":[3,4]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 950,
+        "completion_tokens": 195,
+        "total_tokens": 1145,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_4237f35631"
     }
   }
 }
