@@ -1,43 +1,4 @@
 {
-  "fafc127e80841f92b68a6381d7839a77fff8a1f12a72cbc34ecd078337f4053d": {
-    "saved_at": "2026-12-01T07:25:06.072649+00:00",
-    "result": {
-      "id": "chatcmpl-EqCWV64Od2vz2ZZQuSCHBYkzjsCG2",
-      "object": "chat.completion",
-      "created": 1796109903,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for December 2026.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Petrol prices fell by up to 22 percent compared with November.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Diesel prices fell by 11 percent compared with November.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The prices were set under the UAE's monthly fuel pricing mechanism, which tracks movements in global energy prices and reflects changes in the domestic market.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The prices per litre are: E-Plus 91 — 3.09 AED, Special 95 — 3.16 AED, Super 98 — 3.28 AED, diesel — 4.24 AED.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 787,
-        "completion_tokens": 203,
-        "total_tokens": 990,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "198b683028456d2f6900524bbc20f025294834119e28620ae1a23592f9932869": {
     "saved_at": "2026-12-02T05:10:03.406864+00:00",
     "result": {
@@ -647,6 +608,45 @@
         "prompt_tokens": 950,
         "completion_tokens": 195,
         "total_tokens": 1145,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_4237f35631"
+    }
+  },
+  "48b6ce4141260141934fbb7ba533df0d62ddac4aae7b520264d30b0e49893d65": {
+    "saved_at": "2026-12-08T08:48:34.441396+00:00",
+    "result": {
+      "id": "chatcmpl-EslA7SlcNR3Erv5BUVOGbl6sNEqtr",
+      "object": "chat.completion",
+      "created": 1796719711,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Residents in the UAE are reminded to follow rules when decorating cars for Christmas to avoid fines.\",\"supported\":true,\"evidence\":[1,23]},{\"claim\":\"Decorations that cover number plates or distract the driver are prohibited and can lead to fines up to 500 dirhams.\",\"supported\":true,\"evidence\":[26,27]},{\"claim\":\"Some drivers have been asked by police to remove Christmas accessories such as reindeer antlers or stickers.\",\"supported\":true,\"evidence\":[3,4,7,10,11,12]},{\"claim\":\"Violations can result in fines, black points, or even vehicle impoundment.\",\"supported\":true,\"evidence\":[24]},{\"claim\":\"It is important that decorations do not obstruct the view or create road hazards.\",\"supported\":true,\"evidence\":[23,25,26]},{\"claim\":\"Violations involving number plates can lead to more serious penalties, including large fines and imprisonment.\",\"supported\":true,\"evidence\":[29,30]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1771,
+        "completion_tokens": 229,
+        "total_tokens": 2000,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
