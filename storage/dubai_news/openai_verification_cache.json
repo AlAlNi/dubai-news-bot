@@ -1,43 +1,4 @@
 {
-  "198b683028456d2f6900524bbc20f025294834119e28620ae1a23592f9932869": {
-    "saved_at": "2026-12-02T05:10:03.406864+00:00",
-    "result": {
-      "id": "chatcmpl-EqWtNiEYdtde4V8PYOz79txbt5tuq",
-      "object": "chat.completion",
-      "created": 1796188201,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"From December 7, Dubai residents can renew or cancel their residency visas through the Salama service on WhatsApp at number 04 313 9999.\",\"supported\":true,\"evidence\":[1,2,3,8]},{\"claim\":\"The procedure takes about one minute and does not require visiting a service center.\",\"supported\":true,\"evidence\":[3,2]},{\"claim\":\"Identity verification is done using UAE Pass.\",\"supported\":true,\"evidence\":[8]},{\"claim\":\"Payment can be made via Apple Pay or bank cards.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"In the future, installment payments through Tabby are planned.\",\"supported\":true,\"evidence\":[6]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1366,
-        "completion_tokens": 170,
-        "total_tokens": 1536,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_fefa4ad383"
-    }
-  },
   "144d70038eb2f998f0d21a4458fe0a8e76eefb598c3965f1d3eb6103f5573270": {
     "saved_at": "2026-12-04T06:32:45.106048+00:00",
     "result": {
@@ -764,6 +725,45 @@
         "prompt_tokens": 2238,
         "completion_tokens": 266,
         "total_tokens": 2504,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_a9857178db"
+    }
+  },
+  "1939d1b2e4eff0cefbd4496f585b81e3918b542877551c172ffa2e8ea1093248": {
+    "saved_at": "2026-12-09T09:24:30.106673+00:00",
+    "result": {
+      "id": "chatcmpl-Et8CRgIAnqpcqK5RsGFLmZMuMNRMF",
+      "object": "chat.completion",
+      "created": 1796808267,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Municipality presented digital projects at GITEX Global 2026.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Dubai Municipality is demonstrating new digital initiatives using AI, data analytics, and automation at GITEX Global 2026 in Expo City Dubai from 8 to 11 December.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Among the projects is DM MIND for assessing quality of life in residential neighborhoods.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"There is an automated villa building permit review system.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"There is a platform called Me’mari for customizing house designs.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Solutions for accelerating food inspection and monitoring air quality in buildings were also presented.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1033,
+        "completion_tokens": 203,
+        "total_tokens": 1236,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
