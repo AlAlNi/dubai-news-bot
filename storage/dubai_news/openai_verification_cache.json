@@ -778,5 +778,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_a9857178db"
     }
+  },
+  "54d83651fe0d75dd6d6df1ea25f7baf7bf60ef99b80dce88bc0edbcc3edcc98e": {
+    "saved_at": "2026-12-09T16:25:03.388821+00:00",
+    "result": {
+      "id": "chatcmpl-EtElM78l2GOvF2Jbdjc9NwWCxsyPi",
+      "object": "chat.completion",
+      "created": 1796833496,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В ОАЭ запущена Mira Lab для тестирования новых госуслуг\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"В Дубае на GITEX GLOBAL 2026 правительство ОАЭ представило Mira Lab — лабораторию для разработки и тестирования госуслуг с использованием агентного искусственного интеллекта\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"В проекте участвуют 27 федеральных ведомств, которые демонстрируют сервисы в сферах образования, здравоохранения, экономики и других\",\"supported\":true,\"evidence\":[1,8,11,12,13]},{\"claim\":\"Посетители могут взаимодействовать с персональным помощником Mira, пробовать услуги и оставлять отзывы\",\"supported\":true,\"evidence\":[2,10,14]},{\"claim\":\"Первая фаза запуска запланирована на март 2027 года\",\"supported\":true,\"evidence\":[2,9,14]},{\"claim\":\"К концу 2027 года все госуслуги будут доступны через Mira\",\"supported\":true,\"evidence\":[14]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1891,
+        "completion_tokens": 261,
+        "total_tokens": 2152,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_a9857178db"
+    }
   }
 }
