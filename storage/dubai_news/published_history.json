@@ -1,485 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "Ministry of Interior postpones vehicle licensing limit for residents pending further review",
-      "text": "ABU DHABI, 9th November, 2026 (WAM) -- In line with its commitment to listening to public feedback and considering the needs of different segments of society, the Ministry of Interior has announced that it will postpone the limit on the number of vehicles residents may license under Article 89 of the new Implementing Regulations of the Traffic Law, pending the completion of a review and approval of the appropriate regulatory requirements.The review will consider the rights of vehicle owners, the needs of families and investors, and how vehicles are used, including classic, rare and luxury vehicles.The Ministry of Interior emphasised that public feedback and suggestions are central to improving legislation and enhancing quality of life, while protecting rights and taking different interests into account.",
-      "url": "https://www.wam.ae/en/article/c363drw-ministry-interior-postpones-vehicle-licensing",
-      "published_at": "2026-11-09T16:46:35+00:00"
-    },
-    "source_published_at": "2026-11-09T16:46:35+00:00",
-    "source_retrieved_at": "2026-11-10T16:39:53.240698+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "The Ministry of Interior of the UAE postponed the limit on the number of vehicles residents may license.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "The postponement is pending the completion of a review and approval of appropriate regulatory requirements.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The review will consider the rights of vehicle owners, the needs of families and investors, and how vehicles are used, including classic, rare and luxury vehicles.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Ministry of Interior postpones vehicle licensing limit for residents pending further review"
-        },
-        {
-          "id": 1,
-          "text": "ABU DHABI, 9th November, 2026 (WAM) -- In line with its commitment to listening to public feedback and considering the needs of different segments of society, the Ministry of Interior has announced that it will postpone the limit on the number of vehicles residents may license under Article 89 of the new Implementing Regulations of the Traffic Law, pending the completion of a review and approval of the appropriate regulatory requirements.The review will consider the rights of vehicle owners, the needs of families and investors, and how vehicles are used, including classic, rare and luxury vehicles.The Ministry of Interior emphasised that public feedback and suggestions are central to improving legislation and enhancing quality of life, while protecting rights and taking different interests into account."
-        }
-      ],
-      "source_hash": "92d261a8fa0828bf74d74aacfbe30ede67bd4ac4a3e3aeb5515e13dab7ab9e75",
-      "summary_hash": "d64e204e8c204c0854eaf1ea7910e6f34f6b25ffdd089c939d8672cda40cfd8a",
-      "checked_at": "2026-11-10T16:40:19.657613+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "wam.ae",
-    "title": "Ministry of Interior postpones vehicle licensing limit for residents pending further review",
-    "summary_ru": "<b>🚗 Министерство внутренних дел ОАЭ отложило ограничение на количество автомобилей</b>\n\nМинистерство внутренних дел объявило о переносе введения лимита на количество транспортных средств, которые жители могут зарегистрировать, до завершения дополнительного обзора и утверждения нормативных требований.\n\nОбзор учтёт права владельцев, потребности семей и инвесторов, а также особенности использования автомобилей, включая классические и роскошные модели.",
-    "published": "2026-11-10T16:40:06.502616+00:00",
-    "source_urls": [
-      "https://www.wam.ae/en/article/c363drw-ministry-interior-postpones-vehicle-licensing"
-    ],
-    "lang": "en",
-    "content_hash": "77edb8e1d4756772c8b19d4447d0a188",
-    "strict_hash": "77edb8e1d4756772c8b19d4447d0a188",
-    "fuzzy_hash": "16fe9586770ccffe89cffce7ee623402",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 100,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о переносе ограничения на количество автомобилей для жителей ОАЭ относится к сфере транспорта и законодательства, что соответствует тематике канала."
-      }
-    },
-    "image_url": "",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-10T16:40:51.950028+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1759
-    },
-    "published_at": "2026-11-10T16:40:51.964609+00:00",
-    "source_url": "https://www.wam.ae/en/article/c363drw-ministry-interior-postpones-vehicle-licensing",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "New UAE traffic regulations require tracking devices on all rental vehicles",
-      "text": "Abu Dhabi: The new executive regulations for the UAE Traffic Law, which will come into effect at the beginning of January, 2027, set out a series of conditions and obligations for vehicle rental activities in the country, including a requirement to install tracking devices on all vehicles designated for rental. Under Article 123, companies must obtain prior authorisation from the licensing authority before engaging in vehicle rental activities. The authorisation is valid for one calendar year and is renewable. To obtain authorisation, companies must meet several requirements, including holding a valid commercial licence, installing approved tracking devices on all vehicles designated for rental, and registering with and linking to the unified electronic platform approved by the Ministry and licensing authority. Companies must also meet any additional requirements imposed by the competent authorities or traffic control authority. Article 124 sets out five key obligations for licensed rental offices. These include verifying the validity of the renter’s driving licence, using a unified rental agreement for transactions and electronically registering the agreement with the licensing authority. Rental offices may only rent vehicles registered in their name and licensed for that purpose. The article also prohibits vehicles from being loaned between rental offices except under a notarised contract. Employees of the same office may use its vehicles, subject to approved regulations. Under Article 126, the relevant ministry will establish and design an electronic system to register rental office vehicles, record their data and information relating to vehicle rentals, and track the geographical scope of their movements. Article 127 prohibits the rental or leasing of private vehicles that are not licensed for rental purposes. It also prohibits the use of such vehicles to transport passengers or goods in return for any form of material compensation.",
-      "url": "https://www.emirates247.com/uae/new-uae-traffic-regulations-require-tracking-devices-on-all-rental-vehicles/7585",
-      "published_at": "2026-11-09T08:13:00+00:00"
-    },
-    "source_published_at": "2026-11-09T08:13:00+00:00",
-    "source_retrieved_at": "2026-11-10T22:01:00.412995+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "From January 2027, all rental cars in the UAE must be equipped with tracking devices.",
-          "supported": true,
-          "evidence": [
-            1,
-            4
-          ]
-        },
-        {
-          "claim": "Companies must obtain a rental permit valid for one year.",
-          "supported": true,
-          "evidence": [
-            2,
-            3
-          ]
-        },
-        {
-          "claim": "The permit requires installation of approved tracking devices and registration on a unified electronic platform.",
-          "supported": true,
-          "evidence": [
-            4
-          ]
-        },
-        {
-          "claim": "There are requirements to verify renters' driving licenses and to electronically register rental agreements.",
-          "supported": true,
-          "evidence": [
-            7
-          ]
-        },
-        {
-          "claim": "Rental of private cars without a license for this activity is prohibited.",
-          "supported": true,
-          "evidence": [
-            12
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "New UAE traffic regulations require tracking devices on all rental vehicles"
-        },
-        {
-          "id": 1,
-          "text": "Abu Dhabi: The new executive regulations for the UAE Traffic Law, which will come into effect at the beginning of January, 2027, set out a series of conditions and obligations for vehicle rental activities in the country, including a requirement to install tracking devices on all vehicles designated for rental."
-        },
-        {
-          "id": 2,
-          "text": "Under Article 123, companies must obtain prior authorisation from the licensing authority before engaging in vehicle rental activities."
-        },
-        {
-          "id": 3,
-          "text": "The authorisation is valid for one calendar year and is renewable."
-        },
-        {
-          "id": 4,
-          "text": "To obtain authorisation, companies must meet several requirements, including holding a valid commercial licence, installing approved tracking devices on all vehicles designated for rental, and registering with and linking to the unified electronic platform approved by the Ministry and licensing authority."
-        },
-        {
-          "id": 5,
-          "text": "Companies must also meet any additional requirements imposed by the competent authorities or traffic control authority."
-        },
-        {
-          "id": 6,
-          "text": "Article 124 sets out five key obligations for licensed rental offices."
-        },
-        {
-          "id": 7,
-          "text": "These include verifying the validity of the renter’s driving licence, using a unified rental agreement for transactions and electronically registering the agreement with the licensing authority."
-        },
-        {
-          "id": 8,
-          "text": "Rental offices may only rent vehicles registered in their name and licensed for that purpose."
-        },
-        {
-          "id": 9,
-          "text": "The article also prohibits vehicles from being loaned between rental offices except under a notarised contract."
-        },
-        {
-          "id": 10,
-          "text": "Employees of the same office may use its vehicles, subject to approved regulations."
-        },
-        {
-          "id": 11,
-          "text": "Under Article 126, the relevant ministry will establish and design an electronic system to register rental office vehicles, record their data and information relating to vehicle rentals, and track the geographical scope of their movements."
-        },
-        {
-          "id": 12,
-          "text": "Article 127 prohibits the rental or leasing of private vehicles that are not licensed for rental purposes."
-        },
-        {
-          "id": 13,
-          "text": "It also prohibits the use of such vehicles to transport passengers or goods in return for any form of material compensation."
-        }
-      ],
-      "source_hash": "d5b26d731548c2b2c0b8522b1e45587cbd84f22eb18c1e35aa51a5e19134b448",
-      "summary_hash": "f6af51dd6470f0e9551fee18aef58dd8979ed6e64806d84dedf5102ae94f7fa9",
-      "checked_at": "2026-11-10T22:01:15.172105+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "New UAE traffic regulations require tracking devices on all rental vehicles",
-    "summary_ru": "<b>🏠 В ОАЭ с 2027 года вводят новые правила для аренды автомобилей</b>\n\n📅 С января 2027 года все арендные автомобили в ОАЭ должны быть оснащены трекинговыми устройствами. Компании обязаны получить разрешение на аренду, которое действует один год и требует установки одобренных устройств и регистрации на единой электронной платформе.\n\nТакже введены требования по проверке водительских прав арендаторов и обязательной электронной регистрации договоров аренды. Запрещена аренда частных автомобилей без лицензии на этот вид деятельности.",
-    "published": "2026-11-10T22:01:10.661676+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae/new-uae-traffic-regulations-require-tracking-devices-on-all-rental-vehicles/7585"
-    ],
-    "lang": "en",
-    "content_hash": "4ae461b93da7a77b3d672e3b457f73d5",
-    "strict_hash": "4ae461b93da7a77b3d672e3b457f73d5",
-    "fuzzy_hash": "84175f6b134b26834c9cc20fd265a470",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 100,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новое регулирование в ОАЭ по аренде автомобилей с обязательной установкой трекинговых устройств."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/09/11886.webp",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-10T22:01:47.454484+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1760
-    },
-    "published_at": "2026-11-10T22:01:47.471942+00:00",
-    "source_url": "https://www.emirates247.com/uae/new-uae-traffic-regulations-require-tracking-devices-on-all-rental-vehicles/7585",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "Paid parking to be activated in Abu Dhabi's Musaffah sectors M10 and M17",
-      "text": "Abu Dhabi: Q Mobility, the company that manages and operates Abu Dhabi’s public parking and Darb road toll system, has announced that paid parking will be introduced in two more sectors of Musaffah from 16 November 2026. The move, covering sectors M10 and M17, will be implemented under the regulatory supervision of the Integrated Transport Centre (Abu Dhabi Mobility), an affiliate of the Department of Municipalities and Transport. It forms part of a gradual expansion of the paid parking system that began in January 2026. A total of 4,233 standard parking spaces will be activated in the fourth phase of the rollout, comprising 1,645 spaces in M10 and 2,588 in M17. Designated parking spaces for People of Determination will also be available. The expansion is intended to regulate the use of public parking and improve the management of available parking capacity, while reducing congestion and random parking, improving traffic flow and facilitating access to establishments in the area. Musaffah, one of Abu Dhabi’s major industrial and commercial areas, experiences heavy traffic throughout the day due to its range of economic and service activities and the large number of employees and visitors. The parking measures are also intended to support economic and commercial activity by creating a more organised environment and making it easier to move between different locations in the area. Standard parking spaces covered by the new phase will cost AED 2 per hour. Motorists can pay through the Darb and TAMM apps.",
-      "url": "https://www.emirates247.com/uae/paid-parking-to-be-activated-in-abu-dhabis-musaffah-sectors-m10-and-m17/7588",
-      "published_at": "2026-11-09T09:26:00+00:00"
-    },
-    "source_published_at": "2026-11-09T09:26:00+00:00",
-    "source_retrieved_at": "2026-11-11T02:21:15.288611+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "Paid parking will be introduced in Abu Dhabi's Musaffah sectors M10 and M17 from 16 November 2026.",
-          "supported": true,
-          "evidence": [
-            0,
-            1,
-            2
-          ]
-        },
-        {
-          "claim": "In the fourth phase of the paid parking system expansion, 4,233 parking spaces will be activated in Musaffah, with 1,645 in sector M10 and 2,588 in sector M17.",
-          "supported": true,
-          "evidence": [
-            3,
-            4
-          ]
-        },
-        {
-          "claim": "The cost of a standard parking space will be 2 dirhams per hour.",
-          "supported": true,
-          "evidence": [
-            9
-          ]
-        },
-        {
-          "claim": "Paid parking will help regulate the use of public parking, reduce congestion, and improve traffic flow in one of Abu Dhabi's major industrial and commercial areas.",
-          "supported": true,
-          "evidence": [
-            6,
-            7
-          ]
-        },
-        {
-          "claim": "Payment for parking is possible through the Darb and TAMM apps.",
-          "supported": true,
-          "evidence": [
-            10
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Paid parking to be activated in Abu Dhabi's Musaffah sectors M10 and M17"
-        },
-        {
-          "id": 1,
-          "text": "Abu Dhabi: Q Mobility, the company that manages and operates Abu Dhabi’s public parking and Darb road toll system, has announced that paid parking will be introduced in two more sectors of Musaffah from 16 November 2026."
-        },
-        {
-          "id": 2,
-          "text": "The move, covering sectors M10 and M17, will be implemented under the regulatory supervision of the Integrated Transport Centre (Abu Dhabi Mobility), an affiliate of the Department of Municipalities and Transport."
-        },
-        {
-          "id": 3,
-          "text": "It forms part of a gradual expansion of the paid parking system that began in January 2026."
-        },
-        {
-          "id": 4,
-          "text": "A total of 4,233 standard parking spaces will be activated in the fourth phase of the rollout, comprising 1,645 spaces in M10 and 2,588 in M17."
-        },
-        {
-          "id": 5,
-          "text": "Designated parking spaces for People of Determination will also be available."
-        },
-        {
-          "id": 6,
-          "text": "The expansion is intended to regulate the use of public parking and improve the management of available parking capacity, while reducing congestion and random parking, improving traffic flow and facilitating access to establishments in the area."
-        },
-        {
-          "id": 7,
-          "text": "Musaffah, one of Abu Dhabi’s major industrial and commercial areas, experiences heavy traffic throughout the day due to its range of economic and service activities and the large number of employees and visitors."
-        },
-        {
-          "id": 8,
-          "text": "The parking measures are also intended to support economic and commercial activity by creating a more organised environment and making it easier to move between different locations in the area."
-        },
-        {
-          "id": 9,
-          "text": "Standard parking spaces covered by the new phase will cost AED 2 per hour."
-        },
-        {
-          "id": 10,
-          "text": "Motorists can pay through the Darb and TAMM apps."
-        }
-      ],
-      "source_hash": "8fcb96c08a9ebe2334fc85a7aa6b87835489b62c9e86f6e790e504bef1b8618d",
-      "summary_hash": "93aef137a6f4f11fd5588b3e08137f45ddb95235efea83ac4cbfb61070d0e238",
-      "checked_at": "2026-11-11T02:21:29.355688+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "Paid parking to be activated in Abu Dhabi's Musaffah sectors M10 and M17",
-    "summary_ru": "<b>🚗 В Абу-Даби введут платную парковку в секторах Мусаффа M10 и M17 с 16 ноября 2026 года</b>\n\n💰 В рамках четвёртой фазы расширения системы платной парковки в Мусаффа будет активировано 4 233 парковочных места, из них 1 645 в секторе M10 и 2 588 в M17. Стоимость стандартного парковочного места составит 2 дирхама в час.\n\n💳 Платная парковка поможет регулировать использование общественных парковок, снизить заторы и улучшить движение транспорта в одном из крупных промышленных и коммерческих районов Абу-Даби. Оплата возможна через приложения Darb и TAMM.",
-    "published": "2026-11-11T02:21:25.607419+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae/paid-parking-to-be-activated-in-abu-dhabis-musaffah-sectors-m10-and-m17/7588"
-    ],
-    "lang": "en",
-    "content_hash": "4b2cff68673f300d61ad75f48e708a32",
-    "strict_hash": "4b2cff68673f300d61ad75f48e708a32",
-    "fuzzy_hash": "1655d3d76b0ad925d6c38688ad8a8cbd",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 100,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о введении платной парковки в новых секторах Мусаффа в Абу-Даби соответствует тематике транспорта и городских услуг."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/09/11889.webp",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-11-11T02:22:00.944878+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1761
-    },
-    "published_at": "2026-11-11T02:22:00.962972+00:00",
-    "source_url": "https://www.emirates247.com/uae/paid-parking-to-be-activated-in-abu-dhabis-musaffah-sectors-m10-and-m17/7588",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "Hamdan bin Mohammed chairs The Executive Council meeting, approves major public projects in Dubai worth over AED11 billion",
       "text": "DUBAI, 10th November, 2026 (WAM) -- H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, Deputy Prime Minister, Minister of Defence, and Chairman of The Executive Council of Dubai, approved a plan to develop community services and facilities through 2040 with a budget of AED9.59 billion, and the extension of the Dubai Metro to Al Maktoum International Airport City with a budget of AED2 billion.During a meeting held as part of the UAE Annual Government Meetings 2026, The Executive Council also approved the findings of a study on the future of Dubai’s real estate market and the investment policy relating to endowments and minors’ funds.H.H. Sheikh Hamdan affirmed that, guided by the vision of His Highness Sheikh Mohammed bin Rashid Al Maktoum, Vice President, Prime Minister and Ruler of Dubai, Dubai continues to invest in future-ready infrastructure and integrated community services, turning the Dubai Plan 2033 that encompasses the Dubai Economic Agenda (D33) and the Dubai Social Agenda 33 into projects that keep pace with the emirate’s growth.H.H. Sheikh Hamdan said, “The stability and prosperity of our community remain our priority. We approved a comprehensive plan to develop integrated public services and facilities that foster social cohesion. Our goal is for the people of Dubai to experience the benefits of the city’s growth in their everyday lives.”On the Dubai Metro extension, H.H. Sheikh Hamdan said, “Al Maktoum International Airport City is one of our most significant strategic projects, reinforcing Dubai’s position as a global aviation hub. The extension is part of an integrated transport system that matches the ambitions of this global project. We continue to invest in infrastructure that anticipates future aspirations, connects the emirate and strengthens Dubai’s competitiveness.”On the real estate sector, H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum said, “Dubai’s real estate sector continues to demonstrate strong, resilient performance, bolstered by investor confidence and diverse range of investment opportunities. The findings of the new study will guide policy and development decisions made with the private sector, supporting the Dubai Real Estate Sector Strategy 2033 and further solidifying Dubai’s position as one of the world’s most competitive and sustainable real estate markets.”H.H. Sheikh Hamdan stressed the importance of strengthening the management and investment of endowment assets and minors’ funds at The Endowment and Minors’ Trust Foundation in Dubai (Awqaf Dubai), to safeguard assets, optimise investment returns and ensure sustainable benefits.H.H. Sheikh Hamdan said, “Dubai has established a pioneering model for endowment initiatives and the management of minors’ funds, with endowment assets reaching AED13.5 billion in 2025. We remain committed to advancing this model to safeguard and grow the assets while optimising their social impact. We have directed Awqaf Dubai to diversify the investment portfolio and strengthen private sector partnerships, securing sustainable returns for beneficiaries and the wider community.”The meeting was attended by H.H. Sheikh Maktoum bin Mohammed bin Rashid Al Maktoum, First Deputy Ruler of Dubai, Deputy Prime Minister and Minister of Finance, and H.H. Sheikh Ahmed bin Mohammed bin Rashid Al Maktoum, Second Deputy Ruler of Dubai.The community services plan aims to ensure the efficient and equitable distribution of public services and facilities across existing and planned residential communities, meeting the needs of Dubai’s citizens and residents as the city continues to develop.The plan will be implemented under the supervision of the Supreme Committee for Urban Planning in Dubai, in coordination with Dubai Municipality, in line with the Dubai Social Agenda 33 and the Dubai 2040 Urban Master Plan. It will be rolled out in phases, prioritising residential areas for citizens.It includes essential facilities for safety, security, healthcare, education and sports, alongside amenities for senior Emiratis and spaces for family and community activities, improving access to services, meeting the needs of all generations and strengthening family bonds and social cohesion.The Dubai Metro extension will give rise to a 3-kilometre route with two new stations, linking Route 2020 to Al Maktoum International Airport City.The project involves a collaboration between Dubai’s Roads and Transport Authority (RTA) and the Dubai Engineering Projects Establishment. Services are scheduled to begin in 2031.The extended route will connect to the West Terminal of Al Maktoum International Airport, linking with the airport express line and Etihad Rail’s high-speed rail network.It will make travel easier for passengers, airport staff and visitors; improve traffic flow on surrounding roads, and ease access to urban centres across the emirate.The study on the future of Dubai’s real estate market was conducted by the Dubai Land Department. It supports the Dubai Real Estate Sector Strategy 2033, which aims to double the sector’s contribution to Dubai’s GDP to AED73 billion, increase the volume of real estate transactions by 70% to bring the market’s total value to AED1 trillion, and double the value of real estate portfolios to AED20 billion.The study shows that residential occupancy stands at 97%, with retail occupancy at 98% and office occupancy currently at 94%, respectively.It projects the development of 365,000 new residential units and approximately 1.1 million square metres of office and retail space by 2030, providing developers insights to guide investment and development planning, enhance projects quality, accelerate delivery, and strengthen investor confidence.The study also reflects Dubai’s data-driven approach to real estate market planning, using market indicators to inform policies, respond to evolving demand and maintain a balance between supply and demand.This is supported by an adaptive regulatory framework, integrated digital services, and strong partnerships with developers and investors.The investment policy presented by Awqaf Dubai aligns with the economic and social priorities of Dubai Plan 2033, with a focus on safeguarding and growing assets to ensure sustainable benefits for beneficiaries and future generations.By 2030, the policy targets an increase of AED10 billion in the value of the real estate portfolio and over 35% growth in the securities portfolio.The policy sets out a diversified investment approach aimed at optimising returns while managing risks and strengthening private sector participation, in accordance with Sharia principles.Real estate investments will span residential, commercial, healthcare, industrial and educational developments, as well as exhibition and sports facilities, in alignment with the Dubai 2040 Urban Master Plan.",
       "url": "https://www.wam.ae/en/article/c36ot7u-hamdan-bin-mohammed-chairs-the-executive-council",
@@ -17193,6 +16714,268 @@
     },
     "published_at": "2026-12-10T16:26:41.058526+00:00",
     "source_url": "https://www.zawya.com/en/press-release/companies-news/careem-launches-askcareem-the-everything-agent-for-the-real-world-2907041",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "How to use Dubai AI on the DubaiNow app: Pay bills and traffic fines and renew tenancy contracts by chat",
+      "text": "Dubai: When you need to urgently pay a bill or check the fine print on your tenancy contract, you now have a convenient way of skipping all the steps, and going straight to service completion. Let Dubai AI make the process seamless and convenient, on the DubaiNow app. Here’s what you need to know about the newly upgraded agentic AI solution, and how its transforming digital services. What is Dubai AI? In October 2023 , Digital Dubai – the government authority responsible for driving digital transformation across the city – in partnership with the Dubai Centre for Artificial Intelligence (DCAI), announced the launch of Dubai AI, a generative artificial intelligence-powered city concierge that offers comprehensive information and services. Since then, Dubai AI has received significant upgrades, culminating in this year’s GITEX Global, where Digital Dubai showcased the full repertoire of Dubai AI’s capabilities. The concierge now features a complete agentic AI experience, moving from simply answering questions to taking action on approved tasks. Where can I find Dubai AI? The Dubai AI smart assistant can now be accessed via DubaiNow, the city’s official, integrated government services app. How does Dubai AI work? On the DubaiNow app, Dubai AI helps users find the information they need, and complete government services in minutes. The agentic AI assistant allows users to request services in both Arabic and English, and either via voice input or in writing. Here are some functionalities of Dubai AI, available on the DubaiNow app: It connects with UAE PASS, working alongside your digital identity so its services can run with your verified profile and your pre-set permissions. It answers questions about the city and related services, by integrating with government entities across a range of sectors, like health, education, municipal services, real estate, tourism and more. The information is pulled in real time, from official sources, making its data accurate and relevant. It completes tasks on your behalf, letting you carry out eligible services through a convenient chat feature, rather than manually searching through menus. What kinds of services can I access through Dubai AI? A number of services are available via Dubai AI, with more being added continuously. Currently, available services include: Viewing and paying outstanding bills. Checking and paying traffic fines. Renewing vehicle registration. Viewing and renewing tenancy contracts. Checking what documents are required to obtain a visa, a licence, or a tenancy contract. Viewing the weather. Finding local tourism and sports events. How do I access Dubai AI? To use Dubai AI, follow these steps: Download the DubaiNow app from the Google Play Store or Apple App Store. Sign in with your UAE PASS. Tap the Dubai AI icon in the bottom utility tray of the app to initiate a new session. Type or speak your request in English or Arabic, and respond to any follow-up questions by the smart assistant. Review the calculated fees, attached documents or generated payment link before authorising the transaction.",
+      "url": "https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665",
+      "published_at": "2026-12-10T07:38:00+00:00"
+    },
+    "source_published_at": "2026-12-10T07:38:00+00:00",
+    "source_retrieved_at": "2026-12-11T04:36:01.088198+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "В Дубае запустили цифрового помощника Dubai AI в приложении DubaiNow",
+          "supported": true,
+          "evidence": [
+            5,
+            9
+          ]
+        },
+        {
+          "claim": "Через Dubai AI в приложении DubaiNow можно быстро оплачивать счета и штрафы, а также продлевать договоры аренды",
+          "supported": true,
+          "evidence": [
+            19,
+            20,
+            22
+          ]
+        },
+        {
+          "claim": "Помощник работает на английском и арабском языках, принимает голосовые и текстовые запросы",
+          "supported": true,
+          "evidence": [
+            12
+          ]
+        },
+        {
+          "claim": "Для использования нужно войти через UAE PASS",
+          "supported": true,
+          "evidence": [
+            13,
+            28
+          ]
+        },
+        {
+          "claim": "Dubai AI помогает выполнить услуги напрямую через чат, экономя время на поиски и оформление",
+          "supported": true,
+          "evidence": [
+            16,
+            29,
+            30
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "How to use Dubai AI on the DubaiNow app: Pay bills and traffic fines and renew tenancy contracts by chat"
+        },
+        {
+          "id": 1,
+          "text": "Dubai: When you need to urgently pay a bill or check the fine print on your tenancy contract, you now have a convenient way of skipping all the steps, and going straight to service completion."
+        },
+        {
+          "id": 2,
+          "text": "Let Dubai AI make the process seamless and convenient, on the DubaiNow app."
+        },
+        {
+          "id": 3,
+          "text": "Here’s what you need to know about the newly upgraded agentic AI solution, and how its transforming digital services."
+        },
+        {
+          "id": 4,
+          "text": "What is Dubai AI?"
+        },
+        {
+          "id": 5,
+          "text": "In October 2023 , Digital Dubai – the government authority responsible for driving digital transformation across the city – in partnership with the Dubai Centre for Artificial Intelligence (DCAI), announced the launch of Dubai AI, a generative artificial intelligence-powered city concierge that offers comprehensive information and services."
+        },
+        {
+          "id": 6,
+          "text": "Since then, Dubai AI has received significant upgrades, culminating in this year’s GITEX Global, where Digital Dubai showcased the full repertoire of Dubai AI’s capabilities."
+        },
+        {
+          "id": 7,
+          "text": "The concierge now features a complete agentic AI experience, moving from simply answering questions to taking action on approved tasks."
+        },
+        {
+          "id": 8,
+          "text": "Where can I find Dubai AI?"
+        },
+        {
+          "id": 9,
+          "text": "The Dubai AI smart assistant can now be accessed via DubaiNow, the city’s official, integrated government services app."
+        },
+        {
+          "id": 10,
+          "text": "How does Dubai AI work?"
+        },
+        {
+          "id": 11,
+          "text": "On the DubaiNow app, Dubai AI helps users find the information they need, and complete government services in minutes."
+        },
+        {
+          "id": 12,
+          "text": "The agentic AI assistant allows users to request services in both Arabic and English, and either via voice input or in writing."
+        },
+        {
+          "id": 13,
+          "text": "Here are some functionalities of Dubai AI, available on the DubaiNow app: It connects with UAE PASS, working alongside your digital identity so its services can run with your verified profile and your pre-set permissions."
+        },
+        {
+          "id": 14,
+          "text": "It answers questions about the city and related services, by integrating with government entities across a range of sectors, like health, education, municipal services, real estate, tourism and more."
+        },
+        {
+          "id": 15,
+          "text": "The information is pulled in real time, from official sources, making its data accurate and relevant."
+        },
+        {
+          "id": 16,
+          "text": "It completes tasks on your behalf, letting you carry out eligible services through a convenient chat feature, rather than manually searching through menus."
+        },
+        {
+          "id": 17,
+          "text": "What kinds of services can I access through Dubai AI?"
+        },
+        {
+          "id": 18,
+          "text": "A number of services are available via Dubai AI, with more being added continuously."
+        },
+        {
+          "id": 19,
+          "text": "Currently, available services include: Viewing and paying outstanding bills."
+        },
+        {
+          "id": 20,
+          "text": "Checking and paying traffic fines."
+        },
+        {
+          "id": 21,
+          "text": "Renewing vehicle registration."
+        },
+        {
+          "id": 22,
+          "text": "Viewing and renewing tenancy contracts."
+        },
+        {
+          "id": 23,
+          "text": "Checking what documents are required to obtain a visa, a licence, or a tenancy contract."
+        },
+        {
+          "id": 24,
+          "text": "Viewing the weather."
+        },
+        {
+          "id": 25,
+          "text": "Finding local tourism and sports events."
+        },
+        {
+          "id": 26,
+          "text": "How do I access Dubai AI?"
+        },
+        {
+          "id": 27,
+          "text": "To use Dubai AI, follow these steps: Download the DubaiNow app from the Google Play Store or Apple App Store."
+        },
+        {
+          "id": 28,
+          "text": "Sign in with your UAE PASS."
+        },
+        {
+          "id": 29,
+          "text": "Tap the Dubai AI icon in the bottom utility tray of the app to initiate a new session."
+        },
+        {
+          "id": 30,
+          "text": "Type or speak your request in English or Arabic, and respond to any follow-up questions by the smart assistant."
+        },
+        {
+          "id": 31,
+          "text": "Review the calculated fees, attached documents or generated payment link before authorising the transaction."
+        }
+      ],
+      "source_hash": "5bcb5dc8434637a8eb37b29cc6cc192f549574ef4270085546a78f68084a6d45",
+      "summary_hash": "83b115e74180dae6aed467a093b579879d377a1dac0c37b928fc3fc07dc4cf99",
+      "checked_at": "2026-12-11T04:36:19.676276+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "emirates247.com",
+    "title": "How to use Dubai AI on the DubaiNow app: Pay bills and traffic fines and renew tenancy contracts by chat",
+    "summary_ru": "<b>🚇 В Дубае запустили цифрового помощника Dubai AI в приложении DubaiNow</b>\n\n🏠 Теперь через Dubai AI в приложении DubaiNow можно быстро оплачивать счета и штрафы, а также продлевать договоры аренды. Помощник работает на английском и арабском языках, принимает голосовые и текстовые запросы.\n\nДля использования нужно войти через UAE PASS, после чего Dubai AI поможет выполнить услуги напрямую через чат, экономя время на поиски и оформление.",
+    "published": "2026-12-11T04:36:14.164054+00:00",
+    "source_urls": [
+      "https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665"
+    ],
+    "lang": "en",
+    "content_hash": "12264ff030c71c6d4ecbbe870ea8c6fb",
+    "strict_hash": "12264ff030c71c6d4ecbbe870ea8c6fb",
+    "fuzzy_hash": "ac8b23c8d49a8db695417eb961b6964c",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о запуске и возможностях цифрового помощника Dubai AI в приложении DubaiNow соответствует тематике транспорта, услуг и технологий в Дубае."
+      }
+    },
+    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/12/10/13689.webp",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-11T04:36:51.569675+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1851,
+      "animated_headline": false,
+      "with_image": true
+    },
+    "published_at": "2026-12-11T04:36:51.585473+00:00",
+    "source_url": "https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665",
     "summary": "",
     "summary_en": "",
     "source_names": [],
