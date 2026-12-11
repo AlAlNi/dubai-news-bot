@@ -1,43 +1,4 @@
 {
-  "144d70038eb2f998f0d21a4458fe0a8e76eefb598c3965f1d3eb6103f5573270": {
-    "saved_at": "2026-12-04T06:32:45.106048+00:00",
-    "result": {
-      "id": "chatcmpl-ErH8VDYDpHrN5YtpV35tGuU76h509",
-      "object": "chat.completion",
-      "created": 1796365963,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In 2026, the number of beneficiaries of Salik's toll fee exemption exceeded 21 thousand people.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The renewal process for toll fee exemption became automatic without requiring submission of additional documents.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The service is available to holders of People of Determination Card and Sanad Card.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Salik notifies customers about renewal and the need to update documents in advance.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Salik improved service accessibility through its website and app supporting W3C Level A accessibility standards, and also via call center.\",\"supported\":true,\"evidence\":[4,5]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1130,
-        "completion_tokens": 182,
-        "total_tokens": 1312,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_0f260f07ec"
-    }
-  },
   "3e283e2388fbcf6cd47d39fa2fe584643fd7174ab203bbb7dd4393b05b4c6a3e": {
     "saved_at": "2026-12-04T15:30:01.452593+00:00",
     "result": {
@@ -1011,6 +972,45 @@
       },
       "service_tier": "default",
       "system_fingerprint": "fp_cf00d8e23a"
+    }
+  },
+  "e25223080415cff900b36d51cc6d5cd4d928371184ed470b6775a3dbcce3ccd9": {
+    "saved_at": "2026-12-11T09:24:21.097538+00:00",
+    "result": {
+      "id": "chatcmpl-Etr9NvskW54vIwhgZSAlb0IG6PMGy",
+      "object": "chat.completion",
+      "created": 1796981057,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"DXB готовится принять 7 миллионов пассажиров в декабре\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Самым загруженным днем станет 19 декабря с прогнозируемым пассажиропотоком в 262 тысячи человек\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Прямые рейсы составят около 58% от общего трафика, а пересадки — 42%\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"В последние две недели декабря ожидается больше прибывающих, чем вылетающих пассажиров\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"В городе проходят международные события, привлекающие туристов\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Возобновили работу многие международные авиакомпании\",\"supported\":true,\"evidence\":[4]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 906,
+        "completion_tokens": 208,
+        "total_tokens": 1114,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_53dbbd0919"
     }
   }
 }

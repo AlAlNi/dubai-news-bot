@@ -1,1 +1,143 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "DXB prepares to welcome 7 million travellers during December",
+      "text": "DUBAI, 10th December, 2026 (WAM) -- Dubai International (DXB) is expected to handle 7 million passengers in December, with Saturday, 19th December, forecast to be the busiest day of the month, with an estimated 262,000 passengers.Direct traffic is expected to take the lead, accounting for up to 58 percent of all traffic during the season, with connecting journeys making up the remaining 42 percent. For the last two weeks of December, more guests are expected to fly into Dubai than outbound traffic, with the gap widening in the final days of the year. Across the month, arrivals are forecast to account for 51 percent of direct traffic and departures 49 percent. Dubai’s winter weather and a packed calendar of international events, including entertainment, sports and trade are drawing visitors to the city.Guests have more choice this winter following the resumption of services from international carriers including British Airways, Air France, Lufthansa, Eurowings, Royal Air Maroc, SunExpress and Philippine Airlines among others.Dubai Airports is working with airlines, commercial partners, government authorities and airport service teams to keep guests moving seamlessly through DXB during the holiday rush.",
+      "url": "https://www.wam.ae/en/article/c3ojsy2-dxb-prepares-welcome-million-travellers-during",
+      "published_at": "2026-12-10T09:12:34+00:00"
+    },
+    "source_published_at": "2026-12-10T09:12:34+00:00",
+    "source_retrieved_at": "2026-12-11T09:23:56.021728+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source passages.",
+      "claims": [
+        {
+          "claim": "DXB готовится принять 7 миллионов пассажиров в декабре",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Самым загруженным днем станет 19 декабря с прогнозируемым пассажиропотоком в 262 тысячи человек",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Прямые рейсы составят около 58% от общего трафика, а пересадки — 42%",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "В последние две недели декабря ожидается больше прибывающих, чем вылетающих пассажиров",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        },
+        {
+          "claim": "В городе проходят международные события, привлекающие туристов",
+          "supported": true,
+          "evidence": [
+            4
+          ]
+        },
+        {
+          "claim": "Возобновили работу многие международные авиакомпании",
+          "supported": true,
+          "evidence": [
+            4
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "DXB prepares to welcome 7 million travellers during December"
+        },
+        {
+          "id": 1,
+          "text": "DUBAI, 10th December, 2026 (WAM) -- Dubai International (DXB) is expected to handle 7 million passengers in December, with Saturday, 19th December, forecast to be the busiest day of the month, with an estimated 262,000 passengers.Direct traffic is expected to take the lead, accounting for up to 58 percent of all traffic during the season, with connecting journeys making up the remaining 42 percent."
+        },
+        {
+          "id": 2,
+          "text": "For the last two weeks of December, more guests are expected to fly into Dubai than outbound traffic, with the gap widening in the final days of the year."
+        },
+        {
+          "id": 3,
+          "text": "Across the month, arrivals are forecast to account for 51 percent of direct traffic and departures 49 percent."
+        },
+        {
+          "id": 4,
+          "text": "Dubai’s winter weather and a packed calendar of international events, including entertainment, sports and trade are drawing visitors to the city.Guests have more choice this winter following the resumption of services from international carriers including British Airways, Air France, Lufthansa, Eurowings, Royal Air Maroc, SunExpress and Philippine Airlines among others.Dubai Airports is working with airlines, commercial partners, government authorities and airport service teams to keep guests moving seamlessly through DXB during the holiday rush."
+        }
+      ],
+      "source_hash": "eb7cebcc9945b9a3983e5f402f80fc915d5a76e59f37ed0ca49c0c03bd6cc4e7",
+      "summary_hash": "ffa690d6d6648cb0e23666349f0718ba40b575f38dc77bb0bd6153cb3fe0d22d",
+      "checked_at": "2026-12-11T09:24:21.097523+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "wam.ae",
+    "title": "DXB prepares to welcome 7 million travellers during December",
+    "summary_ru": "<b>🚇 DXB готовится принять 7 миллионов пассажиров в декабре</b>\n\n📅 В декабре 2026 года международный аэропорт Дубая ожидает обслуживание 7 миллионов пассажиров. Самым загруженным днем станет 19 декабря с прогнозируемым пассажиропотоком в 262 тысячи человек.\n\n✈️ Прямые рейсы составят около 58% от общего трафика, а пересадки — 42%. В последние две недели декабря ожидается больше прибывающих, чем вылетающих пассажиров. В городе проходят международные события, привлекающие туристов, а также возобновили работу многие международные авиакомпании.",
+    "published": "2026-12-11T09:24:03.925898+00:00",
+    "source_urls": [
+      "https://www.wam.ae/en/article/c3ojsy2-dxb-prepares-welcome-million-travellers-during"
+    ],
+    "lang": "en",
+    "content_hash": "53e0b7d6fecc4b043e7096a8fad92aac",
+    "strict_hash": "53e0b7d6fecc4b043e7096a8fad92aac",
+    "fuzzy_hash": "39096c583dc1d3b09722a4452bd872e8",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о прогнозируемом пассажиропотоке в аэропорту Дубая в декабре соответствует тематике транспорта и туризма."
+      }
+    },
+    "image_url": "https://www.wam.ae/assets/images/logo/logo.png",
+    "slot_target": "evening"
+  }
+]
