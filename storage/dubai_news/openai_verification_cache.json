@@ -973,5 +973,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_cf00d8e23a"
     }
+  },
+  "d73a507be35c91a9e8990c138725361596cb4371b757e0a183ebc4635fd448c4": {
+    "saved_at": "2026-12-11T04:36:19.676292+00:00",
+    "result": {
+      "id": "chatcmpl-Etmeeov8d0FcrD5zUVG8ZfLEz0rH2",
+      "object": "chat.completion",
+      "created": 1796963776,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае запустили цифрового помощника Dubai AI в приложении DubaiNow\",\"supported\":true,\"evidence\":[5,9]},{\"claim\":\"Через Dubai AI в приложении DubaiNow можно быстро оплачивать счета и штрафы, а также продлевать договоры аренды\",\"supported\":true,\"evidence\":[19,20,22]},{\"claim\":\"Помощник работает на английском и арабском языках, принимает голосовые и текстовые запросы\",\"supported\":true,\"evidence\":[12]},{\"claim\":\"Для использования нужно войти через UAE PASS\",\"supported\":true,\"evidence\":[13,28]},{\"claim\":\"Dubai AI помогает выполнить услуги напрямую через чат, экономя время на поиски и оформление\",\"supported\":true,\"evidence\":[16,29,30]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1535,
+        "completion_tokens": 193,
+        "total_tokens": 1728,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_cf00d8e23a"
+    }
   }
 }
