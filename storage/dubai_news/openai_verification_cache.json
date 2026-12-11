@@ -1,43 +1,4 @@
 {
-  "3e283e2388fbcf6cd47d39fa2fe584643fd7174ab203bbb7dd4393b05b4c6a3e": {
-    "saved_at": "2026-12-04T15:30:01.452593+00:00",
-    "result": {
-      "id": "chatcmpl-ErPWQVOfoYJWD7LeMkcbjMbmSq5aJ",
-      "object": "chat.completion",
-      "created": 1796398198,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"DEWA полностью перевела услуги на ИИ за пять месяцев\",\"supported\":true,\"evidence\":[0,1,4]},{\"claim\":\"Власти Дубая объявили о полной трансформации 21 услуги Dubai Electricity and Water Authority (DEWA) в агентские сервисы на базе искусственного интеллекта за менее чем пять месяцев\",\"supported\":true,\"evidence\":[1,4]},{\"claim\":\"Это значительно превышает правительственную цель — 50% за два года\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"ИИ помогает ускорить обработку заявок, проверку документов и анализ данных, снижая участие человека и повышая качество обслуживания\",\"supported\":true,\"evidence\":[11,12]},{\"claim\":\"Время обработки разрешений на инфраструктурные проекты сократилось на 95%, что экономит более 4700 рабочих часов в год\",\"supported\":true,\"evidence\":[12,13]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1590,
-        "completion_tokens": 221,
-        "total_tokens": 1811,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_0f260f07ec"
-    }
-  },
   "c68c1705b24ecce8bf2440e252d77ad4386b0d81cc00f15e89b24e1275ba4ded": {
     "saved_at": "2026-12-04T22:52:01.850159+00:00",
     "result": {
@@ -1037,6 +998,45 @@
         "prompt_tokens": 760,
         "completion_tokens": 105,
         "total_tokens": 865,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_cf00d8e23a"
+    }
+  },
+  "922e3b426e9ab7820c55135ead54e628bebf2dd3e9d206e8ea8bd43b7a145e7e": {
+    "saved_at": "2026-12-11T16:24:05.005298+00:00",
+    "result": {
+      "id": "chatcmpl-EtxhaN3f8zEdlmbYXniaabOBXF1xO",
+      "object": "chat.completion",
+      "created": 1797006242,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае на выставке GITEX Global 2026 показали Rashid Simulator (RASIM) — виртуальную среду для имитации поверхности Луны.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Симулятор поможет командам тестировать системы ровера и планировать миссии для Emirates Lunar Mission.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"RASIM создан совместно Mohammed Bin Rashid Space Centre и Dubai Future Foundation.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Он использует реальные данные о лунном рельефе и моделирует гравитацию, освещение и взаимодействие ровера с поверхностью.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Это позволит отрабатывать операции и готовиться к возможным техническим проблемам.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Система будет интегрирована с наземными центрами управления, что повысит эффективность управления миссиями и поддержит долгосрочные цели космических программ ОАЭ.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1240,
+        "completion_tokens": 258,
+        "total_tokens": 1498,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
