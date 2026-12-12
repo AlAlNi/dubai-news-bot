@@ -1051,5 +1051,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_cf00d8e23a"
     }
+  },
+  "abf1a743602583764a5cd1e25f1f0d122eee44917bb26d1ef5fcc347482e95f1": {
+    "saved_at": "2026-12-12T09:24:06.984674+00:00",
+    "result": {
+      "id": "chatcmpl-EuDchdo5jZ9Fd1RAx6s8q3hRGpvUs",
+      "object": "chat.completion",
+      "created": 1797067443,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае запустили платформу для прогнозирования пробок на крупных мероприятиях\",\"supported\":true,\"evidence\":[2,9]},{\"claim\":\"Платформа EventLens использует искусственный интеллект и цифровые двойники для прогнозирования трафика, пассажирского спроса и разработки планов управления транспортом до начала событий\",\"supported\":true,\"evidence\":[2,4,5,6]},{\"claim\":\"Она анализирует исторические данные о поездках, числе посетителей и дорожной ситуации\",\"supported\":true,\"evidence\":[2,5]},{\"claim\":\"Параллельно работает система iMobility, которая в реальном времени отслеживает состояние транспорта и предлагает меры по регулированию движения\",\"supported\":true,\"evidence\":[2,10,11,12,13]},{\"claim\":\"Эти технологии помогают координировать работу такси, автобусов, метро и других видов транспорта в городе\",\"supported\":true,\"evidence\":[2,4,10,11]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1898,
+        "completion_tokens": 236,
+        "total_tokens": 2134,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_ce94230e8c"
+    }
   }
 }

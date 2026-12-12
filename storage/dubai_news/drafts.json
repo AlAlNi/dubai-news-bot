@@ -1,1 +1,191 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "Can Dubai predict traffic jams before a major event? RTA’s new tool puts it to the test",
+      "text": "Dubai: How long could taxi queues get at a major event, which roads are likely to face congestion and what happens if more visitors arrive than expected? Dubai’s Roads and Transport Authority (RTA) is using artificial intelligence (AI) to anticipate these challenges before they occur.Showcased at GITEX Global 2026, the newly introduced EventLens platform uses AI, big data analytics and digital twin technology to forecast traffic conditions, anticipate passenger demand and develop transport management plans ahead of major events.“Based on historical information, including travel times, visitor numbers, journey origins and destinations, and traffic conditions in recent years, the platform itself develops an event management plan,” Mohammed Al Ali, Director of the Enterprise Command and Control Centre (EC3) at RTA, told Gulf News..Alongside EventLens, RTA showcased iMobility, a separate platform that monitors Dubai’s transport network in real time, identifies disruptions and recommends responses, including traffic diversions and adjustments to public transport operations.“Previously, information was scattered across different systems. Today, it is unified in one platform. We generate 4.4 billion data points daily, bringing together taxis, buses, trams, Metro, marine transport and road traffic, allowing different operational teams to coordinate with each other,” Al Ali said..Predicting traffic before an event beginsAl Ali explained that EventLens uses agentic AI, a form of artificial intelligence capable of analysing information and carrying out multi-step tasks, to develop traffic management plans for major events. The platform uses digital twin technology – a virtual representation of the physical transport network – to visualise how traffic and passenger movements could unfold around an event venue.The team at RTA’s Command and Control Centre can enter the name of an event into the platform, which then draws on historical information, including visitor numbers, travel times, journey origins and destinations, and traffic conditions recorded over several years..The platform allows RTA to forecast peak arrival and departure hours, estimate visitor numbers during those periods and identify where visitors are likely to travel from. It can also predict taxi waiting times and queues at pick-up points, hourly passenger demand for Dubai Metro services and potential congestion at road entrances, exits and access ramps, while assessing parking requirements and identifying alternative parking locations.“These forecasts help authorities determine where additional resources may be needed and which areas could come under pressure during an event,” he said..Testing what could go wrong on the day“We can identify where people are coming from and compare conditions before and after implementing a plan to understand its impact. Based on these outcomes, we plan our event management on site and deploy our resources,” Al Ali said.By analysing Salik toll crossing data and nol card transactions, RTA can identify which parts of Dubai visitors are travelling from and how they reach an event venue. The platform can also simulate journeys involving multiple modes of transport, including how many passengers could arrive via Etihad Rail and then connect to the Dubai Metro to reach their destination.Depending on the forecast, the platform can recommend measures such as opening alternative car parks, organising parking entrances and exits, and adjusting Metro services to meet anticipated passenger demand. .It can also recommend deploying standby buses and additional shuttle services, establishing designated taxi hubs, deploying inspectors, encouraging visitors to use the Metro and coordinating police deployment at key intersections and roundabouts.The newly introduced platform is already in use and continues to be refined. Its simulations and forecasts are intended to support operational decisions, with actual traffic conditions depending on circumstances on the day..Monitoring Dubai’s roads and public transport in real timeWhile EventLens focuses on forecasting and advance planning, iMobility allows RTA to monitor and manage transport operations in real time, bringing taxis, buses, Metro, trams, marine transport and road traffic together within a single system.“We monitor whether buses are delayed, whether the Metro is running on time, where there is demand for taxis and whether a traffic intersection is affecting these modes of transport. Through smart analysis, the platform itself provides recommendations on how we can manage transport services and divert traffic,” Al Ali said.Each mode of transport continues to have its own operational control centre, while EC3 oversees the wider network. “Each individual operational control centre continues to do its own work, whether it is buses, taxis or traffic management, but they are all integrated here,” he explained.The platform’s traffic monitoring dashboard provides a citywide view of road conditions, displaying average vehicle speeds, congestion levels and the proportion of monitored roads experiencing slow-moving, congested or free-flowing traffic..What happens when a traffic accident occurs?“If there is an accident, the system itself will identify the response plan. Our response depends on the modes of transport affected and the stakeholders involved,” Al Ali said.When a road accident occurs, iMobility allows authorities to assess the incident’s severity, associated delays, traffic queue lengths and the number of vehicles affected. The dashboard also displays the status of the response and recovery, alongside information on road closures and diversions.By analysing the impact of an accident across different transport services, the platform can identify an appropriate response plan and the stakeholders that need to be involved..Dubai: Digital nol cards coming to Apple Wallet, bank card payments on public transport in 2027.Dubai's new nol–Jaywan card: Where you can use it, discounts and launch date.GITEX 2026: Where are traffic violations highest in Dubai? AI finds out.RTA Dubai App launches on ChatGPT for bus times, journeys",
+      "url": "https://gulfnews.com/uae/transport/can-dubai-predict-traffic-jams-before-a-major-event-rtas-new-tool-puts-it-to-the-test-1.500780383",
+      "published_at": "2026-12-11T13:49:19+00:00"
+    },
+    "source_published_at": "2026-12-11T13:49:19+00:00",
+    "source_retrieved_at": "2026-12-12T09:23:55.272463+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "В Дубае запустили платформу для прогнозирования пробок на крупных мероприятиях",
+          "supported": true,
+          "evidence": [
+            2,
+            9
+          ]
+        },
+        {
+          "claim": "Платформа EventLens использует искусственный интеллект и цифровые двойники для прогнозирования трафика, пассажирского спроса и разработки планов управления транспортом до начала событий",
+          "supported": true,
+          "evidence": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Она анализирует исторические данные о поездках, числе посетителей и дорожной ситуации",
+          "supported": true,
+          "evidence": [
+            2,
+            5
+          ]
+        },
+        {
+          "claim": "Параллельно работает система iMobility, которая в реальном времени отслеживает состояние транспорта и предлагает меры по регулированию движения",
+          "supported": true,
+          "evidence": [
+            2,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "claim": "Эти технологии помогают координировать работу такси, автобусов, метро и других видов транспорта в городе",
+          "supported": true,
+          "evidence": [
+            2,
+            4,
+            10,
+            11
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Can Dubai predict traffic jams before a major event? RTA’s new tool puts it to the test"
+        },
+        {
+          "id": 1,
+          "text": "Dubai: How long could taxi queues get at a major event, which roads are likely to face congestion and what happens if more visitors arrive than expected?"
+        },
+        {
+          "id": 2,
+          "text": "Dubai’s Roads and Transport Authority (RTA) is using artificial intelligence (AI) to anticipate these challenges before they occur.Showcased at GITEX Global 2026, the newly introduced EventLens platform uses AI, big data analytics and digital twin technology to forecast traffic conditions, anticipate passenger demand and develop transport management plans ahead of major events.“Based on historical information, including travel times, visitor numbers, journey origins and destinations, and traffic conditions in recent years, the platform itself develops an event management plan,” Mohammed Al Ali, Director of the Enterprise Command and Control Centre (EC3) at RTA, told Gulf News..Alongside EventLens, RTA showcased iMobility, a separate platform that monitors Dubai’s transport network in real time, identifies disruptions and recommends responses, including traffic diversions and adjustments to public transport operations.“Previously, information was scattered across different systems."
+        },
+        {
+          "id": 3,
+          "text": "Today, it is unified in one platform."
+        },
+        {
+          "id": 4,
+          "text": "We generate 4.4 billion data points daily, bringing together taxis, buses, trams, Metro, marine transport and road traffic, allowing different operational teams to coordinate with each other,” Al Ali said..Predicting traffic before an event beginsAl Ali explained that EventLens uses agentic AI, a form of artificial intelligence capable of analysing information and carrying out multi-step tasks, to develop traffic management plans for major events."
+        },
+        {
+          "id": 5,
+          "text": "The platform uses digital twin technology – a virtual representation of the physical transport network – to visualise how traffic and passenger movements could unfold around an event venue.The team at RTA’s Command and Control Centre can enter the name of an event into the platform, which then draws on historical information, including visitor numbers, travel times, journey origins and destinations, and traffic conditions recorded over several years..The platform allows RTA to forecast peak arrival and departure hours, estimate visitor numbers during those periods and identify where visitors are likely to travel from."
+        },
+        {
+          "id": 6,
+          "text": "It can also predict taxi waiting times and queues at pick-up points, hourly passenger demand for Dubai Metro services and potential congestion at road entrances, exits and access ramps, while assessing parking requirements and identifying alternative parking locations.“These forecasts help authorities determine where additional resources may be needed and which areas could come under pressure during an event,” he said..Testing what could go wrong on the day“We can identify where people are coming from and compare conditions before and after implementing a plan to understand its impact."
+        },
+        {
+          "id": 7,
+          "text": "Based on these outcomes, we plan our event management on site and deploy our resources,” Al Ali said.By analysing Salik toll crossing data and nol card transactions, RTA can identify which parts of Dubai visitors are travelling from and how they reach an event venue."
+        },
+        {
+          "id": 8,
+          "text": "The platform can also simulate journeys involving multiple modes of transport, including how many passengers could arrive via Etihad Rail and then connect to the Dubai Metro to reach their destination.Depending on the forecast, the platform can recommend measures such as opening alternative car parks, organising parking entrances and exits, and adjusting Metro services to meet anticipated passenger demand."
+        },
+        {
+          "id": 9,
+          "text": ".It can also recommend deploying standby buses and additional shuttle services, establishing designated taxi hubs, deploying inspectors, encouraging visitors to use the Metro and coordinating police deployment at key intersections and roundabouts.The newly introduced platform is already in use and continues to be refined."
+        },
+        {
+          "id": 10,
+          "text": "Its simulations and forecasts are intended to support operational decisions, with actual traffic conditions depending on circumstances on the day..Monitoring Dubai’s roads and public transport in real timeWhile EventLens focuses on forecasting and advance planning, iMobility allows RTA to monitor and manage transport operations in real time, bringing taxis, buses, Metro, trams, marine transport and road traffic together within a single system.“We monitor whether buses are delayed, whether the Metro is running on time, where there is demand for taxis and whether a traffic intersection is affecting these modes of transport."
+        },
+        {
+          "id": 11,
+          "text": "Through smart analysis, the platform itself provides recommendations on how we can manage transport services and divert traffic,” Al Ali said.Each mode of transport continues to have its own operational control centre, while EC3 oversees the wider network."
+        },
+        {
+          "id": 12,
+          "text": "“Each individual operational control centre continues to do its own work, whether it is buses, taxis or traffic management, but they are all integrated here,” he explained.The platform’s traffic monitoring dashboard provides a citywide view of road conditions, displaying average vehicle speeds, congestion levels and the proportion of monitored roads experiencing slow-moving, congested or free-flowing traffic..What happens when a traffic accident occurs?“If there is an accident, the system itself will identify the response plan."
+        },
+        {
+          "id": 13,
+          "text": "Our response depends on the modes of transport affected and the stakeholders involved,” Al Ali said.When a road accident occurs, iMobility allows authorities to assess the incident’s severity, associated delays, traffic queue lengths and the number of vehicles affected."
+        },
+        {
+          "id": 14,
+          "text": "The dashboard also displays the status of the response and recovery, alongside information on road closures and diversions.By analysing the impact of an accident across different transport services, the platform can identify an appropriate response plan and the stakeholders that need to be involved..Dubai: Digital nol cards coming to Apple Wallet, bank card payments on public transport in 2027.Dubai's new nol–Jaywan card: Where you can use it, discounts and launch date.GITEX 2026: Where are traffic violations highest in Dubai?"
+        },
+        {
+          "id": 15,
+          "text": "AI finds out.RTA Dubai App launches on ChatGPT for bus times, journeys"
+        }
+      ],
+      "source_hash": "41c4f139d78ff39c9cd4f3e6bbb4ca159abf0979a7e91c3113c5a1ed78e0ac29",
+      "summary_hash": "9c69b510b5909cff6f93d4699f7770f9cee2dade7711c905283d5c90edd89fee",
+      "checked_at": "2026-12-12T09:24:06.984657+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "Can Dubai predict traffic jams before a major event? RTA’s new tool puts it to the test",
+    "summary_ru": "<b>🚇 В Дубае запустили платформу для прогнозирования пробок на крупных мероприятиях</b>\n\n💻 Платформа EventLens использует искусственный интеллект и цифровые двойники для прогнозирования трафика, пассажирского спроса и разработки планов управления транспортом до начала событий. Она анализирует исторические данные о поездках, числе посетителей и дорожной ситуации.\n\n🚇 Параллельно работает система iMobility, которая в реальном времени отслеживает состояние транспорта и предлагает меры по регулированию движения. Эти технологии помогают координировать работу такси, автобусов, метро и других видов транспорта в городе.",
+    "published": "2026-12-12T09:24:01.986422+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/transport/can-dubai-predict-traffic-jams-before-a-major-event-rtas-new-tool-puts-it-to-the-test-1.500780383"
+    ],
+    "lang": "en",
+    "content_hash": "95bf3f54c32cb07015d23d7474159aff",
+    "strict_hash": "95bf3f54c32cb07015d23d7474159aff",
+    "fuzzy_hash": "79b2435791c544a6cf90a31e3e8ca80c",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о внедрении в Дубае новой платформы для прогнозирования и управления транспортом перед крупными событиями."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2026-12-11%2Fpalse3wk%2FStock-Emirates-road-traffic-2.jpeg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "evening"
+  }
+]
