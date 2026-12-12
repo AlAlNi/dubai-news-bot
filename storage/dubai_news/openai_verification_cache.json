@@ -1,43 +1,4 @@
 {
-  "c68c1705b24ecce8bf2440e252d77ad4386b0d81cc00f15e89b24e1275ba4ded": {
-    "saved_at": "2026-12-04T22:52:01.850159+00:00",
-    "result": {
-      "id": "chatcmpl-ErWQAiTv1n1MBh9J9W7Qdii2qcoiv",
-      "object": "chat.completion",
-      "created": 1796424718,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"On 3 December 2026, the Zayed National Museum in Abu Dhabi opened its first temporary exhibition called Tracks Through Time about the role of camels in UAE society, trade, and art.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The exhibition covers more than 7,000 years of camel history including archaeological finds, historical artifacts, and interactive displays.\",\"supported\":true,\"evidence\":[0,3,4,7,14]},{\"claim\":\"The exhibition emphasizes the importance of camels to the cultural identity and heritage of the UAE.\",\"supported\":true,\"evidence\":[3,4,6,17]},{\"claim\":\"The exhibition is accompanied by a live performance featuring a camel caravan.\",\"supported\":true,\"evidence\":[1,2,3]},{\"claim\":\"The exhibition includes rare materials such as remains of an extinct wild camel species and historical books.\",\"supported\":true,\"evidence\":[4,5,11,14]},{\"claim\":\"Visitors can learn about camel physiology and their role in modern society through interactive experiences.\",\"supported\":true,\"evidence\":[14,15,16,17]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2193,
-        "completion_tokens": 257,
-        "total_tokens": 2450,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_0f260f07ec"
-    }
-  },
   "d115f8453655493838b394849a7eefea344edb77ccf631017c0225c57a2edf45": {
     "saved_at": "2026-12-05T11:16:52.766523+00:00",
     "result": {
@@ -1037,6 +998,45 @@
         "prompt_tokens": 1240,
         "completion_tokens": 258,
         "total_tokens": 1498,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_cf00d8e23a"
+    }
+  },
+  "847f2a71b3d416738a79af81d86dd26acaf86f456dfe2e83fda64735cd874aa1": {
+    "saved_at": "2026-12-12T04:21:35.455394+00:00",
+    "result": {
+      "id": "chatcmpl-Eu8twXx0qH6tX87REuh7KPzllk8D5",
+      "object": "chat.completion",
+      "created": 1797049292,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The air taxi will launch in Dubai in the first half of 2027.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Two air taxi stations in Dubai — at Dubai International Airport and Dubai Marina — are fully completed and have received all necessary approvals.\",\"supported\":true,\"evidence\":[2,7,8,16]},{\"claim\":\"The launch of the service is planned for the first half of 2027.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Construction of the third station in the Dubai Mall area is ongoing and planned to be completed before the end of the first half of 2027.\",\"supported\":true,\"evidence\":[3,10]},{\"claim\":\"A location for the fourth station is being chosen to create a network of four stations.\",\"supported\":true,\"evidence\":[4,11]},{\"claim\":\"The service will allow faster travel to important destinations, reduce travel time, and decrease traffic congestion.\",\"supported\":true,\"evidence\":[6,15]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1767,
+        "completion_tokens": 232,
+        "total_tokens": 1999,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
