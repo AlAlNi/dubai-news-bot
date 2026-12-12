@@ -1,43 +1,4 @@
 {
-  "d115f8453655493838b394849a7eefea344edb77ccf631017c0225c57a2edf45": {
-    "saved_at": "2026-12-05T11:16:52.766523+00:00",
-    "result": {
-      "id": "chatcmpl-Eri30XPITcuUzAlTcSKuU2RLWdDDg",
-      "object": "chat.completion",
-      "created": 1796469410,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"On December 6, 2026, from 6:30 to 13:30, temporary traffic restrictions will be in place in Al Mamzar due to the Women's Triathlon World Cup.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Al Mamzar Beach Street will be closed and traffic will be redirected to Al Khaleej Street.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Part of Al Khaleej Street will be closed from 11:00 to 13:30, with traffic redirected back to Al Mamzar Beach Street.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Access control will be implemented in the residential area adjacent to Al Mamzar Beach Park.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Motorists are advised to plan their journeys in advance and monitor updates from RTA.\",\"supported\":true,\"evidence\":[2,8]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1266,
-        "completion_tokens": 214,
-        "total_tokens": 1480,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_09d456114b"
-    }
-  },
   "0e1c958a95097d95f7b307327faea60f30d76eb2689eb8e37f73884c781c2ba2": {
     "saved_at": "2026-12-05T11:55:08.747879+00:00",
     "result": {
@@ -1076,6 +1037,45 @@
         "prompt_tokens": 1898,
         "completion_tokens": 236,
         "total_tokens": 2134,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_ce94230e8c"
+    }
+  },
+  "a7737504ffd8858d27fc6349c6c44a32c2164ac9d7c1ca5f2cbb5b8503ae7a33": {
+    "saved_at": "2026-12-12T11:35:08.646532+00:00",
+    "result": {
+      "id": "chatcmpl-EuFfWNOi6ufri2p9rZDPgpPyIVB6f",
+      "object": "chat.completion",
+      "created": 1797075306,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In the UAE, the Federal Decree-Law on Tax Procedures was amended to simplify processes and improve tax compliance.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Taxpayers who miss the deadline for paying taxes and penalties must settle within five business days after notification.\",\"supported\":true,\"evidence\":[13]},{\"claim\":\"Audit powers have been expanded.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"New rules were introduced for correcting tax returns and resolving disputes.\",\"supported\":true,\"evidence\":[2,14,15]},{\"claim\":\"The changes will take effect from November 10, 2026.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1608,
+        "completion_tokens": 166,
+        "total_tokens": 1774,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
