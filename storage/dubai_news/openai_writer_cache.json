@@ -278,5 +278,15 @@
       "api_calls": 1,
       "cached": false
     }
+  },
+  "1e8bc09faeddef1311dab70aba60f4f2408812ad80f711cc9abda97ad07d0aef": {
+    "saved_at": "2026-12-12T09:23:57.015838+00:00",
+    "result": {
+      "status": "deferred",
+      "reason": "Previous writer attempt incomplete; no automatic retry",
+      "post": "",
+      "api_calls": 0,
+      "cached": false
+    }
   }
 }
