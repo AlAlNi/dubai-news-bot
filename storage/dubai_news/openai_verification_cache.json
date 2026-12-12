@@ -1,82 +1,4 @@
 {
-  "0e1c958a95097d95f7b307327faea60f30d76eb2689eb8e37f73884c781c2ba2": {
-    "saved_at": "2026-12-05T11:55:08.747879+00:00",
-    "result": {
-      "id": "chatcmpl-Erie24zmDjRfFkjSYvchahFnDlPM0",
-      "object": "chat.completion",
-      "created": 1796471706,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"GITEX GLOBAL 2026 will be held from 7 to 11 December at Dubai World Trade Centre and Dubai Exhibition Centre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The event will feature more than 6,000 companies and 200,000 visitors from the UAE and abroad.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"More than 16,000 parking spaces will be organized for visitors.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"Shuttle services and integrated transport connections with metro and railway are arranged for visitor convenience.\",\"supported\":true,\"evidence\":[6,7,8,9,10]},{\"claim\":\"Authorities will ensure security and traffic management during the event.\",\"supported\":true,\"evidence\":[3,4,7]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1476,
-        "completion_tokens": 190,
-        "total_tokens": 1666,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_09d456114b"
-    }
-  },
-  "f5e62ac28675ed971e541439a3e919287a84714a9f1a33d9129b9aa2c2781b12": {
-    "saved_at": "2026-12-05T12:52:00.646848+00:00",
-    "result": {
-      "id": "chatcmpl-ErjX38yjV2HKPuuYS0ch5gNmbOaxS",
-      "object": "chat.completion",
-      "created": 1796475117,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае с 5 декабря 2026 года вводится объезд на перекрёстке Al Wasl Road и Al Urouba Street из-за строительных работ.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Водителям рекомендуют заранее планировать маршруты и следовать указателям.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Проект включает строительство 565-метрового туннеля с двумя полосами движения и рассчитан на пропуск 1400 автомобилей в час.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"После завершения работы пропускная способность дороги увеличится до 12 000 автомобилей в час в обе стороны.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1017,
-        "completion_tokens": 180,
-        "total_tokens": 1197,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_09d456114b"
-    }
-  },
   "8f027b369b1c1d7811a4f54e2963f49e2473640f999a2faa2f96709f8abc3d6e": {
     "saved_at": "2026-12-05T21:00:44.770472+00:00",
     "result": {
@@ -1076,6 +998,45 @@
         "prompt_tokens": 1608,
         "completion_tokens": 166,
         "total_tokens": 1774,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_ce94230e8c"
+    }
+  },
+  "6aafbcd6c91f29b1b04900b3fe10563dbc886a289661301dcf1236ef66945932": {
+    "saved_at": "2026-12-12T16:27:38.926848+00:00",
+    "result": {
+      "id": "chatcmpl-EuKEa6nIsJPAA3JoKUuNlbrX4Q9fc",
+      "object": "chat.completion",
+      "created": 1797092856,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Abu Dhabi launched a pilot project of a driverless limousine.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The pilot operation is of the first luxury autonomous limousine for passenger transport in Abu Dhabi.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The project is implemented by the Integrated Transport Centre with support from the Autonomous Systems Council.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The vehicle used is a Mercedes-Benz in collaboration with Lumo and Momenta.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Tests are conducted in real traffic conditions with a safety driver on board.\",\"supported\":true,\"evidence\":[3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 719,
+        "completion_tokens": 163,
+        "total_tokens": 882,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0

@@ -1,1 +1,132 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "Abu Dhabi launches pilot operation of first luxury driverless limousine",
+      "text": "Abu Dhabi has launched the pilot operation of its first luxury autonomous limousine for passenger transport, marking a new milestone in the development of the emirate’s smart mobility system. The initiative was launched by the Integrated Transport Centre (Abu Dhabi Mobility) of the Department of Municipalities and Transport, under the supervision of the Autonomous Systems Council. Using a Mercedes-Benz vehicle in collaboration with Lumo and Momenta, the pilot will test autonomous driving technology in real traffic conditions, with a safety driver on board.",
+      "url": "https://www.emirates247.com/uae/abu-dhabi-launches-pilot-operation-of-first-luxury-driverless-limousine/8717",
+      "published_at": "2026-12-11T11:40:00+00:00"
+    },
+    "source_published_at": "2026-12-11T11:40:00+00:00",
+    "source_retrieved_at": "2026-12-12T16:27:28.488816+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "Abu Dhabi launched a pilot project of a driverless limousine.",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "The pilot operation is of the first luxury autonomous limousine for passenger transport in Abu Dhabi.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "The project is implemented by the Integrated Transport Centre with support from the Autonomous Systems Council.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        },
+        {
+          "claim": "The vehicle used is a Mercedes-Benz in collaboration with Lumo and Momenta.",
+          "supported": true,
+          "evidence": [
+            3
+          ]
+        },
+        {
+          "claim": "Tests are conducted in real traffic conditions with a safety driver on board.",
+          "supported": true,
+          "evidence": [
+            3
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Abu Dhabi launches pilot operation of first luxury driverless limousine"
+        },
+        {
+          "id": 1,
+          "text": "Abu Dhabi has launched the pilot operation of its first luxury autonomous limousine for passenger transport, marking a new milestone in the development of the emirate’s smart mobility system."
+        },
+        {
+          "id": 2,
+          "text": "The initiative was launched by the Integrated Transport Centre (Abu Dhabi Mobility) of the Department of Municipalities and Transport, under the supervision of the Autonomous Systems Council."
+        },
+        {
+          "id": 3,
+          "text": "Using a Mercedes-Benz vehicle in collaboration with Lumo and Momenta, the pilot will test autonomous driving technology in real traffic conditions, with a safety driver on board."
+        }
+      ],
+      "source_hash": "32a881813a38ad0e5ba1c7655ed14b5766e9ed9fa3c09cf56dd3530c31507a39",
+      "summary_hash": "587cf2a6648af8262c2d9685678d808f828894ecbcf535e540e5ec485368ccd3",
+      "checked_at": "2026-12-12T16:27:38.926833+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "emirates247.com",
+    "title": "Abu Dhabi launches pilot operation of first luxury driverless limousine",
+    "summary_ru": "<b>🚇 Абу-Даби запустил пилотный проект беспилотного лимузина</b>\n\nВ Абу-Даби началась пилотная эксплуатация первого роскошного автономного лимузина для пассажирских перевозок.\n\nПроект реализован Центром интегрированного транспорта при поддержке Совета автономных систем с использованием автомобиля Mercedes-Benz в сотрудничестве с Lumo и Momenta. Тесты проходят в реальных условиях с водителем безопасности на борту.",
+    "published": "2026-12-12T16:27:34.933986+00:00",
+    "source_urls": [
+      "https://www.emirates247.com/uae/abu-dhabi-launches-pilot-operation-of-first-luxury-driverless-limousine/8717"
+    ],
+    "lang": "en",
+    "content_hash": "3782ae420a03aa2bc8474d7251ca0997",
+    "strict_hash": "3782ae420a03aa2bc8474d7251ca0997",
+    "fuzzy_hash": "789e4c2c20dfb489c9d81dd1708ebe78",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о запуске пилотной эксплуатации первого роскошного беспилотного лимузина в Абу-Даби относится к теме транспорта и инноваций в ОАЭ."
+      }
+    },
+    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/12/11/13771.webp",
+    "slot_target": "evening"
+  }
+]
