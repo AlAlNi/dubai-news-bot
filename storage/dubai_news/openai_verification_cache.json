@@ -1012,5 +1012,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_ce94230e8c"
     }
+  },
+  "c61af77e36a04f60901205d9ae89b65ed77bf688ff7b97e6085c002c737c7901": {
+    "saved_at": "2026-12-13T16:24:03.697615+00:00",
+    "result": {
+      "id": "chatcmpl-Eugefp0XJS8bibJQ3egw3sYHKZUcJ",
+      "object": "chat.completion",
+      "created": 1797179041,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"1 января 2027 года объявлен выходным днем.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"В ОАЭ пятница, 1 января 2027 года, станет официальным выходным днем для федеральных государственных учреждений и частного сектора по случаю Нового года.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Работа в федеральных учреждениях возобновится в понедельник, 4 января 2027 года.\",\"supported\":true,\"evidence\":[1]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 675,
+        "completion_tokens": 138,
+        "total_tokens": 813,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_ce94230e8c"
+    }
   }
 }

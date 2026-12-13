@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "Friday, 1 January 2027, announced as public holiday for federal government entities, private sector",
+      "text": "DUBAI, 13th December, 2026 (WAM) -- The Federal Authority for Government Human Resources (FAHR) and the Ministry of Human Resources and Emiratisation (MoHRE) have announced that Friday, 1st January 2027, will be a public holiday for federal government entities and the private sector on the occasion of the New Year.Official work at federal government entities will resume on Monday, 4th January 2027.",
+      "url": "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for",
+      "published_at": "2026-12-13T12:14:03+00:00"
+    },
+    "source_published_at": "2026-12-13T12:14:03+00:00",
+    "source_retrieved_at": "2026-12-13T16:23:53.405179+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All claims in the post are directly supported by the source passages.",
+      "claims": [
+        {
+          "claim": "1 января 2027 года объявлен выходным днем.",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "В ОАЭ пятница, 1 января 2027 года, станет официальным выходным днем для федеральных государственных учреждений и частного сектора по случаю Нового года.",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Работа в федеральных учреждениях возобновится в понедельник, 4 января 2027 года.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Friday, 1 January 2027, announced as public holiday for federal government entities, private sector"
+        },
+        {
+          "id": 1,
+          "text": "DUBAI, 13th December, 2026 (WAM) -- The Federal Authority for Government Human Resources (FAHR) and the Ministry of Human Resources and Emiratisation (MoHRE) have announced that Friday, 1st January 2027, will be a public holiday for federal government entities and the private sector on the occasion of the New Year.Official work at federal government entities will resume on Monday, 4th January 2027."
+        }
+      ],
+      "source_hash": "5a430d7c9d32721774516d35b1d8e5d14b7d908d4c1ec041d2e9864e236f595c",
+      "summary_hash": "21f74b156482272affa393ece770ba670b734a6af427ea2984c9ff7f73ba2291",
+      "checked_at": "2026-12-13T16:24:03.697599+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "wam.ae",
+    "title": "Friday, 1 January 2027, announced as public holiday for federal government entities, private sector",
+    "summary_ru": "<b>🗓 1 января 2027 года объявлен выходным днем</b>\n\n📅 В ОАЭ пятница, 1 января 2027 года, станет официальным выходным днем для федеральных государственных учреждений и частного сектора по случаю Нового года.\n\nРабота в федеральных учреждениях возобновится в понедельник, 4 января 2027 года.",
+    "published": "2026-12-13T16:23:59.437841+00:00",
+    "source_urls": [
+      "https://www.wam.ae/en/article/c3qc3zq-friday-january-2027-announced-public-holiday-for"
+    ],
+    "lang": "en",
+    "content_hash": "1b6dbdeb999825b56a43e19fd62d3559",
+    "strict_hash": "1b6dbdeb999825b56a43e19fd62d3559",
+    "fuzzy_hash": "3717f0f8b2a30a6ad2c4fc14648614ab",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 90,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "standard_news"
+    },
+    "content_format": "standard_news",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Объявлен официальный выходной день в ОАЭ на федеральном уровне и в частном секторе."
+      }
+    },
+    "image_url": "https://www.wam.ae/assets/images/logo/logo.png",
+    "slot_target": "evening"
+  }
+]
