@@ -1,82 +1,4 @@
 {
-  "35d9f30f40cc7f654ab95ac88401cdaa02cc6a2b991166e04eefdfef3e691f96": {
-    "saved_at": "2026-12-06T04:52:42.206189+00:00",
-    "result": {
-      "id": "chatcmpl-EryWmDaQcafO2APqJhGvaukNRvov8",
-      "object": "chat.completion",
-      "created": 1796532760,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Since December 4, 2026, a bus route between Ras Al Khaimah and Global Village in Dubai has been launched.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Trips are available on Fridays, Saturdays, and Sundays.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Departure from Ras Al Khaimah is at 16:00 and return from Global Village is at 23:00.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"The ticket price is 30 dirhams one way, and 60 dirhams round trip.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Booking is possible through the Sayr application.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"The route supports inter-emirate transport connections and helps avoid parking problems.\",\"supported\":true,\"evidence\":[8,11]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1267,
-        "completion_tokens": 210,
-        "total_tokens": 1477,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_0f260f07ec"
-    }
-  },
-  "9dddc0e60d71381eb81a301dec4a19fa69b2d13f33a490323fd4910664ca6279": {
-    "saved_at": "2026-12-06T08:50:30.954518+00:00",
-    "result": {
-      "id": "chatcmpl-Es2EuQxv9AdJ1pDbX8rvtM8NiEISB",
-      "object": "chat.completion",
-      "created": 1796547028,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"RTA will present 13 AI initiatives for Dubai transport at GITEX GLOBAL 2026.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The exhibition will be at Dubai Exhibition Centre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The initiatives aim to improve mobility, traffic management, and customer services.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The initiatives include autonomous driving tests with 248 scenarios.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"There is a smart licensing system and digital services for residents and visitors' convenience.\",\"supported\":true,\"evidence\":[7,8]},{\"claim\":\"By the end of 2027, AI will be deployed in 50% of RTA operations.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Dubai Glydways automated transit system will be presented.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Intelligent monitoring of transport and platforms for managing road infrastructure and bus depots will be presented.\",\"supported\":true,\"evidence\":[4,5,10,11,13]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1889,
-        "completion_tokens": 253,
-        "total_tokens": 2142,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_0f260f07ec"
-    }
-  },
   "9dc5973a96e7965d6b90917a54cba111b2c86a72840959fb5269a0068e601f14": {
     "saved_at": "2026-12-07T04:57:42.279776+00:00",
     "result": {
@@ -1011,6 +933,45 @@
       },
       "service_tier": "default",
       "system_fingerprint": "fp_cf00d8e23a"
+    }
+  },
+  "05c511055f532332feeba99fc6445528ba91b0b828739c8027a1a61c5c8268d6": {
+    "saved_at": "2026-12-13T09:24:09.595887+00:00",
+    "result": {
+      "id": "chatcmpl-Eua6ImbIHXB1RN0OTUkiCrFWTqzx5",
+      "object": "chat.completion",
+      "created": 1797153846,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Paid parking in Jumeirah Village Triangle villa areas starts from December 15.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The paid parking zone code is 684TR.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Each villa is eligible for one free parking permit valid for one year.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The free parking permit allows registration of two vehicles.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Residents can apply for free permits or paid subscriptions through the Parkin app or website parkin.ae.\",\"supported\":true,\"evidence\":[6,7]},{\"claim\":\"The new system aims to regulate the use of parking spaces.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 905,
+        "completion_tokens": 183,
+        "total_tokens": 1088,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_7a89c0c7f0"
     }
   }
 }
