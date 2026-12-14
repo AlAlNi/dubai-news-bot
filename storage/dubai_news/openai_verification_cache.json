@@ -1051,5 +1051,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_ce94230e8c"
     }
+  },
+  "29ff8a4ec267e0fc8607de09c689ef97041729b50d925f8534fbf5ba96a43cb8": {
+    "saved_at": "2026-12-14T04:23:56.915200+00:00",
+    "result": {
+      "id": "chatcmpl-EurtKlY5YMiZC0hjP0UWVy3qCJ8fb",
+      "object": "chat.completion",
+      "created": 1797222234,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai, self-driving taxis are monitored in operations centers where specialists quickly respond to technical problems.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"More than 12,000 trips have been completed by the self-driving taxis.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"About 100 commercial trips are made daily by the self-driving taxis.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"Passengers can contact support through the app or buttons inside the vehicle.\",\"supported\":true,\"evidence\":[7,8]},{\"claim\":\"In emergencies, passengers can contact the police directly at number 999.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"There is a plan to increase the fleet of self-driving taxis to 1000 by 2030.\",\"supported\":true,\"evidence\":[10]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1466,
+        "completion_tokens": 199,
+        "total_tokens": 1665,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_f6319a6d1b"
+    }
   }
 }
