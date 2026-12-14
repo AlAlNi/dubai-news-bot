@@ -1012,5 +1012,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_f6319a6d1b"
     }
+  },
+  "0ca71be4acedd903f0c330cf95938760e54af0f0c9e195e764460c734a3d0142": {
+    "saved_at": "2026-12-14T16:28:27.861551+00:00",
+    "result": {
+      "id": "chatcmpl-Ev3CSQ6EfJLLxNHtz7JGTIk3Cm6J7",
+      "object": "chat.completion",
+      "created": 1797265704,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Frame will host the biggest New Year 2027 show.\",\"supported\":true,\"evidence\":[0,2]},{\"claim\":\"The New Year 2027 celebration will take place at Dubai Frame and Zabeel Park with fireworks, drone performances, and an expanded laser show featuring 36 lasers.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"This will be the biggest New Year celebration at Dubai Frame since its opening.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The event will emphasize environmental sustainability with a net-zero carbon footprint show.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"The celebration will combine the architecture of Dubai Frame and the natural beauty of Zabeel Park to create a unique atmosphere for residents and visitors.\",\"supported\":true,\"evidence\":[8,9]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1327,
+        "completion_tokens": 192,
+        "total_tokens": 1519,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_f6319a6d1b"
+    }
   }
 }
