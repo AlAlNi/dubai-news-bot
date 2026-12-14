@@ -1,135 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "2 & 3 December 2026 declared as official holiday for private sector to mark the 55th Eid Al Etihad",
-      "text": "DUBAI, 13th November, 2026 (WAM) -- The Ministry of Human Resources and Emiratisation (MoHRE) has announced that Wednesday and Thursday, 2 and 3 December 2026, will be an official paid holiday for all employees in the private sector across the UAE to mark the 55th Eid Al Etihad.On this occasion, MoHRE extends its sincere congratulations to the wise leadership and people of the UAE, as well as all residents in the country.",
-      "url": "https://www.wam.ae/en/article/c38h3xn-december-2026-declared-official-holiday-for",
-      "published_at": "2026-11-13T13:45:41+00:00"
-    },
-    "source_published_at": "2026-11-13T13:45:41+00:00",
-    "source_retrieved_at": "2026-11-14T14:36:32.945316+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All claims in the post are directly supported by the source passages.",
-      "claims": [
-        {
-          "claim": "2 и 3 декабря 2026 объявлены выходными в частном секторе ОАЭ",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "Министерство человеческих ресурсов и эмиграции объявило, что среда и четверг, 2 и 3 декабря 2026 года, будут официальными оплачиваемыми выходными для всех сотрудников частного сектора в ОАЭ",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Это связано с празднованием 55-го Дня единства (Eid Al Etihad)",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "Министерство поздравило руководство и жителей страны с этим событием",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "2 & 3 December 2026 declared as official holiday for private sector to mark the 55th Eid Al Etihad"
-        },
-        {
-          "id": 1,
-          "text": "DUBAI, 13th November, 2026 (WAM) -- The Ministry of Human Resources and Emiratisation (MoHRE) has announced that Wednesday and Thursday, 2 and 3 December 2026, will be an official paid holiday for all employees in the private sector across the UAE to mark the 55th Eid Al Etihad.On this occasion, MoHRE extends its sincere congratulations to the wise leadership and people of the UAE, as well as all residents in the country."
-        }
-      ],
-      "source_hash": "d9d370a61cc6d96fb81a89ec4c488f5cded83bd7d184b6db2d73ded95f459bf9",
-      "summary_hash": "9c6d034415a1afbd40fcbda2510f530d00d6ecc5a43ae1f1f6a5ce15e51f3151",
-      "checked_at": "2026-11-14T14:36:55.905187+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "wam.ae",
-    "title": "2 & 3 December 2026 declared as official holiday for private sector to mark the 55th Eid Al Etihad",
-    "summary_ru": "<b>🛑 2 и 3 декабря 2026 объявлены выходными в частном секторе ОАЭ</b>\n\n📅 Министерство человеческих ресурсов и эмиграции объявило, что среда и четверг, 2 и 3 декабря 2026 года, будут официальными оплачиваемыми выходными для всех сотрудников частного сектора в ОАЭ.\n\nЭто связано с празднованием 55-го Дня единства (Eid Al Etihad). Министерство поздравило руководство и жителей страны с этим событием.",
-    "published": "2026-11-14T14:36:45.048062+00:00",
-    "source_urls": [
-      "https://www.wam.ae/en/article/c38h3xn-december-2026-declared-official-holiday-for"
-    ],
-    "lang": "en",
-    "content_hash": "f40d95795e3464a7d2bd1c6587f1ca93",
-    "strict_hash": "f40d95795e3464a7d2bd1c6587f1ca93",
-    "fuzzy_hash": "8969d25c1e2b65fea58a19a38da648d3",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Объявлен официальный выходной для частного сектора в ОАЭ на 2 и 3 декабря 2026 года."
-      }
-    },
-    "image_url": "",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-14T14:37:20.415114+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1773
-    },
-    "published_at": "2026-11-14T14:37:20.426494+00:00",
-    "source_url": "https://www.wam.ae/en/article/c38h3xn-december-2026-declared-official-holiday-for",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "Emirates warns of delayed booking emails due to global email outage",
       "text": "Dubai: Emirates Airlines has announced that booking confirmation emails may take longer than usual to reach passengers' inboxes due to a global outage affecting email delivery services. In a notice posted on its website, the airline clarified that bookings remain secure despite the delay in receiving confirmation emails and emphasised that passengers do not need to take any further action. Emirates apologised for any inconvenience this delay may cause and expressed its appreciation for passengers' patience and understanding.",
       "url": "https://www.emirates247.com/uae/emirates-warns-of-delayed-booking-emails-due-to-global-email-outage/7763",
@@ -17506,6 +17377,176 @@
     },
     "published_at": "2026-12-14T13:24:40.303881+00:00",
     "source_url": "https://www.emirates247.com/business/dubai-air-taxi-completes-first-piloted-flight-between-dxb-and-dubai-marina/8804",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "Dubai New Year’s Eve 2027: Dubai Frame to host its biggest fireworks, drone and laser show",
+      "text": "Dubai: Planning where to watch the New Year’s Eve fireworks in Dubai? Dubai Frame and Zabeel Park are set to welcome 2027 with a combination of fireworks, drone performances and an expanded laser show featuring 36 laser units, marking the landmark’s biggest New Year’s Eve celebration since its opening..Dubai Public Parks, a network of community and recreational destinations managed by Dubai Municipality, invites residents and visitors to welcome 2027 at Dubai Frame and Zabeel Park, with the biggest New Year’s Eve celebration Dubai Frame has hosted since its opening.The festive programme will feature spectacular fireworks, dazzling drone performances and an expanded laser show featuring thirty-six laser units, creating a spectacular display around one of Dubai’s most iconic landmarks and offering visitors an unforgettable celebratory experience. With enhanced production and an expanded programme, the celebration will offer a new way to experience Dubai Frame and its surrounding green landscape of Zabeel Park as the city welcomes 2027..“Dubai Frame and Zabeel Park hold a special place in the hearts of Dubai’s residents and visitors. They are more than iconic city destinations; they are places where families and friends come together, spend quality time and create lasting memories. Through this year’s celebrations, we aim to deliver an exceptional experience that reflects Dubai’s vibrant spirit and reinforces the role of its landmarks and public parks in enriching everyday life and strengthening community connections. We look forward to sharing the joy of welcoming 2027 with residents and visitors, celebrating the beginning of a new year in a warm and festive atmosphere,\" Mohamed Ahli, Director of the Public Parks and Recreational Facilities Department at Dubai Municipality.Alongside the entertainment, this year's celebration will place a strong emphasis on sustainability, with the ambition of delivering a net-zero-carbon-footprint New Year's Eve show. This ambition reflects Dubai Public Parks and Dubai Municipality's ongoing commitment to advancing environmental responsibility while continuing to create exceptional public experiences. The celebration aims to demonstrate how large-scale celebrations can evolve with a greater focus on environmental considerations..The event will also highlight the distinctive relationship between Dubai Frame and Zabeel Park, bringing together the architectural appeal of an iconic city landmark and the park’s natural surroundings. Together, they offer visitors a unique setting to enjoy the festivities, while highlighting the important role of Dubai’s public spaces as destinations where residents and visitors can spend time together and celebrate special occasions.As the countdown to the New Year approaches, Dubai Frame and Zabeel Park offer an ideal setting to celebrate the occasion, with an evening of entertainment and community spirit in one of Dubai’s most distinctive destinations..Dubai New Year's Eve 2027: Cirque du Soleil to join Burj Khalifa countdown for first time.Dubai NYE 2027: Burj Khalifa fireworks, shows and viewing guide.UAE announces January 1, 2027, New Year holiday for public and private sectors.RAK NYE 2027: Free fireworks, drone show and 11-hour festival",
+      "url": "https://gulfnews.com/uae/dubai-frame-new-years-eve-2027-fireworks-drone-laser-show-1.500782837",
+      "published_at": "2026-12-14T07:01:41+00:00"
+    },
+    "source_published_at": "2026-12-14T07:01:41+00:00",
+    "source_retrieved_at": "2026-12-14T16:28:14.704195+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "Dubai Frame will host the biggest New Year 2027 show.",
+          "supported": true,
+          "evidence": [
+            0,
+            2
+          ]
+        },
+        {
+          "claim": "The New Year 2027 celebration will take place at Dubai Frame and Zabeel Park with fireworks, drone performances, and an expanded laser show featuring 36 lasers.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        },
+        {
+          "claim": "This will be the biggest New Year celebration at Dubai Frame since its opening.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        },
+        {
+          "claim": "The event will emphasize environmental sustainability with a net-zero carbon footprint show.",
+          "supported": true,
+          "evidence": [
+            6
+          ]
+        },
+        {
+          "claim": "The celebration will combine the architecture of Dubai Frame and the natural beauty of Zabeel Park to create a unique atmosphere for residents and visitors.",
+          "supported": true,
+          "evidence": [
+            8,
+            9
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Dubai New Year’s Eve 2027: Dubai Frame to host its biggest fireworks, drone and laser show"
+        },
+        {
+          "id": 1,
+          "text": "Dubai: Planning where to watch the New Year’s Eve fireworks in Dubai?"
+        },
+        {
+          "id": 2,
+          "text": "Dubai Frame and Zabeel Park are set to welcome 2027 with a combination of fireworks, drone performances and an expanded laser show featuring 36 laser units, marking the landmark’s biggest New Year’s Eve celebration since its opening..Dubai Public Parks, a network of community and recreational destinations managed by Dubai Municipality, invites residents and visitors to welcome 2027 at Dubai Frame and Zabeel Park, with the biggest New Year’s Eve celebration Dubai Frame has hosted since its opening.The festive programme will feature spectacular fireworks, dazzling drone performances and an expanded laser show featuring thirty-six laser units, creating a spectacular display around one of Dubai’s most iconic landmarks and offering visitors an unforgettable celebratory experience."
+        },
+        {
+          "id": 3,
+          "text": "With enhanced production and an expanded programme, the celebration will offer a new way to experience Dubai Frame and its surrounding green landscape of Zabeel Park as the city welcomes 2027..“Dubai Frame and Zabeel Park hold a special place in the hearts of Dubai’s residents and visitors."
+        },
+        {
+          "id": 4,
+          "text": "They are more than iconic city destinations; they are places where families and friends come together, spend quality time and create lasting memories."
+        },
+        {
+          "id": 5,
+          "text": "Through this year’s celebrations, we aim to deliver an exceptional experience that reflects Dubai’s vibrant spirit and reinforces the role of its landmarks and public parks in enriching everyday life and strengthening community connections."
+        },
+        {
+          "id": 6,
+          "text": "We look forward to sharing the joy of welcoming 2027 with residents and visitors, celebrating the beginning of a new year in a warm and festive atmosphere,\" Mohamed Ahli, Director of the Public Parks and Recreational Facilities Department at Dubai Municipality.Alongside the entertainment, this year's celebration will place a strong emphasis on sustainability, with the ambition of delivering a net-zero-carbon-footprint New Year's Eve show."
+        },
+        {
+          "id": 7,
+          "text": "This ambition reflects Dubai Public Parks and Dubai Municipality's ongoing commitment to advancing environmental responsibility while continuing to create exceptional public experiences."
+        },
+        {
+          "id": 8,
+          "text": "The celebration aims to demonstrate how large-scale celebrations can evolve with a greater focus on environmental considerations..The event will also highlight the distinctive relationship between Dubai Frame and Zabeel Park, bringing together the architectural appeal of an iconic city landmark and the park’s natural surroundings."
+        },
+        {
+          "id": 9,
+          "text": "Together, they offer visitors a unique setting to enjoy the festivities, while highlighting the important role of Dubai’s public spaces as destinations where residents and visitors can spend time together and celebrate special occasions.As the countdown to the New Year approaches, Dubai Frame and Zabeel Park offer an ideal setting to celebrate the occasion, with an evening of entertainment and community spirit in one of Dubai’s most distinctive destinations..Dubai New Year's Eve 2027: Cirque du Soleil to join Burj Khalifa countdown for first time.Dubai NYE 2027: Burj Khalifa fireworks, shows and viewing guide.UAE announces January 1, 2027, New Year holiday for public and private sectors.RAK NYE 2027: Free fireworks, drone show and 11-hour festival"
+        }
+      ],
+      "source_hash": "c90f1fe1bb88f20f8ff41245fe52614ac0a84821a7078dc5d083ae15c3d7940c",
+      "summary_hash": "950578463065361962aed83b24a9f1c5cde8baf87cc141ab46d9ca262fff4943",
+      "checked_at": "2026-12-14T16:28:27.861532+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "Dubai New Year’s Eve 2027: Dubai Frame to host its biggest fireworks, drone and laser show",
+    "summary_ru": "<b>🚇 Dubai Frame устроит крупнейшее новогоднее шоу 2027 года</b>\n\nВстреча 2027 года пройдет у Dubai Frame и в парке Zabeel с фейерверками, выступлениями дронов и расширенным лазерным шоу из 36 лазеров. Это будет крупнейшее новогоднее празднование у этой достопримечательности с момента открытия.\n\nМероприятие сделают с акцентом на экологичность — планируется шоу с нулевым углеродным следом. Праздник объединит архитектуру Dubai Frame и природную красоту парка, создавая уникальную атмосферу для жителей и гостей города.",
+    "published": "2026-12-14T16:28:22.659048+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/dubai-frame-new-years-eve-2027-fireworks-drone-laser-show-1.500782837"
+    ],
+    "lang": "en",
+    "content_hash": "40420c7ff81b93b92403d88946e28b66",
+    "strict_hash": "40420c7ff81b93b92403d88946e28b66",
+    "fuzzy_hash": "b9d6986116233ae48784e85d54a4fc5d",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новогодние мероприятия в Дубае с фейерверками и лазерным шоу у Dubai Frame представляют интерес для жителей и туристов."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2026-12-14%2Fxyw20t7h%2F1922BA23-8A56-4919-AD55-2DBA62624F01.PNG?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "evening",
+    "publication": {
+      "published_at": "2026-12-14T16:28:52.708491+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1866,
+      "animated_headline": false,
+      "with_image": true
+    },
+    "published_at": "2026-12-14T16:28:52.719239+00:00",
+    "source_url": "https://gulfnews.com/uae/dubai-frame-new-years-eve-2027-fireworks-drone-laser-show-1.500782837",
     "summary": "",
     "summary_en": "",
     "source_names": [],
