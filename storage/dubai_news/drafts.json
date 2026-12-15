@@ -1,1 +1,135 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "UAE weather: Rain, strong winds and significant temperature drop expected this weekend",
+      "text": "Dubai: The UAE is set to experience a significant change in weather conditions towards the weekend, with rainfall, falling temperatures, strong winds and rough seas forecast from Friday, according to the National Centre of Meteorology (NCM).In its latest five-day weather bulletin issued on Tuesday, the NCM forecast generally fair to partly cloudy skies over the next two days before unstable weather conditions develop towards the end of the week..Get updated faster and for FREE: Download the Gulf News app now - simply click here..Tuesday’s weather will be generally fair and partly cloudy at times, with humidity increasing overnight and into Wednesday morning, bringing a chance of fog or mist formation over some coastal and inland areas.Maximum temperatures will range between 25°C and 32°C inland, 24°C and 29°C along coastal areas and islands, and 14°C and 19°C in mountainous regions. Overnight temperatures could drop to 8°C in some inland areas.Similar weather conditions are expected on Wednesday, with a probability of mist formation in western areas. Winds will remain light to moderate, reaching 30km/h.Temperatures are forecast to rise on Thursday, with cloud cover increasing overnight across islands and some coastal areas. Winds could reach 40km/h, while the Arabian Gulf will become rough overnight and into Friday morning.Weather conditions are expected to change on Friday, with partly cloudy to cloudy skies and a probability of rainfall over islands and some coastal, northern and eastern areas, accompanied by a drop in temperatures.Winds could reach 45km/h, causing blowing dust and sand inland. The Arabian Gulf will become rough to very rough at times, while conditions in the Oman Sea will become rough overnight.A further significant decrease in temperatures is forecast for Saturday, accompanied by northwesterly winds reaching 50km/h, triggering blowing dust and sand across inland areas.Maritime conditions will remain unsettled, with rough to very rough seas in the Arabian Gulf and rough conditions in the Oman Sea..UAE weather: Rain, cooler temperatures and strong winds expected on Friday.UAE weather: Rain, sharp drop in temperatures and winds of up to 60km/h forecast.UAE weather: Rain, significant drop in temperatures and winds of up to 60km/h forecast.UAE weather: Temperatures to drop to 8°C, strong winds to sweep coastal areas",
+      "url": "https://gulfnews.com/uae/weather/uae-weather-rain-strong-winds-and-significant-temperature-drop-expected-this-weekend-1.500784013",
+      "published_at": "2026-12-15T02:57:45+00:00"
+    },
+    "source_published_at": "2026-12-15T02:57:45+00:00",
+    "source_retrieved_at": "2026-12-15T05:50:28.817445+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source passages.",
+      "claims": [
+        {
+          "claim": "From Friday, rain, significant temperature drop and strong winds up to 50 km/h are forecast in the UAE.",
+          "supported": true,
+          "evidence": [
+            4,
+            5
+          ]
+        },
+        {
+          "claim": "Weather conditions will worsen with cloudiness and gusty winds causing dust and sand in some areas.",
+          "supported": true,
+          "evidence": [
+            4,
+            5
+          ]
+        },
+        {
+          "claim": "Maritime conditions will become rough in the Persian Gulf and Oman Sea with stormy waves.",
+          "supported": true,
+          "evidence": [
+            4,
+            5
+          ]
+        },
+        {
+          "claim": "Night temperatures may drop to 8°C in some inland areas.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "UAE weather: Rain, strong winds and significant temperature drop expected this weekend"
+        },
+        {
+          "id": 1,
+          "text": "Dubai: The UAE is set to experience a significant change in weather conditions towards the weekend, with rainfall, falling temperatures, strong winds and rough seas forecast from Friday, according to the National Centre of Meteorology (NCM).In its latest five-day weather bulletin issued on Tuesday, the NCM forecast generally fair to partly cloudy skies over the next two days before unstable weather conditions develop towards the end of the week..Get updated faster and for FREE: Download the Gulf News app now - simply click here..Tuesday’s weather will be generally fair and partly cloudy at times, with humidity increasing overnight and into Wednesday morning, bringing a chance of fog or mist formation over some coastal and inland areas.Maximum temperatures will range between 25°C and 32°C inland, 24°C and 29°C along coastal areas and islands, and 14°C and 19°C in mountainous regions."
+        },
+        {
+          "id": 2,
+          "text": "Overnight temperatures could drop to 8°C in some inland areas.Similar weather conditions are expected on Wednesday, with a probability of mist formation in western areas."
+        },
+        {
+          "id": 3,
+          "text": "Winds will remain light to moderate, reaching 30km/h.Temperatures are forecast to rise on Thursday, with cloud cover increasing overnight across islands and some coastal areas."
+        },
+        {
+          "id": 4,
+          "text": "Winds could reach 40km/h, while the Arabian Gulf will become rough overnight and into Friday morning.Weather conditions are expected to change on Friday, with partly cloudy to cloudy skies and a probability of rainfall over islands and some coastal, northern and eastern areas, accompanied by a drop in temperatures.Winds could reach 45km/h, causing blowing dust and sand inland."
+        },
+        {
+          "id": 5,
+          "text": "The Arabian Gulf will become rough to very rough at times, while conditions in the Oman Sea will become rough overnight.A further significant decrease in temperatures is forecast for Saturday, accompanied by northwesterly winds reaching 50km/h, triggering blowing dust and sand across inland areas.Maritime conditions will remain unsettled, with rough to very rough seas in the Arabian Gulf and rough conditions in the Oman Sea..UAE weather: Rain, cooler temperatures and strong winds expected on Friday.UAE weather: Rain, sharp drop in temperatures and winds of up to 60km/h forecast.UAE weather: Rain, significant drop in temperatures and winds of up to 60km/h forecast.UAE weather: Temperatures to drop to 8°C, strong winds to sweep coastal areas"
+        }
+      ],
+      "source_hash": "1a1d0120796f1d9a40b7c119a83d6900669b44cdabad777b0b7c50937b1eb83a",
+      "summary_hash": "31d41d8cfcbe549f8b59f78a70097659bc75a8d407b4b277c92d07c9af0623d6",
+      "checked_at": "2026-12-15T05:50:40.967729+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "UAE weather: Rain, strong winds and significant temperature drop expected this weekend",
+    "summary_ru": "<b>🌧️ В ОАЭ ожидаются дождь, сильный ветер и похолодание</b>\n\nС пятницы в ОАЭ прогнозируют дождь, значительное понижение температуры и сильные ветры до 50 км/ч. Ожидается ухудшение погодных условий с облачностью и порывами ветра, которые вызовут пыль и песок в некоторых районах.\n\nМорские условия станут неспокойными: в Персидском заливе и Оманском море прогнозируют штормовые волны. Температуры ночью могут опуститься до 8°C в некоторых внутренних районах.",
+    "published": "2026-12-15T05:50:36.684262+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/weather/uae-weather-rain-strong-winds-and-significant-temperature-drop-expected-this-weekend-1.500784013"
+    ],
+    "lang": "en",
+    "content_hash": "a727ec05ac9025fc0f4e06a40952dbaa",
+    "strict_hash": "a727ec05ac9025fc0f4e06a40952dbaa",
+    "fuzzy_hash": "77ebac2be90438797fd2dff7c5dae95e",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 65,
+      "ad_readiness_score": 75,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "standard_news"
+    },
+    "content_format": "standard_news",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о погодных изменениях в ОАЭ с прогнозом дождя, ветра и понижением температуры соответствует тематике сервиса."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2026-12-15%2Fdzit1aul%2FRainy-weather.avif?rect=0%2C79%2C640%2C336&amp;w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "morning"
+  }
+]

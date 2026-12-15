@@ -1090,5 +1090,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_ce94230e8c"
     }
+  },
+  "ab09c39109e56a55147f4213a020602b0715f36e6c4106fbd399eaf925466dec": {
+    "saved_at": "2026-12-15T05:50:40.967749+00:00",
+    "result": {
+      "id": "chatcmpl-EvFioZVCCiPIax5FuziOQC2fRQLea",
+      "object": "chat.completion",
+      "created": 1797313838,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"From Friday, rain, significant temperature drop and strong winds up to 50 km/h are forecast in the UAE.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"Weather conditions will worsen with cloudiness and gusty winds causing dust and sand in some areas.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"Maritime conditions will become rough in the Persian Gulf and Oman Sea with stormy waves.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"Night temperatures may drop to 8°C in some inland areas.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1151,
+        "completion_tokens": 151,
+        "total_tokens": 1302,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_7a89c0c7f0"
+    }
   }
 }
