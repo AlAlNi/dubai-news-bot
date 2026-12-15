@@ -1,386 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "Emirates warns of delayed booking emails due to global email outage",
-      "text": "Dubai: Emirates Airlines has announced that booking confirmation emails may take longer than usual to reach passengers' inboxes due to a global outage affecting email delivery services. In a notice posted on its website, the airline clarified that bookings remain secure despite the delay in receiving confirmation emails and emphasised that passengers do not need to take any further action. Emirates apologised for any inconvenience this delay may cause and expressed its appreciation for passengers' patience and understanding.",
-      "url": "https://www.emirates247.com/uae/emirates-warns-of-delayed-booking-emails-due-to-global-email-outage/7763",
-      "published_at": "2026-11-13T17:34:00+00:00"
-    },
-    "source_published_at": "2026-11-13T17:34:00+00:00",
-    "source_retrieved_at": "2026-11-14T19:33:19.513311+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the Russian post are directly supported by the source passages.",
-      "claims": [
-        {
-          "claim": "Emirates warned of delays with booking confirmation emails due to a global email outage.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "Passengers should consider that emails may arrive with delay, but bookings remain secure.",
-          "supported": true,
-          "evidence": [
-            1,
-            2
-          ]
-        },
-        {
-          "claim": "The company asks passengers not to take any additional actions and apologizes for the inconvenience.",
-          "supported": true,
-          "evidence": [
-            2,
-            3
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Emirates warns of delayed booking emails due to global email outage"
-        },
-        {
-          "id": 1,
-          "text": "Dubai: Emirates Airlines has announced that booking confirmation emails may take longer than usual to reach passengers' inboxes due to a global outage affecting email delivery services."
-        },
-        {
-          "id": 2,
-          "text": "In a notice posted on its website, the airline clarified that bookings remain secure despite the delay in receiving confirmation emails and emphasised that passengers do not need to take any further action."
-        },
-        {
-          "id": 3,
-          "text": "Emirates apologised for any inconvenience this delay may cause and expressed its appreciation for passengers' patience and understanding."
-        }
-      ],
-      "source_hash": "b6360e2eb37f3a14e1bdcda0b1aa38dd0f8db96b97997933272703b37461516e",
-      "summary_hash": "22f7348bee40d5f4a49834aa56f28e44b662b50090c7d73930de6f98fce4f9e8",
-      "checked_at": "2026-11-14T19:33:33.462645+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "Emirates warns of delayed booking emails due to global email outage",
-    "summary_ru": "<b>✈️ Emirates предупредила о задержках с подтверждением бронирований из-за глобального сбоя в работе электронной почты.</b>\n\nПассажирам следует учитывать, что письма могут приходить с задержкой, но бронирования остаются в безопасности. Компания просит не предпринимать дополнительных действий и приносит извинения за неудобства.",
-    "published": "2026-11-14T19:33:29.679480+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae/emirates-warns-of-delayed-booking-emails-due-to-global-email-outage/7763"
-    ],
-    "lang": "en",
-    "content_hash": "8f9c5e4b6887957ed799c2ae781e31d9",
-    "strict_hash": "8f9c5e4b6887957ed799c2ae781e31d9",
-    "fuzzy_hash": "8cf6bb1cf19dfffa7d0235452e47069e",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о задержке писем с подтверждением бронирования авиакомпании Emirates актуальна для пассажиров и связана с сервисом авиаперевозок в ОАЭ."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/13/12125.webp",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-14T19:34:00.227912+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1774
-    },
-    "published_at": "2026-11-14T19:34:00.245389+00:00",
-    "source_url": "https://www.emirates247.com/uae/emirates-warns-of-delayed-booking-emails-due-to-global-email-outage/7763",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "Guggenheim Abu Dhabi opens December 11: Ticket prices, free entry and how to book",
-      "text": "Dubai: Abu Dhabi’s latest museum – Guggenheim Abu Dhabi – is set to open next month, with its inauguration scheduled for December 11, 2026. With a focus on modern and contemporary art from the 1960s and onwards, here’s all you need to know about what to expect and how you can book tickets in advance. Museum for modern and contemporary art Apart from the original Guggenheim in New York, the museum also has locations in Venice and Bilbao but Abu Dhabi is set to become the largest Guggenheim in the world. At 80,000 square metres, the art museum will have 30 galleries and a central atrium, with the collection expected to include a range of artistic media including painting, sculpture, installation, photography, moving image and new media. The museum will also exhibit works of artists from West Asia, North Africa and South Asia. The distinct architecture Designed by the late Frank Gehry, Pritzker Prize-winning Canadian-American architect renowned for his groundbreaking designs, the museum’s façade rises to 88 metres in height and is surrounded by the Arabian Gulf on three sides. The galleries are connected by a central atrium, and the 10 central cones have been designed to respond directly to Abu Dhabi’s climate by creating shaded public spaces and facilitating airflow across courtyards and terraces. Inspired by the historical wind towers of the UAE, they draw warm air upwards while directing cooling breezes below. Ticket prices The museum has several discounts and offers for special categories of visitors. Here are the details of the ticket prices you can expect: For adults: AED 70 Under 18 – free entry (children 12 and under must be accompanied by an adult at all times). Senior Emiratis and residents (aged 60 and above) – free entry. People of Determination – free entry, with a complimentary companion ticket. Student - UAE Universities – free entry. Educator - UAE Employed – AED35. Fazaa/Esaad card holders – AED50. Homat Al Watan card for UAE military personnel – AED35. For the special ticket offers for UAE university students, educators employed in the UAE, Fazza and Esaad car holders, and UAE military personnel – a proof of relevant ID is required and the tickets can only be collected from the ticketing desk on the day of the visit. Regular tickets can be booked in advance, through the museum’s website – https://guggenheimabudhabi.ae/en/tickets How to get there The museum is located on Saadiyat Island’s Cultural District, in the main cultural cluster alongside Louvre Abu Dhabi and Zayed National Museum. If you’re travelling from Dubai or the Northern Emirates, simply take the E11 Sheikh Zayed Road and after crossing the Shahama area, take the exit for E10 – Sheikh Zayed bin Sultan Street. As soon as you cross Deerfields Mall, take the Yas Island exit, for E12 – Sheikh Khalifa bin Zayed Street, which will take you to Saadiyat Island, via a picturesque route that covers Yas Island, Fahid Island and Al Jubail Island. When coming from Abu Dhabi city, you can take the E12 route from Abu Dhabi corniche, that will lead you straight to Saadiyat Island’s cultural district. Free parking is available on site.",
-      "url": "https://www.emirates247.com/uae-guide/guggenheim-abu-dhabi-opens-december-11-ticket-prices-free-entry-and-how-to-book/7756",
-      "published_at": "2026-11-13T12:40:00+00:00"
-    },
-    "source_published_at": "2026-11-13T12:40:00+00:00",
-    "source_retrieved_at": "2026-11-14T23:28:46.325690+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "Музей Гуггенхайм в Абу-Даби откроется 11 декабря 2026 года",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Музей современного искусства площадью 80 000 кв. м станет крупнейшим Гуггенхаймом в мире",
-          "supported": true,
-          "evidence": [
-            3,
-            4
-          ]
-        },
-        {
-          "claim": "В нем будет 30 галерей и центральный атриум",
-          "supported": true,
-          "evidence": [
-            4,
-            7
-          ]
-        },
-        {
-          "claim": "Экспозиция охватит живопись, скульптуру, фотографию и новые медиа",
-          "supported": true,
-          "evidence": [
-            4,
-            5
-          ]
-        },
-        {
-          "claim": "Музей расположен на острове Саадият в культурном районе рядом с Лувром Абу-Даби",
-          "supported": true,
-          "evidence": [
-            18
-          ]
-        },
-        {
-          "claim": "Вход для взрослых стоит 70 дирхамов",
-          "supported": true,
-          "evidence": [
-            10
-          ]
-        },
-        {
-          "claim": "Дети до 18 лет, пожилые жители и некоторые категории посетителей проходят бесплатно или со скидками",
-          "supported": true,
-          "evidence": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "claim": "Билеты можно забронировать заранее на официальном сайте музея",
-          "supported": true,
-          "evidence": [
-            17,
-            18
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Guggenheim Abu Dhabi opens December 11: Ticket prices, free entry and how to book"
-        },
-        {
-          "id": 1,
-          "text": "Dubai: Abu Dhabi’s latest museum – Guggenheim Abu Dhabi – is set to open next month, with its inauguration scheduled for December 11, 2026."
-        },
-        {
-          "id": 2,
-          "text": "With a focus on modern and contemporary art from the 1960s and onwards, here’s all you need to know about what to expect and how you can book tickets in advance."
-        },
-        {
-          "id": 3,
-          "text": "Museum for modern and contemporary art Apart from the original Guggenheim in New York, the museum also has locations in Venice and Bilbao but Abu Dhabi is set to become the largest Guggenheim in the world."
-        },
-        {
-          "id": 4,
-          "text": "At 80,000 square metres, the art museum will have 30 galleries and a central atrium, with the collection expected to include a range of artistic media including painting, sculpture, installation, photography, moving image and new media."
-        },
-        {
-          "id": 5,
-          "text": "The museum will also exhibit works of artists from West Asia, North Africa and South Asia."
-        },
-        {
-          "id": 6,
-          "text": "The distinct architecture Designed by the late Frank Gehry, Pritzker Prize-winning Canadian-American architect renowned for his groundbreaking designs, the museum’s façade rises to 88 metres in height and is surrounded by the Arabian Gulf on three sides."
-        },
-        {
-          "id": 7,
-          "text": "The galleries are connected by a central atrium, and the 10 central cones have been designed to respond directly to Abu Dhabi’s climate by creating shaded public spaces and facilitating airflow across courtyards and terraces."
-        },
-        {
-          "id": 8,
-          "text": "Inspired by the historical wind towers of the UAE, they draw warm air upwards while directing cooling breezes below."
-        },
-        {
-          "id": 9,
-          "text": "Ticket prices The museum has several discounts and offers for special categories of visitors."
-        },
-        {
-          "id": 10,
-          "text": "Here are the details of the ticket prices you can expect: For adults: AED 70 Under 18 – free entry (children 12 and under must be accompanied by an adult at all times)."
-        },
-        {
-          "id": 11,
-          "text": "Senior Emiratis and residents (aged 60 and above) – free entry."
-        },
-        {
-          "id": 12,
-          "text": "People of Determination – free entry, with a complimentary companion ticket."
-        },
-        {
-          "id": 13,
-          "text": "Student - UAE Universities – free entry."
-        },
-        {
-          "id": 14,
-          "text": "Educator - UAE Employed – AED35."
-        },
-        {
-          "id": 15,
-          "text": "Fazaa/Esaad card holders – AED50."
-        },
-        {
-          "id": 16,
-          "text": "Homat Al Watan card for UAE military personnel – AED35."
-        },
-        {
-          "id": 17,
-          "text": "For the special ticket offers for UAE university students, educators employed in the UAE, Fazza and Esaad car holders, and UAE military personnel – a proof of relevant ID is required and the tickets can only be collected from the ticketing desk on the day of the visit."
-        },
-        {
-          "id": 18,
-          "text": "Regular tickets can be booked in advance, through the museum’s website – https://guggenheimabudhabi.ae/en/tickets How to get there The museum is located on Saadiyat Island’s Cultural District, in the main cultural cluster alongside Louvre Abu Dhabi and Zayed National Museum."
-        },
-        {
-          "id": 19,
-          "text": "If you’re travelling from Dubai or the Northern Emirates, simply take the E11 Sheikh Zayed Road and after crossing the Shahama area, take the exit for E10 – Sheikh Zayed bin Sultan Street."
-        },
-        {
-          "id": 20,
-          "text": "As soon as you cross Deerfields Mall, take the Yas Island exit, for E12 – Sheikh Khalifa bin Zayed Street, which will take you to Saadiyat Island, via a picturesque route that covers Yas Island, Fahid Island and Al Jubail Island."
-        },
-        {
-          "id": 21,
-          "text": "When coming from Abu Dhabi city, you can take the E12 route from Abu Dhabi corniche, that will lead you straight to Saadiyat Island’s cultural district."
-        },
-        {
-          "id": 22,
-          "text": "Free parking is available on site."
-        }
-      ],
-      "source_hash": "cddae700ff222df3345cce5a8f54863bfa5ab1adaf0561d8e4f32227d18ab909",
-      "summary_hash": "a4b545c7f3bfeb1833d99c58ebc338b7db85855dadb082c60b5a6d6c2997d6e3",
-      "checked_at": "2026-11-14T23:29:00.814660+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "Guggenheim Abu Dhabi opens December 11: Ticket prices, free entry and how to book",
-    "summary_ru": "<b>🎭 Музей Гуггенхайм в Абу-Даби откроется 11 декабря 2026 года</b>\n\nМузей современного искусства площадью 80 000 кв. м станет крупнейшим Гуггенхаймом в мире. В нем будет 30 галерей и центральный атриум, а экспозиция охватит живопись, скульптуру, фотографию и новые медиа.\n\n📍 Музей расположен на острове Саадият в культурном районе рядом с Лувром Абу-Даби. Вход для взрослых стоит 70 дирхамов, дети до 18 лет, пожилые жители и некоторые категории посетителей проходят бесплатно или со скидками.\n\nБилеты можно забронировать заранее на официальном сайте музея.",
-    "published": "2026-11-14T23:28:57.077361+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae-guide/guggenheim-abu-dhabi-opens-december-11-ticket-prices-free-entry-and-how-to-book/7756"
-    ],
-    "lang": "en",
-    "content_hash": "55211ac968f766a59ae17a9e0ed3974b",
-    "strict_hash": "55211ac968f766a59ae17a9e0ed3974b",
-    "fuzzy_hash": "e1380d6312f33d90abbdb35d6726f442",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 100,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о предстоящем открытии музея Гуггенхайм в Абу-Даби с подробностями о билетах и расположении."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/13/12117.webp",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-14T23:29:29.097832+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1775
-    },
-    "published_at": "2026-11-14T23:29:29.115519+00:00",
-    "source_url": "https://www.emirates247.com/uae-guide/guggenheim-abu-dhabi-opens-december-11-ticket-prices-free-entry-and-how-to-book/7756",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "UAE criminal clearance certificate 2026: How to apply online with the Ministry of Interior, fees and documents",
       "text": "Dubai: Are you applying for a visit visa to a country you’ve never been to before, or getting verified for a new job? In Dubai, you will need a police clearance certificate , which verifies the holder has not been involved in any unlawful actions during time spent in the UAE. However, if you are a resident of other emirates – Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah or Umm Al Quwain – you can use the Ministry of Interior’s (MOI) online portal to get a criminal clearance certificate, which serves the same purpose. Why do I need the certificate? Like a Dubai Police-issued police clearance certificate, the ‘criminal clearance certificate’ is commonly required for employment, immigration, visa applications, company licensing, renting property, adopting children and marriage. Applicants seeking residency in countries like Canada, Australia or the UK, must provide this certificate for every country in which, they have resided. Within the UAE, it may be required for certain visa changes, or when applying for long-term residency categories. Can I apply for the certificate even if I’m no longer a UAE resident? According to the MOI website, a relative or friend of a former resident can submit a request for the certificate in person, at the General Directorate of the Federal Criminal Police at the Ministry of Interior, or the General Department of Criminal Security at the Ministry of Interior. The following documents are required to apply: Copy of the applicant’s passport. Copy of the applicant’s old residence permit. Copy of the applicant’s Emirates ID. Two personal photographs. What documents do I need to apply for the certificate online? No special documents are required for UAE residents besides the Emirates ID and a valid passport. However, Gulf Cooperation Council (GCC) citizens and visitors to the UAE are required to complete a fingerprinting procedure before the certificate is issued. Biometrics collection can be done at authorised service centres, like Tasheel, available across the UAE, or at Federal Authority for Identity, Citizenship, Customs & Port Security (ICP) Customer Happiness Centres. Once processed, the criminal clearance certificate is issued in Arabic and English, and is valid for 30 days from the date of issuance. How to apply for the criminal clearance certificate If you are based in the UAE, you can apply for the certificate online through the following steps: Visit MOI’s website – moi.gov.ae – or download the MOI UAE app from the Google Play Store or Apple App Store. Sign in using your UAE PASS. Click on ‘Services’. Under ‘Police Services’, select ‘Issuance of Criminal Clearance Certificate’. Fill out the form with your personal details, including full name, and passport information. Specify whether you wish to use the certificate in the UAE or a foreign country. If it is the latter, note that you will also need to have the certificate attested – you can do so via the Ministry of Foreign Affairs’ (MOFA) attestation services . Specify the purpose of the certificate, such as immigration, work, study, and so on. Pay the fees and select whether you would like to get the certificate couriered to you, issued digitally, or would like for it to be collected in person. If you select in-person pick-up, you will need to visit the Federal Criminal Police department at the MOI, or a police station for collection – the exact location will be specified in a notification message upon completion of the service. The processing time for this service is 24 hours. Fees : Service fees (for use within the country): Dh50 Service fees (for use outside the country): Dh100 Fingerprinting fees for visitors and GCC citizens: Dh50",
       "url": "https://www.emirates247.com/uae-guide/uae-criminal-clearance-certificate-2026-how-to-apply-online-with-the-ministry-of-interior-fees-and-documents/7788",
@@ -17547,6 +17167,184 @@
     },
     "published_at": "2026-12-14T16:28:52.719239+00:00",
     "source_url": "https://gulfnews.com/uae/dubai-frame-new-years-eve-2027-fireworks-drone-laser-show-1.500782837",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "UAE announces January 1, 2027, New Year holiday for public and private sectors",
+      "text": "The UAE has announced Friday, January 1, 2027, as a public holiday for federal government employees and private sector workers to mark the New Year.The Federal Authority for Government Human Resources and the Ministry of Human Resources and Emiratisation confirmed the holiday in an announcement..Get updated faster and for FREE: Download the Gulf News app now - simply click here..UAE New Year holiday: Why some employees may miss out on a 3-day weekend?.Federal government employees will resume work on Monday, January 4, 2027. The holiday applies to federal government entities and private sector companies across the UAE.Employees whose regular weekend falls on Saturday and Sunday will enjoy three consecutive days off, from Friday, January 1, to Sunday, January 3. However, the break will vary for those whose regular working week includes Saturday.New Year's Eve plansWith New Year's Eve falling on Thursday, December 31, residents may need to plan their journeys around celebrations and road closures. Some businesses may also close early to allow employees to get home ahead of the festivities.UAE New Year holiday 2027: Key datesThursday, December 31: New Year's Eve. Some businesses may close early.Friday, January 1: New Year's Day public holiday for federal government entities and the private sector.Saturday, January 2: Weekend for employees on a Saturday-Sunday break; a working day for some others.Sunday, January 3: Weekend dayMonday, January 4: Federal government employees return to work. Working during the New Year holiday? Know your rightsPrivate-sector employees required to work on an officially declared public holiday are entitled to compensation under Article 28 of Federal Decree-Law No. 33 of 2021.Employers must provide either:A substitute day off for each public holiday worked; orThe employee's normal wage for the day, plus at least 50 per cent of their basic daily wage.The employer can decide which option applies but must meet the legal minimum. Employees should confirm their holiday work arrangements and keep copies of their shift schedules and attendance records.What if you normally work on Saturdays?For private-sector employees who have Saturday and Sunday off, the January 1 public holiday will mean a three-day weekend, from Friday, January 1, to Sunday, January 3.However, employees whose regular working week includes Saturday should check their weekly rest-day arrangements.If employees are required to work on their designated weekly rest day, they are entitled to a substitute rest day or additional pay in accordance with UAE labour law.Separately, anyone required to work on the January 1 public holiday is entitled to the compensation stipulated under Article 28, either a substitute day off or their normal wage plus at least 50 per cent of their basic daily wage..UAE public holidays 2027: Full list of expected dates and long weekends.Dubai announces Islamic New Year holiday.UAE announces Islamic New Year holiday for public and private sectors.UAE announces Eid Al Fitr 2026 holiday for public and private sectors",
+      "url": "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147",
+      "published_at": "2026-12-13T11:31:56+00:00"
+    },
+    "source_published_at": "2026-12-13T11:31:56+00:00",
+    "source_retrieved_at": "2026-12-15T04:16:30.087839+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "January 1, 2027, is an official holiday in the UAE.",
+          "supported": true,
+          "evidence": [
+            0,
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "claim": "January 1, 2027, is a holiday for employees of federal government entities and the private sector.",
+          "supported": true,
+          "evidence": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "claim": "Employees with regular weekends on Saturday and Sunday will have a three-day weekend from January 1 to January 3.",
+          "supported": true,
+          "evidence": [
+            2,
+            5,
+            9
+          ]
+        },
+        {
+          "claim": "Federal government employees will return to work on Monday, January 4, 2027.",
+          "supported": true,
+          "evidence": [
+            1,
+            5
+          ]
+        },
+        {
+          "claim": "Employees who work on the holiday are entitled to compensation in the form of a substitute day off or pay with at least a 50% premium.",
+          "supported": true,
+          "evidence": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "UAE announces January 1, 2027, New Year holiday for public and private sectors"
+        },
+        {
+          "id": 1,
+          "text": "The UAE has announced Friday, January 1, 2027, as a public holiday for federal government employees and private sector workers to mark the New Year.The Federal Authority for Government Human Resources and the Ministry of Human Resources and Emiratisation confirmed the holiday in an announcement..Get updated faster and for FREE: Download the Gulf News app now - simply click here..UAE New Year holiday: Why some employees may miss out on a 3-day weekend?.Federal government employees will resume work on Monday, January 4, 2027."
+        },
+        {
+          "id": 2,
+          "text": "The holiday applies to federal government entities and private sector companies across the UAE.Employees whose regular weekend falls on Saturday and Sunday will enjoy three consecutive days off, from Friday, January 1, to Sunday, January 3."
+        },
+        {
+          "id": 3,
+          "text": "However, the break will vary for those whose regular working week includes Saturday.New Year's Eve plansWith New Year's Eve falling on Thursday, December 31, residents may need to plan their journeys around celebrations and road closures."
+        },
+        {
+          "id": 4,
+          "text": "Some businesses may also close early to allow employees to get home ahead of the festivities.UAE New Year holiday 2027: Key datesThursday, December 31: New Year's Eve."
+        },
+        {
+          "id": 5,
+          "text": "Some businesses may close early.Friday, January 1: New Year's Day public holiday for federal government entities and the private sector.Saturday, January 2: Weekend for employees on a Saturday-Sunday break; a working day for some others.Sunday, January 3: Weekend dayMonday, January 4: Federal government employees return to work."
+        },
+        {
+          "id": 6,
+          "text": "Working during the New Year holiday?"
+        },
+        {
+          "id": 7,
+          "text": "Know your rightsPrivate-sector employees required to work on an officially declared public holiday are entitled to compensation under Article 28 of Federal Decree-Law No."
+        },
+        {
+          "id": 8,
+          "text": "33 of 2021.Employers must provide either:A substitute day off for each public holiday worked; orThe employee's normal wage for the day, plus at least 50 per cent of their basic daily wage.The employer can decide which option applies but must meet the legal minimum."
+        },
+        {
+          "id": 9,
+          "text": "Employees should confirm their holiday work arrangements and keep copies of their shift schedules and attendance records.What if you normally work on Saturdays?For private-sector employees who have Saturday and Sunday off, the January 1 public holiday will mean a three-day weekend, from Friday, January 1, to Sunday, January 3.However, employees whose regular working week includes Saturday should check their weekly rest-day arrangements.If employees are required to work on their designated weekly rest day, they are entitled to a substitute rest day or additional pay in accordance with UAE labour law.Separately, anyone required to work on the January 1 public holiday is entitled to the compensation stipulated under Article 28, either a substitute day off or their normal wage plus at least 50 per cent of their basic daily wage..UAE public holidays 2027: Full list of expected dates and long weekends.Dubai announces Islamic New Year holiday.UAE announces Islamic New Year holiday for public and private sectors.UAE announces Eid Al Fitr 2026 holiday for public and private sectors"
+        }
+      ],
+      "source_hash": "e3c99ff1b60ef7e780355b75863c61c5ee2be88061fd86b96ddeb5ec8f2392f8",
+      "summary_hash": "51a432e8341ee55cbab252b82edc536f386857b4eb6f97cc34845dddcb10beb7",
+      "checked_at": "2026-12-15T04:16:43.788253+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "UAE announces January 1, 2027, New Year holiday for public and private sectors",
+    "summary_ru": "<b>🎉 1 января 2027 года объявлен выходным днем в ОАЭ</b>\n\n📅 В ОАЭ 1 января 2027 года будет официальным выходным днем для сотрудников федеральных государственных органов и частного сектора. Работники с обычными выходными в субботу и воскресенье получат трехдневные выходные с 1 по 3 января.\n\n💳 Федеральные служащие вернутся к работе в понедельник, 4 января. Работникам, которые будут работать в праздничный день, положена компенсация в виде дополнительного выходного или оплаты с надбавкой не менее 50%.",
+    "published": "2026-12-15T04:16:38.742758+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147"
+    ],
+    "lang": "en",
+    "content_hash": "568b328cb6915f06efb469c6146a3ef5",
+    "strict_hash": "568b328cb6915f06efb469c6146a3ef5",
+    "fuzzy_hash": "1f2e06fe3dd37e84fe2eb443de5377f8",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 75,
+      "ad_readiness_score": 85,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о праздничном выходном в ОАЭ для государственных и частных сотрудников соответствует тематике городских и общественных новостей."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2025-12-31%2Fky7c3xz8%2FCLVNYEfireworkslandscape.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-15T04:17:17.789949+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1867,
+      "animated_headline": false,
+      "with_image": true
+    },
+    "published_at": "2026-12-15T04:17:17.801720+00:00",
+    "source_url": "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147",
     "summary": "",
     "summary_en": "",
     "source_names": [],
