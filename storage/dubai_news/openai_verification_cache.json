@@ -1090,5 +1090,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_ce94230e8c"
     }
+  },
+  "63832e14faafc09f00680d1079458f16b6abc58e2c5e45b95f9cb76348c374f4": {
+    "saved_at": "2026-12-16T01:42:43.325661+00:00",
+    "result": {
+      "id": "chatcmpl-EvYKOdBkTO2IOeIg4cGnh1tajLqgV",
+      "object": "chat.completion",
+      "created": 1797385360,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Хатта, в 90 минутах от Дубая, предлагает горные тропы, озёра и зимние фестивали до 3 января 2027 года.\",\"supported\":true,\"evidence\":[1,10]},{\"claim\":\"Здесь доступны походы, катание на каяках, верховая езда и велосипедные маршруты.\",\"supported\":true,\"evidence\":[2,3,4,5,6,7,8]},{\"claim\":\"В программе фестивали с живыми выступлениями, рынками и мастер-классами, а также экскурсии по историческим местам и фермерским хозяйствам.\",\"supported\":true,\"evidence\":[9,11,12,13,14,15,16,17,18]},{\"claim\":\"Добраться можно автобусом за 25 дирхам или на машине.\",\"supported\":true,\"evidence\":[19]},{\"claim\":\"Рекомендуется бронировать жильё заранее, особенно в выходные и праздничные дни.\",\"supported\":true,\"evidence\":[19]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 244,
+        "total_tokens": 2560,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_9794e99c3d"
+    }
   }
 }
