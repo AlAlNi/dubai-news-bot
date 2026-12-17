@@ -1207,5 +1207,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_30b7833abb"
     }
+  },
+  "257a4599a36e96fe739d1aab1da8ea28fb9aca1a6b21382ef8f6278251f71f25": {
+    "saved_at": "2026-12-17T04:56:06.227789+00:00",
+    "result": {
+      "id": "chatcmpl-Evxp6FYj41XsoklN1LMQFc1E5El4Q",
+      "object": "chat.completion",
+      "created": 1797483364,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Some residential tenants in Dubai have been asked to confirm their tax registration status by December 20, 2026.\",\"supported\":true,\"evidence\":[1,7]},{\"claim\":\"A major property company warned that failure to provide the requested tax information could affect the issuance of their Ejari certificates.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The requested information includes tax registration numbers, identification numbers, and supporting documents.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Ejari is the official tenancy contract registration system in Dubai.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The landlord warned that without confirmation of tax status, invoices will not contain tax details and Ejari certificates may not be issued.\",\"supported\":true,\"evidence\":[1,2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1652,
+        "completion_tokens": 186,
+        "total_tokens": 1838,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_a21b65cf4d"
+    }
   }
 }
