@@ -1246,5 +1246,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_30b7833abb"
     }
+  },
+  "5258e40813b7f60071e0252dbf36e4b5acccb6e09f3a103e96aba2e139163d52": {
+    "saved_at": "2026-12-17T09:24:21.370517+00:00",
+    "result": {
+      "id": "chatcmpl-Ew20hlDJtlcjVUm9Xg2bMq31TkzqG",
+      "object": "chat.completion",
+      "created": 1797499459,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Municipality expands private waste services to 67 areas.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Dubai Municipality is expanding its project to outsource waste segregation, collection and transportation operations across 67 residential areas.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Services will be provided by companies Dulsco and Imdaad using modern technologies and more than 1,150 workers.\",\"supported\":true,\"evidence\":[2,4,9]},{\"claim\":\"Residents will be provided with more than 105 thousand containers for separate waste collection.\",\"supported\":true,\"evidence\":[8]},{\"claim\":\"This will improve efficiency and support the sustainable waste management strategy until 2041.\",\"supported\":true,\"evidence\":[3,8]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1852,
+        "completion_tokens": 180,
+        "total_tokens": 2032,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_30b7833abb"
+    }
   }
 }
