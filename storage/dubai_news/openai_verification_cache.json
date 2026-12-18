@@ -1324,5 +1324,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "9e8074be5b28a9ac8965a920b57245d05f30625708e0545e4914197d1bca54b2": {
+    "saved_at": "2026-12-18T09:24:22.979829+00:00",
+    "result": {
+      "id": "chatcmpl-EwOUEwn4VXNk4QKkI41cZSTVURiUl",
+      "object": "chat.completion",
+      "created": 1797585858,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai, a new speed management system will take effect on 1 March 2027.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The maximum speed for delivery motorcycles will be limited to 100 km/h.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The maximum speed for buses and heavy vehicles will be limited to 80 km/h.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The system includes the introduction of a speed assessment tool to adjust speed limits.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The speed limit in school zones will be reduced to 30 km/h with the use of smart pedestrian crossings.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Road signs and radar settings will be updated to strictly match the established speed limits without a speed buffer.\",\"supported\":true,\"evidence\":[2,16,18]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2076,
+        "completion_tokens": 210,
+        "total_tokens": 2286,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
