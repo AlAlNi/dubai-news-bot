@@ -1,43 +1,4 @@
 {
-  "d73a507be35c91a9e8990c138725361596cb4371b757e0a183ebc4635fd448c4": {
-    "saved_at": "2026-12-11T04:36:19.676292+00:00",
-    "result": {
-      "id": "chatcmpl-Etmeeov8d0FcrD5zUVG8ZfLEz0rH2",
-      "object": "chat.completion",
-      "created": 1796963776,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае запустили цифрового помощника Dubai AI в приложении DubaiNow\",\"supported\":true,\"evidence\":[5,9]},{\"claim\":\"Через Dubai AI в приложении DubaiNow можно быстро оплачивать счета и штрафы, а также продлевать договоры аренды\",\"supported\":true,\"evidence\":[19,20,22]},{\"claim\":\"Помощник работает на английском и арабском языках, принимает голосовые и текстовые запросы\",\"supported\":true,\"evidence\":[12]},{\"claim\":\"Для использования нужно войти через UAE PASS\",\"supported\":true,\"evidence\":[13,28]},{\"claim\":\"Dubai AI помогает выполнить услуги напрямую через чат, экономя время на поиски и оформление\",\"supported\":true,\"evidence\":[16,29,30]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1535,
-        "completion_tokens": 193,
-        "total_tokens": 1728,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_cf00d8e23a"
-    }
-  },
   "e25223080415cff900b36d51cc6d5cd4d928371184ed470b6775a3dbcce3ccd9": {
     "saved_at": "2026-12-11T09:24:21.097538+00:00",
     "result": {
@@ -1310,6 +1271,45 @@
         "prompt_tokens": 1690,
         "completion_tokens": 204,
         "total_tokens": 1894,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "231af57bb9ba8e448d0b62aee52f08ab82c35cfe04aa92014a7ab608d30f8e09": {
+    "saved_at": "2026-12-18T04:58:57.890472+00:00",
+    "result": {
+      "id": "chatcmpl-EwKLNde0wLPZaA2I6jqWafiZOl90H",
+      "object": "chat.completion",
+      "created": 1797569933,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"From December 17 to January 4, daily drone shows will take place at Global Village in Dubai.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"On December 17 at 9pm, there will be a special drone show with 1000 drones dedicated to the Marvel film Avengers: Doomsday.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"From December 19 to January 4 at 8pm, there will be 15-minute drone shows with 600 drones featuring festive scenes until December 30 and New Year scenes from December 31 to January 4.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"A festive market with gifts and treats will be open until December 30 at Global Village.\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"On New Year's night, there will be seven countdowns for different countries with fireworks and live music.\",\"supported\":true,\"evidence\":[3,4]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1087,
+        "completion_tokens": 230,
+        "total_tokens": 1317,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
