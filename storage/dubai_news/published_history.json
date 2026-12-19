@@ -1,328 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "Dubai Government announces Eid Al Etihad holiday from 2nd to 4th December",
-      "text": "DUBAI, 17th November, 2026 (WAM) -- The Dubai Government Human Resources Department (DGHR) has announced that the 55th Eid Al Etihad holiday for Dubai Government entities, departments and institutions will run from Wednesday, 2nd December, to Friday, 4th December, 2026, with official working hours resuming on Monday, 7th December.The holiday excludes employees working shifts or in roles involving public services and the operation of public utilities. Each entity will determine their working hours according to operational requirements to ensure uninterrupted services throughout the holiday.DGHR extended its congratulations to the UAE leadership, citizens and residents on the occasion, reaffirming its pride in the nation's achievements and the Founding Fathers' legacy of unity and belonging, and wishing the UAE continued security, stability, prosperity and progress.",
-      "url": "https://www.wam.ae/en/article/c3auuje-dubai-government-announces-eid-etihad-holiday-from",
-      "published_at": "2026-11-17T15:37:13+00:00"
-    },
-    "source_published_at": "2026-11-17T15:37:13+00:00",
-    "source_retrieved_at": "2026-11-18T20:58:12.921206+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "The Eid Al Etihad holiday in Dubai is from 2 to 4 December 2026.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "The Dubai government announced the holiday for government entities from 2 to 4 December 2026.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Official work will resume on 7 December 2026.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The holiday does not apply to employees working shifts or in public services and utilities.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Each department will determine its working hours to ensure uninterrupted services.",
-          "supported": true,
-          "evidence": [
-            2
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Dubai Government announces Eid Al Etihad holiday from 2nd to 4th December"
-        },
-        {
-          "id": 1,
-          "text": "DUBAI, 17th November, 2026 (WAM) -- The Dubai Government Human Resources Department (DGHR) has announced that the 55th Eid Al Etihad holiday for Dubai Government entities, departments and institutions will run from Wednesday, 2nd December, to Friday, 4th December, 2026, with official working hours resuming on Monday, 7th December.The holiday excludes employees working shifts or in roles involving public services and the operation of public utilities."
-        },
-        {
-          "id": 2,
-          "text": "Each entity will determine their working hours according to operational requirements to ensure uninterrupted services throughout the holiday.DGHR extended its congratulations to the UAE leadership, citizens and residents on the occasion, reaffirming its pride in the nation's achievements and the Founding Fathers' legacy of unity and belonging, and wishing the UAE continued security, stability, prosperity and progress."
-        }
-      ],
-      "source_hash": "5b26414181e5a451b31b2081cc82eca66320ce83fc331b4b2a5066ce73c66e73",
-      "summary_hash": "3aeba3749dde7879be1c368ae08b7c78328e3e738d4604c237facec91937e798",
-      "checked_at": "2026-11-18T20:58:35.043139+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "wam.ae",
-    "title": "Dubai Government announces Eid Al Etihad holiday from 2nd to 4th December",
-    "summary_ru": "<b>🎉 Праздник Ид аль-Иттихад в Дубае с 2 по 4 декабря</b>\n\n📅 Правительство Дубая объявило выходные дни для государственных учреждений с 2 по 4 декабря 2026 года. Официальная работа возобновится 7 декабря.\n\nВыходные не распространяются на сотрудников, работающих посменно или в сферах общественных услуг и коммунального хозяйства. Каждое ведомство самостоятельно определит график работы для обеспечения непрерывности сервисов.",
-    "published": "2026-11-18T20:58:23.442776+00:00",
-    "source_urls": [
-      "https://www.wam.ae/en/article/c3auuje-dubai-government-announces-eid-etihad-holiday-from"
-    ],
-    "lang": "en",
-    "content_hash": "d68ffd5f016249f4b82475168c19b4d6",
-    "strict_hash": "d68ffd5f016249f4b82475168c19b4d6",
-    "fuzzy_hash": "8dcfab04599f70e3a2fbd4ca60905cbf",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Объявлен официальный праздничный выходной для государственных служащих в Дубае."
-      }
-    },
-    "image_url": "",
-    "slot_target": "evening",
-    "publication": {
-      "published_at": "2026-11-18T20:59:10.656672+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1786
-    },
-    "published_at": "2026-11-18T20:59:10.669772+00:00",
-    "source_url": "https://www.wam.ae/en/article/c3auuje-dubai-government-announces-eid-etihad-holiday-from",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
-      "title": "Dubai government fees can now be paid in instalments with Tamara through the Dubai Payment System",
-      "text": "Dubai: Dubai Finance and Dubai Digital announced the availability of Tamara, the leading platform in the field of deferred payments, as a payment option through the Dubai Payment System, in a move that gives customers more options when paying government service fees in instalments, and supports the Dubai government’s ongoing efforts to promote digital payments and provide a more flexible and convenient payment experience. Integrating Tamara into the Dubai Payments platform allows customers to manage their payments easily and transparently. Available instalment plans depend on customer eligibility, transaction type, and Tamara's terms and conditions. This step comes as part of the ongoing efforts of Dubai Finance and Digital Dubai to support the results of Dubai’s cashless strategy and to enhance the digital payments environment to meet the needs of individuals and various business sectors. His Excellency Abdulrahman Saleh Al Saleh, Director General of Dubai Finance, affirmed the department’s commitment to continuing to facilitate transactions for Dubai government customers by expanding the payment options available to them, noting that this is an important part of Dubai’s journey towards building an integrated digital financial system that prioritises ease and efficiency. His Excellency said that it is essential that customers be able to use these services with confidence, and be assured that their payments are processed in a secure environment. He added: “With the guidance of our wise leadership, and in cooperation with Dubai Digital and our partners in the public and private sectors, and in light of Dubai’s cashless strategy, we at Dubai Finance continue to develop the government payments system. Through these efforts, we are keen to keep pace with the rapid developments in payment technologies, and to provide solutions that contribute to simplifying transactions and enhancing the customer experience, in addition to supporting the efficiency and sustainability of the government collection system.” For his part, His Excellency Hamad Obaid Al Mansoori, Director General of Dubai Digital, said: “Dubai, with the vision of our wise leadership, is moving forward in building an integrated model for digital life, in which technology is part of people’s daily lives, and a means to enhance its ease, quality and efficiency. Digital payments represent one of the essential components of this model, with its role in supporting the digital economy, enhancing the efficiency of services and providing smoother and more flexible experiences for different segments of society.” His Excellency added: “The availability of Tamara within the Dubai Payment System embodies the approach based on integrating the roles of the public and private sectors, and benefiting from the innovations offered by the financial technology sector within a unified, reliable, secure and scalable digital system. We continue, in cooperation with Dubai Finance and our partners, to develop the shared digital infrastructure that enables government entities to adopt new solutions efficiently, and supports the achievements of Dubai’s cashless strategy and the journey of ‘digitising life in Dubai,’ thus enhancing Dubai’s position as a global capital of the digital economy.” Ahmed Ali Muftah, Executive Director of the Central Accounts Sector at Dubai Finance, said that adding Tamara to Dubai Payment comes as part of an ongoing effort to develop the system for collecting government service fees and to expand the digital payment options available to customers. He added: “The Dubai Payment platform enables government entities to collect their fees centrally through multiple payment channels. With the availability of more deferred payment options through the platform, these entities can also meet the needs of customers who prefer to pay fees in instalments. We continue to develop government revenue collection channels to keep pace with changing payment habits and customer expectations. As these channels develop, our priority remains to facilitate digital payments for customers, while maintaining a reliable and integrated payment environment for government entities that use the platform.” Amna Mohammed Lootah, Director of the Digital Payment Systems Regulation Department at Dubai Finance, said that making Tamara available within the channels for paying government transaction fees enables eligible customers to pay government fees in several instalments, stressing that diversifying payment methods is a key element in promoting the use of digital channels. She added: “We look at the payment journey from the customer’s perspective, and we believe that payment options should be clear to them, so that they can choose the payment method that best suits their needs. At Dubai Finance, we continue to cooperate with Dubai Digital and payment service providers in expanding the digital payments ecosystem and raising its readiness to accommodate new solutions and technologies, in",
-      "url": "https://www.emirates247.com/uae/dubai-government-fees-can-now-be-paid-in-instalments-with-tamara-through-the-dubai-payment-system/7892",
-      "published_at": "2026-11-17T19:44:00+00:00"
-    },
-    "source_published_at": "2026-11-17T19:44:00+00:00",
-    "source_retrieved_at": "2026-11-19T02:14:10.450793+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "In Dubai, government fees can be paid in instalments through the Tamara platform integrated into the Dubai Payment System.",
-          "supported": true,
-          "evidence": [
-            0,
-            1
-          ]
-        },
-        {
-          "claim": "The instalment payment option depends on the transaction type and Tamara's terms and conditions.",
-          "supported": true,
-          "evidence": [
-            3
-          ]
-        },
-        {
-          "claim": "This integration expands payment options and supports the city's digital economy.",
-          "supported": true,
-          "evidence": [
-            1,
-            8,
-            9
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Dubai government fees can now be paid in instalments with Tamara through the Dubai Payment System"
-        },
-        {
-          "id": 1,
-          "text": "Dubai: Dubai Finance and Dubai Digital announced the availability of Tamara, the leading platform in the field of deferred payments, as a payment option through the Dubai Payment System, in a move that gives customers more options when paying government service fees in instalments, and supports the Dubai government’s ongoing efforts to promote digital payments and provide a more flexible and convenient payment experience."
-        },
-        {
-          "id": 2,
-          "text": "Integrating Tamara into the Dubai Payments platform allows customers to manage their payments easily and transparently."
-        },
-        {
-          "id": 3,
-          "text": "Available instalment plans depend on customer eligibility, transaction type, and Tamara's terms and conditions."
-        },
-        {
-          "id": 4,
-          "text": "This step comes as part of the ongoing efforts of Dubai Finance and Digital Dubai to support the results of Dubai’s cashless strategy and to enhance the digital payments environment to meet the needs of individuals and various business sectors."
-        },
-        {
-          "id": 5,
-          "text": "His Excellency Abdulrahman Saleh Al Saleh, Director General of Dubai Finance, affirmed the department’s commitment to continuing to facilitate transactions for Dubai government customers by expanding the payment options available to them, noting that this is an important part of Dubai’s journey towards building an integrated digital financial system that prioritises ease and efficiency."
-        },
-        {
-          "id": 6,
-          "text": "His Excellency said that it is essential that customers be able to use these services with confidence, and be assured that their payments are processed in a secure environment."
-        },
-        {
-          "id": 7,
-          "text": "He added: “With the guidance of our wise leadership, and in cooperation with Dubai Digital and our partners in the public and private sectors, and in light of Dubai’s cashless strategy, we at Dubai Finance continue to develop the government payments system."
-        },
-        {
-          "id": 8,
-          "text": "Through these efforts, we are keen to keep pace with the rapid developments in payment technologies, and to provide solutions that contribute to simplifying transactions and enhancing the customer experience, in addition to supporting the efficiency and sustainability of the government collection system.” For his part, His Excellency Hamad Obaid Al Mansoori, Director General of Dubai Digital, said: “Dubai, with the vision of our wise leadership, is moving forward in building an integrated model for digital life, in which technology is part of people’s daily lives, and a means to enhance its ease, quality and efficiency."
-        },
-        {
-          "id": 9,
-          "text": "Digital payments represent one of the essential components of this model, with its role in supporting the digital economy, enhancing the efficiency of services and providing smoother and more flexible experiences for different segments of society.” His Excellency added: “The availability of Tamara within the Dubai Payment System embodies the approach based on integrating the roles of the public and private sectors, and benefiting from the innovations offered by the financial technology sector within a unified, reliable, secure and scalable digital system."
-        },
-        {
-          "id": 10,
-          "text": "We continue, in cooperation with Dubai Finance and our partners, to develop the shared digital infrastructure that enables government entities to adopt new solutions efficiently, and supports the achievements of Dubai’s cashless strategy and the journey of ‘digitising life in Dubai,’ thus enhancing Dubai’s position as a global capital of the digital economy.” Ahmed Ali Muftah, Executive Director of the Central Accounts Sector at Dubai Finance, said that adding Tamara to Dubai Payment comes as part of an ongoing effort to develop the system for collecting government service fees and to expand the digital payment options available to customers."
-        },
-        {
-          "id": 11,
-          "text": "He added: “The Dubai Payment platform enables government entities to collect their fees centrally through multiple payment channels."
-        },
-        {
-          "id": 12,
-          "text": "With the availability of more deferred payment options through the platform, these entities can also meet the needs of customers who prefer to pay fees in instalments."
-        },
-        {
-          "id": 13,
-          "text": "We continue to develop government revenue collection channels to keep pace with changing payment habits and customer expectations."
-        },
-        {
-          "id": 14,
-          "text": "As these channels develop, our priority remains to facilitate digital payments for customers, while maintaining a reliable and integrated payment environment for government entities that use the platform.” Amna Mohammed Lootah, Director of the Digital Payment Systems Regulation Department at Dubai Finance, said that making Tamara available within the channels for paying government transaction fees enables eligible customers to pay government fees in several instalments, stressing that diversifying payment methods is a key element in promoting the use of digital channels."
-        },
-        {
-          "id": 15,
-          "text": "She added: “We look at the payment journey from the customer’s perspective, and we believe that payment options should be clear to them, so that they can choose the payment method that best suits their needs."
-        },
-        {
-          "id": 16,
-          "text": "At Dubai Finance, we continue to cooperate with Dubai Digital and payment service providers in expanding the digital payments ecosystem and raising its readiness to accommodate new solutions and technologies, in"
-        }
-      ],
-      "source_hash": "313f7e885ad8df1331fa4fc3f9c384776e77050d2d940f97db76d766847b6bec",
-      "summary_hash": "df6bd105e257e25d74311daf1123ce6eb288ee4ecb7abb6efb9ffcce1330af62",
-      "checked_at": "2026-11-19T02:14:23.434326+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "emirates247.com",
-    "title": "Dubai government fees can now be paid in instalments with Tamara through the Dubai Payment System",
-    "summary_ru": "<b>🚇 В Дубае государственные сборы можно платить частями через Tamara</b>\n\nВ Дубае появилась возможность оплачивать государственные сборы в рассрочку через платформу Tamara, интегрированную в систему Dubai Payment System.\n\n💳 Опция доступна в зависимости от типа транзакции и условий Tamara, что расширяет выбор способов оплаты и поддерживает цифровую экономику города.",
-    "published": "2026-11-19T02:14:20.587607+00:00",
-    "source_urls": [
-      "https://www.emirates247.com/uae/dubai-government-fees-can-now-be-paid-in-instalments-with-tamara-through-the-dubai-payment-system/7892"
-    ],
-    "lang": "en",
-    "content_hash": "bbd878f119a5ce80f671cb03e7dfdf97",
-    "strict_hash": "bbd878f119a5ce80f671cb03e7dfdf97",
-    "fuzzy_hash": "86dba758cc54164852aead81a8dc9d94",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 75,
-      "ad_readiness_score": 85,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "service_update"
-    },
-    "content_format": "service_update",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о новой возможности оплаты государственных сборов в Дубае частями через платформу Tamara соответствует тематике транспорта, услуг и бизнеса."
-      }
-    },
-    "image_url": "https://api.emirates247.com/emirates247/uploads/images/2026/11/17/12320.webp",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-11-19T02:14:51.038762+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1787
-    },
-    "published_at": "2026-11-19T02:14:51.052600+00:00",
-    "source_url": "https://www.emirates247.com/uae/dubai-government-fees-can-now-be-paid-in-instalments-with-tamara-through-the-dubai-payment-system/7892",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "Dubai Marina Vertiport completed, certified to handle 84,000 passengers annually",
       "text": "DUBAI, 18th November, 2026 (WAM) -- Skyports Infrastructure, in collaboration with Dubai's Roads and Transport Authority (RTA), has completed Dubai Marina Vertiport, which has received official certification from the General Civil Aviation Authority (GCAA) for commercial electric vertical take-off and landing (eVTOL) operations.Designated VMR, the facility enables the world's first permanent electric air taxi route between two vertiports, connecting Dubai Marina with VDX, the network's primary vertiport near Dubai International Airport.The route will be operated by Joby Aviation using electric aircraft designed for urban environments, featuring low noise levels, zero operating emissions and speeds of up to 200 miles per hour.The service is expected to reduce travel time between the two facilities to less than 10 minutes, compared with approximately 35 minutes by road. Commercial operations will begin once the necessary operational approvals and readiness requirements are completed.Joby Aviation has been conducting piloted electric air taxi test flights in Dubai since June 2025. In November of the same year, the company completed the UAE's first point-to-point air taxi flight, connecting its testing facility in Margham with Al Maktoum International Airport.Dubai Marina Vertiport is the second completed and certified facility in the Dubai Air Taxi network, following VDX, under the GCAA's CAR AGA Part VFI regulations.Located next to the American University in Dubai and within walking distance of Al Fardan Exchange Metro Station, the facility will support multimodal connectivity between Dubai Marina's residential and entertainment areas, Dubai Internet City's business and technology districts, and the wider public transport network.The vertiport can accommodate up to 21,000 landings and 84,000 passengers annually.Its infrastructure includes a passenger terminal, an aircraft charging facility and a single elevated touchdown and lift-off area (TLOF), alongside a dedicated aircraft parking area that enables another aircraft to continue operations without obstruction.The facility incorporates design standards commonly used in offshore aviation infrastructure, under GCAA supervision, to enhance safety, operational efficiency and structural resilience.Two additional vertiports are being developed in Downtown Dubai and Palm Jumeirah, forming part of the initial Dubai Air Taxi network.Ahmed Bahrozyan, CEO of the Corporate Technology Support Services Sector at RTA and Chairman of the Autonomous Transport and Aerial Taxi Committee, said the completion and certification of Dubai Marina Vertiport represent a significant step towards developing an integrated, smart and sustainable mobility system.He emphasised that the new transport service will complement Dubai's existing public transport network and enhance connectivity between key destinations across the emirate.Aqeel Ahmed Al Zarouni, Assistant Director-General for Aviation Safety Affairs at the GCAA, said having two certified vertiports in Dubai strengthens the UAE's readiness to develop an advanced air mobility ecosystem within a regulatory framework prioritising safety and cooperation between government entities, regulators and industry partners.Addison Ferrell, Director at Skyports Infrastructure, described the certification of both facilities as a global milestone in transforming advanced air mobility into a practical reality through collaboration between Skyports, RTA, Joby Aviation and the GCAA.Anthony El-Khoury, General Manager of Joby Aviation in the UAE, said the company is progressing with operational testing and commissioning of the vertiports using its aircraft in preparation for launching commercial services.He noted that the service will significantly reduce travel times to and from the airport, with plans to expand the network to additional destinations across Dubai.",
       "url": "https://www.wam.ae/en/article/3cx6isx0-dubai-marina-vertiport-completed-certified-handle",
@@ -18975,6 +18653,176 @@
     },
     "published_at": "2026-12-18T16:25:17.836377+00:00",
     "source_url": "https://www.zawya.com/en/press-release/government-news/dubai-government-human-resources-department-announces-friday-1-january-as-new-years-day-holiday-3008083",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "Dubai Police fine motorists for improper use of car horns",
+      "text": "Dubai Police have fined 286 motorists for improper use of their car horns in the last three months. Divers caught using their horns in a manner that causes a disturbance to others face a Dh400 fine and four black points. The offences were detected using new technology that identifies vehicles as infringements are committed and sends data directly to a police control centre for review and processing. Dubai Police are expanding the use of the monitoring system across the emirate. Brigadier Juma Salem bin Suwaidan, director of the General Department of Traffic at Dubai Police, urged motorists to exercise patience behind the wheel and refrain from using their horns to express anger or frustration. He said repeatedly sounding a horn in heavy traffic or at traffic lights could distract other motorists, as well as cause noise disturbance. Drivers were urged to give motorists ahead sufficient time to move when traffic lights turn green and allow pedestrians to complete their walk across crossings safely. Brigadier bin Suwaidan said horns should be used to alert other road users to potential danger, such as when a driver inadvertently strays into another lane. He said sounding a horn in such circumstances could help prevent an accident, alongside measures such as reducing speed and maintaining a safe distance between vehicles. The monitoring system forms part of wider efforts by Dubai Police to harness technology to improve road safety and traffic flow. Police said tackling unnecessary noise was also part of the efforts to improve quality of life for residents and visitors.",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/18/dubai-police-fine-motorists-for-improper-use-of-car-horns/",
+      "published_at": "2026-12-18T13:31:41.356000+00:00"
+    },
+    "source_published_at": "2026-12-18T13:31:41.356000+00:00",
+    "source_retrieved_at": "2026-12-19T04:48:20.558857+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "Dubai Police fined 286 motorists for improper use of car horns in the last three months.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "The fine amount was 400 dirhams and four black points were assigned.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        },
+        {
+          "claim": "Violations are recorded using new technology that automatically sends data to a police control center.",
+          "supported": true,
+          "evidence": [
+            3
+          ]
+        },
+        {
+          "claim": "Police urge drivers to use horns only to warn of danger and to be patient behind the wheel.",
+          "supported": true,
+          "evidence": [
+            5,
+            8
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Dubai Police fine motorists for improper use of car horns"
+        },
+        {
+          "id": 1,
+          "text": "Dubai Police have fined 286 motorists for improper use of their car horns in the last three months."
+        },
+        {
+          "id": 2,
+          "text": "Divers caught using their horns in a manner that causes a disturbance to others face a Dh400 fine and four black points."
+        },
+        {
+          "id": 3,
+          "text": "The offences were detected using new technology that identifies vehicles as infringements are committed and sends data directly to a police control centre for review and processing."
+        },
+        {
+          "id": 4,
+          "text": "Dubai Police are expanding the use of the monitoring system across the emirate."
+        },
+        {
+          "id": 5,
+          "text": "Brigadier Juma Salem bin Suwaidan, director of the General Department of Traffic at Dubai Police, urged motorists to exercise patience behind the wheel and refrain from using their horns to express anger or frustration."
+        },
+        {
+          "id": 6,
+          "text": "He said repeatedly sounding a horn in heavy traffic or at traffic lights could distract other motorists, as well as cause noise disturbance."
+        },
+        {
+          "id": 7,
+          "text": "Drivers were urged to give motorists ahead sufficient time to move when traffic lights turn green and allow pedestrians to complete their walk across crossings safely."
+        },
+        {
+          "id": 8,
+          "text": "Brigadier bin Suwaidan said horns should be used to alert other road users to potential danger, such as when a driver inadvertently strays into another lane."
+        },
+        {
+          "id": 9,
+          "text": "He said sounding a horn in such circumstances could help prevent an accident, alongside measures such as reducing speed and maintaining a safe distance between vehicles."
+        },
+        {
+          "id": 10,
+          "text": "The monitoring system forms part of wider efforts by Dubai Police to harness technology to improve road safety and traffic flow."
+        },
+        {
+          "id": 11,
+          "text": "Police said tackling unnecessary noise was also part of the efforts to improve quality of life for residents and visitors."
+        }
+      ],
+      "source_hash": "37743a6dcea75b7b5ea4b377c77fd5ddfef525fe7b8fe5f5337e08d77ad3610c",
+      "summary_hash": "ecb6b460005a1082eb5b8427186dcb0755a1b1df5918c5927288a1266b931dbc",
+      "checked_at": "2026-12-19T04:48:32.486343+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "thenationalnews.com",
+    "title": "Dubai Police fine motorists for improper use of car horns",
+    "summary_ru": "<b>🚗 Полиция Дубая оштрафовала 286 водителей за неправильное использование сигналов</b>\n\nЗа последние три месяца полиция Дубая выписала штрафы в размере 400 дирхамов и начислила четыре штрафных балла 286 водителям за использование автомобильных сигналов, вызывающее беспокойство.\n\n💻 Нарушения фиксируются с помощью новой технологии, которая автоматически отправляет данные в полицейский центр. Полиция призывает водителей использовать сигналы только для предупреждения об опасности и соблюдать терпение за рулём.",
+    "published": "2026-12-19T04:48:29.109820+00:00",
+    "source_urls": [
+      "https://www.thenationalnews.com/news/uae/2026/12/18/dubai-police-fine-motorists-for-improper-use-of-car-horns/"
+    ],
+    "lang": "en",
+    "content_hash": "0a6e84dd887a620ffa29bc5eca86d0ff",
+    "strict_hash": "0a6e84dd887a620ffa29bc5eca86d0ff",
+    "fuzzy_hash": "a45e440b2c4f2f760ea215ac7b40afec",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о штрафах полиции Дубая за неправильное использование автомобильных сигналов соответствует тематике транспорта и общественной безопасности."
+      }
+    },
+    "image_url": "",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-19T04:49:00.468575+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1889,
+      "animated_headline": false,
+      "with_image": false
+    },
+    "published_at": "2026-12-19T04:49:00.482795+00:00",
+    "source_url": "https://www.thenationalnews.com/news/uae/2026/12/18/dubai-police-fine-motorists-for-improper-use-of-car-horns",
     "summary": "",
     "summary_en": "",
     "source_names": [],
