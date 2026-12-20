@@ -1,82 +1,4 @@
 {
-  "05c511055f532332feeba99fc6445528ba91b0b828739c8027a1a61c5c8268d6": {
-    "saved_at": "2026-12-13T09:24:09.595887+00:00",
-    "result": {
-      "id": "chatcmpl-Eua6ImbIHXB1RN0OTUkiCrFWTqzx5",
-      "object": "chat.completion",
-      "created": 1797153846,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Paid parking in Jumeirah Village Triangle villa areas starts from December 15.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The paid parking zone code is 684TR.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Each villa is eligible for one free parking permit valid for one year.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The free parking permit allows registration of two vehicles.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Residents can apply for free permits or paid subscriptions through the Parkin app or website parkin.ae.\",\"supported\":true,\"evidence\":[6,7]},{\"claim\":\"The new system aims to regulate the use of parking spaces.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 905,
-        "completion_tokens": 183,
-        "total_tokens": 1088,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_7a89c0c7f0"
-    }
-  },
-  "7dd0518e3b6b00b41c7c896bcd255555b1f589bf325f7725189c97663ff3160f": {
-    "saved_at": "2026-12-13T13:24:03.383497+00:00",
-    "result": {
-      "id": "chatcmpl-EudqSw60NuaVdOwLJPAXqvZohRDbf",
-      "object": "chat.completion",
-      "created": 1797168240,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"The Liwa International Festival is held near Tal Moreeb, the UAE's tallest sand dune over 300 meters high, and runs until January 2.\",\"supported\":true,\"evidence\":[1,13]},{\"claim\":\"The opening featured a light show with more than 10,000 drones and fireworks over the Liwa desert.\",\"supported\":true,\"evidence\":[2,12]},{\"claim\":\"Sheikh Hamdan bin Zayed visited the festival, toured Liwa Village, and reviewed the program of sporting championships, heritage exhibitions, and entertainment.\",\"supported\":true,\"evidence\":[3,11]},{\"claim\":\"The program includes speed races, dune drifting, motorcycle races, and Nitro Circus performances from December 19 to 27.\",\"supported\":true,\"evidence\":[5,6]},{\"claim\":\"Liwa Village expanded attractions including bungee jumping and archery.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"The Heritage Village offers traditional Emirati life experiences, poetry, and crafts.\",\"supported\":true,\"evidence\":[8]},{\"claim\":\"More than 700,000 people attended the festival last year.\",\"supported\":true,\"evidence\":[10,14]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1281,
-        "completion_tokens": 266,
-        "total_tokens": 1547,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_ce94230e8c"
-    }
-  },
   "c61af77e36a04f60901205d9ae89b65ed77bf688ff7b97e6085c002c737c7901": {
     "saved_at": "2026-12-13T16:24:03.697615+00:00",
     "result": {
@@ -1349,6 +1271,45 @@
         "prompt_tokens": 1330,
         "completion_tokens": 199,
         "total_tokens": 1529,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "78d179fd154e187d0b2746a8335adfdf2315a1add8dcea76172b29b4207a0cbc": {
+    "saved_at": "2026-12-20T13:24:34.095864+00:00",
+    "result": {
+      "id": "chatcmpl-ExBBngdFAQ9MlwJpiE97fEun214nb",
+      "object": "chat.completion",
+      "created": 1797773071,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"DSF Auto Season 2027 starts with a free festival.\",\"supported\":true,\"evidence\":[0,1,2,14,18]},{\"claim\":\"The festival takes place on 19-20 December 2026 at City Walk and Coca-Cola Arena.\",\"supported\":true,\"evidence\":[1,2,18]},{\"claim\":\"The festival includes eight zones with supercars, rare collectible cars, classics, off-road vehicles, and automotive innovations.\",\"supported\":true,\"evidence\":[3,5,6,7,8,13]},{\"claim\":\"Car clubs and creative installations will be presented.\",\"supported\":true,\"evidence\":[4,9,10,11,12]},{\"claim\":\"Visitors can participate in a contest by voting for their favorite cars and win prizes including 10,000 dirhams.\",\"supported\":true,\"evidence\":[15,16,17]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 207,
+        "total_tokens": 2122,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
