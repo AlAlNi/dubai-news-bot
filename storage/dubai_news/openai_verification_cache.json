@@ -1,43 +1,4 @@
 {
-  "2016b5d70c9c14c1d58208d8826c06419e6f5dc1ad66fda8dbf20897c081aa9b": {
-    "saved_at": "2026-12-13T04:28:03.633491+00:00",
-    "result": {
-      "id": "chatcmpl-EuVTliReD6vyhJXNA5wtCbLLOXtKw",
-      "object": "chat.completion",
-      "created": 1797136081,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The 'Our Winter in Hatta' festival started on December 10.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The festival will continue until January 3, 2027.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The festival takes place on the banks of Leem Lake against a mountain landscape.\",\"supported\":true,\"evidence\":[1,5]},{\"claim\":\"The festival offers more than 25 activities, 120 workshops, and 240 light and drone shows.\",\"supported\":true,\"evidence\":[11,12]},{\"claim\":\"The festival includes zones for children and elderly people.\",\"supported\":true,\"evidence\":[9,13]},{\"claim\":\"The festival includes gastronomic offerings and venues for local entrepreneurs.\",\"supported\":true,\"evidence\":[14,15,16]},{\"claim\":\"The festival is an important winter tourism event attracting families and supporting business in the region.\",\"supported\":true,\"evidence\":[8,15,17,19]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1775,
-        "completion_tokens": 228,
-        "total_tokens": 2003,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_cf00d8e23a"
-    }
-  },
   "05c511055f532332feeba99fc6445528ba91b0b828739c8027a1a61c5c8268d6": {
     "saved_at": "2026-12-13T09:24:09.595887+00:00",
     "result": {
@@ -1349,6 +1310,45 @@
         "prompt_tokens": 1082,
         "completion_tokens": 261,
         "total_tokens": 1343,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "2da5dbe3093513adf41f2d641d09f59c3c92f446dae538d55aab7ea2e12ffd17": {
+    "saved_at": "2026-12-20T07:19:42.330022+00:00",
+    "result": {
+      "id": "chatcmpl-Ex5UhzSXeXbrJ5GmjwEFppr4rVLZ8",
+      "object": "chat.completion",
+      "created": 1797751179,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the Russian post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Власти Дубая и Абу-Даби представили 15 цифровых проектов с искусственным интеллектом для упрощения процедур и улучшения соцобслуживания.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Среди них — система Unified Family File для проактивной социальной поддержки.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Платформа Social Welfare анализирует аудиоданные общения с клиентами.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"В Абу-Даби проекты включают Financial Resilience Lab для оценки финансовой устойчивости семей.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"В Абу-Даби проекты включают платформу Munjez для ускорения обработки заявок через TAMM с помощью ИИ.\",\"supported\":true,\"evidence\":[7]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1330,
+        "completion_tokens": 199,
+        "total_tokens": 1529,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
