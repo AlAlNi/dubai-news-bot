@@ -1,82 +1,4 @@
 {
-  "cd7f063f4a56b82fef62d1f7f42dc28e7fa470d97d6d27cb399a8887770cc031": {
-    "saved_at": "2026-12-14T09:26:00.167520+00:00",
-    "result": {
-      "id": "chatcmpl-Euwbdlkg6UE981EGTjdzbhIrPh4X4",
-      "object": "chat.completion",
-      "created": 1797240357,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai approved its largest-ever budget for 2027-2029 with total expenditure of AED 403.5 billion.\",\"supported\":true,\"evidence\":[0,1,7,12,18]},{\"claim\":\"54% of the budget is allocated to the economy, infrastructure, and transportation sectors.\",\"supported\":true,\"evidence\":[10,13]},{\"claim\":\"The budget is aimed at supporting economic growth, improving transport networks, and quality of life for residents.\",\"supported\":true,\"evidence\":[3,4,13]},{\"claim\":\"The budget will create opportunities for the private sector in construction, trade, and technology.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Dr. Abdullah Busnad, Director General of Dubai Customs, said the approval of the largest budget confirms the strength of Dubai's economy and lays foundations for a new phase of economic leadership.\",\"supported\":true,\"evidence\":[7,9]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1818,
-        "completion_tokens": 215,
-        "total_tokens": 2033,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_f6319a6d1b"
-    }
-  },
-  "b33e67d2c3f0671aed9b7d2b5644f9f3c6a57d04d1c7021bc78a7a490d97de3c": {
-    "saved_at": "2026-12-14T13:24:15.192427+00:00",
-    "result": {
-      "id": "chatcmpl-Ev0KCcBc5aWbWsoJsVZBHVzwk83ou",
-      "object": "chat.completion",
-      "created": 1797254652,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае успешно проведён первый пилотируемый тестовый полёт электровоздушного такси между станциями у международного аэропорта Дубая и Дубай Мариной.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Полёт занял около 10 минут.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Полёт значительно быстрее автомобильной поездки по этому маршруту.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Проект реализован при участии Дорожного и транспортного управления Дубая и компании Joby Aviation.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Планируется запуск коммерческих пассажирских перевозок в 2027 году после получения всех необходимых сертификатов и разрешений.\",\"supported\":true,\"evidence\":[4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1765,
-        "completion_tokens": 199,
-        "total_tokens": 1964,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_f6319a6d1b"
-    }
-  },
   "0ca71be4acedd903f0c330cf95938760e54af0f0c9e195e764460c734a3d0142": {
     "saved_at": "2026-12-14T16:28:27.861551+00:00",
     "result": {
@@ -1310,6 +1232,45 @@
         "prompt_tokens": 1845,
         "completion_tokens": 302,
         "total_tokens": 2147,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "188caeb09cf968860b51a475ebc3ab99069dd0581372c235ff4fdb05be8cfb23": {
+    "saved_at": "2026-12-21T13:24:39.993108+00:00",
+    "result": {
+      "id": "chatcmpl-ExXfQFBVtIhju2SNntMpaQ6Ez5wN5",
+      "object": "chat.completion",
+      "created": 1797859476,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai surpassed its 2030 clean energy targets four years ahead of schedule.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"Clean energy now accounts for 25.8% of Dubai's total energy consumption.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"The Mohammed bin Rashid Al Maktoum Solar Park is the world's largest single-site solar park.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The solar park's capacity is planned to increase to 9,460 MW by 2030.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"DEWA aims to increase the share of clean energy to 39.8% by 2030 and to 100% by 2050.\",\"supported\":true,\"evidence\":[1,4]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1295,
+        "completion_tokens": 196,
+        "total_tokens": 1491,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
