@@ -1,43 +1,4 @@
 {
-  "3c256730bc83f590edab80d0ae8e8ea757049b5c8417f4c65c4c648c0309396b": {
-    "saved_at": "2026-12-15T09:24:31.730694+00:00",
-    "result": {
-      "id": "chatcmpl-EvJ3ip1kOkuCyUEanwYOm7OilHDA2",
-      "object": "chat.completion",
-      "created": 1797326666,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Emirates is hiring pilots in Dubai with high salaries.\",\"supported\":true,\"evidence\":[0,2]},{\"claim\":\"Emirates invites experienced pilots for various positions with an annual package up to Dh1,185,000.\",\"supported\":true,\"evidence\":[2,8]},{\"claim\":\"The company offers tax benefits, accommodation, educational allowances, and medical insurance.\",\"supported\":true,\"evidence\":[2,9,13,26,28]},{\"claim\":\"Recruitment events will be held in 2027 in the UK, Belgium, Macau, and Taiwan where candidates can meet the Emirates team and learn about vacancies.\",\"supported\":true,\"evidence\":[4,18,19]},{\"claim\":\"There is a program for Emiratis that includes paid training and the prospect of becoming a pilot.\",\"supported\":true,\"evidence\":[15,34]},{\"claim\":\"To participate in the Emirati program, candidates must meet experience and documentation requirements.\",\"supported\":true,\"evidence\":[15]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2620,
-        "completion_tokens": 230,
-        "total_tokens": 2850,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_ce94230e8c"
-    }
-  },
   "70bda768186e7afd02c476e5edc91a04df17d024a11cbb3dd942359b4602851e": {
     "saved_at": "2026-12-15T13:24:28.214212+00:00",
     "result": {
@@ -1232,6 +1193,45 @@
         "prompt_tokens": 1130,
         "completion_tokens": 181,
         "total_tokens": 1311,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "fc57078b276f80f2b16ecc118deec1e124925eb5204e7ecc55a78542666db5dd": {
+    "saved_at": "2026-12-22T12:17:59.697069+00:00",
+    "result": {
+      "id": "chatcmpl-Ext6SAapS3uaMB5RXzbe9gdIu2HdN",
+      "object": "chat.completion",
+      "created": 1797941876,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Sharjah, Law No. 5 of 2026 was issued regulating the handling of lost and abandoned property and funds.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Sharjah Police have the authority to receive, store, and register such items, as well as organize their sale or disposal.\",\"supported\":true,\"evidence\":[3,4,5,6,7,8,9]},{\"claim\":\"Found property must be surrendered to the police within 48 hours.\",\"supported\":true,\"evidence\":[11]},{\"claim\":\"Sale of found property is possible after three months of storage if the owner is not found.\",\"supported\":true,\"evidence\":[14]},{\"claim\":\"The law provides for an electronic registration system and rules for rewarding finders.\",\"supported\":true,\"evidence\":[6,21]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1637,
+        "completion_tokens": 197,
+        "total_tokens": 1834,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
