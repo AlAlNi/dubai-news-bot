@@ -1,82 +1,4 @@
 {
-  "0ca71be4acedd903f0c330cf95938760e54af0f0c9e195e764460c734a3d0142": {
-    "saved_at": "2026-12-14T16:28:27.861551+00:00",
-    "result": {
-      "id": "chatcmpl-Ev3CSQ6EfJLLxNHtz7JGTIk3Cm6J7",
-      "object": "chat.completion",
-      "created": 1797265704,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Frame will host the biggest New Year 2027 show.\",\"supported\":true,\"evidence\":[0,2]},{\"claim\":\"The New Year 2027 celebration will take place at Dubai Frame and Zabeel Park with fireworks, drone performances, and an expanded laser show featuring 36 lasers.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"This will be the biggest New Year celebration at Dubai Frame since its opening.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The event will emphasize environmental sustainability with a net-zero carbon footprint show.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"The celebration will combine the architecture of Dubai Frame and the natural beauty of Zabeel Park to create a unique atmosphere for residents and visitors.\",\"supported\":true,\"evidence\":[8,9]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1327,
-        "completion_tokens": 192,
-        "total_tokens": 1519,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_f6319a6d1b"
-    }
-  },
-  "0f40dfc8acc526ac68b1c97942f375e94be4d8409783b218751a26272a65af46": {
-    "saved_at": "2026-12-15T04:16:43.788269+00:00",
-    "result": {
-      "id": "chatcmpl-EvEFtPU0NMs3YED7JLT8JM7zLBORM",
-      "object": "chat.completion",
-      "created": 1797308201,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"January 1, 2027, is an official holiday in the UAE.\",\"supported\":true,\"evidence\":[0,1,2,5]},{\"claim\":\"January 1, 2027, is a holiday for employees of federal government entities and the private sector.\",\"supported\":true,\"evidence\":[1,2,5]},{\"claim\":\"Employees with regular weekends on Saturday and Sunday will have a three-day weekend from January 1 to January 3.\",\"supported\":true,\"evidence\":[2,5,9]},{\"claim\":\"Federal government employees will return to work on Monday, January 4, 2027.\",\"supported\":true,\"evidence\":[1,5]},{\"claim\":\"Employees who work on the holiday are entitled to compensation in the form of a substitute day off or pay with at least a 50% premium.\",\"supported\":true,\"evidence\":[7,8,9]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1330,
-        "completion_tokens": 212,
-        "total_tokens": 1542,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_5c084f8009"
-    }
-  },
   "93d7461b2cd9dbc1c3a48a4d88d13567f26b73465646bc3b0e48f48744a93f1d": {
     "saved_at": "2026-12-15T05:24:15.699589+00:00",
     "result": {
@@ -1271,6 +1193,45 @@
         "prompt_tokens": 1295,
         "completion_tokens": 196,
         "total_tokens": 1491,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "6cf81e52d7d6207a32351e484b93be601cadfc062913b411799d4d001adc0d76": {
+    "saved_at": "2026-12-22T04:23:29.139603+00:00",
+    "result": {
+      "id": "chatcmpl-ExlhGLu3zfN0llDcerEigisbdtNsz",
+      "object": "chat.completion",
+      "created": 1797913406,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Власти Дубая приняли Указ №36 2026 года, который регулирует отпуска по беременности, родам, отцовству и уходу за приёмными детьми для сотрудников правительства.\",\"supported\":true,\"evidence\":[1,2,3,4]},{\"claim\":\"Женщины получают 90 дней оплачиваемого декретного отпуска с возможностью продления на 30 дней.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Мужчины получают 7 дней оплачиваемого отцовского отпуска.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"При рождении двойни или более детей сроки отпуска увеличиваются.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Предусмотрены оплачиваемые перерывы для ухода за ребёнком до двух лет.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Предусмотрены меры поддержки для сотрудников с детьми с инвалидностью.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1973,
+        "completion_tokens": 233,
+        "total_tokens": 2206,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
