@@ -1,238 +1,4 @@
 {
-  "70bda768186e7afd02c476e5edc91a04df17d024a11cbb3dd942359b4602851e": {
-    "saved_at": "2026-12-15T13:24:28.214212+00:00",
-    "result": {
-      "id": "chatcmpl-EvMnxBUz5c0pVzBNMaAGndBPOzuND",
-      "object": "chat.completion",
-      "created": 1797341065,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Azizi Developments has started construction of the Mohammed bin Rashid Endowment District in Dubai International Academic City.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The project covers approximately 2 million square feet and will include a cancer hospital, residential and commercial developments, and educational facilities.\",\"supported\":true,\"evidence\":[9]},{\"claim\":\"The project cost is AED 4.7 billion.\",\"supported\":true,\"evidence\":[0]},{\"claim\":\"Returns from residential real estate will be directed to support healthcare and education in the district.\",\"supported\":true,\"evidence\":[10]},{\"claim\":\"This is the first district in the region with an endowment (wakaf) financing model providing sustainable funding for humanitarian programs.\",\"supported\":true,\"evidence\":[1,10]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1813,
-        "completion_tokens": 186,
-        "total_tokens": 1999,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_ce94230e8c"
-    }
-  },
-  "63832e14faafc09f00680d1079458f16b6abc58e2c5e45b95f9cb76348c374f4": {
-    "saved_at": "2026-12-16T01:42:43.325661+00:00",
-    "result": {
-      "id": "chatcmpl-EvYKOdBkTO2IOeIg4cGnh1tajLqgV",
-      "object": "chat.completion",
-      "created": 1797385360,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Хатта, в 90 минутах от Дубая, предлагает горные тропы, озёра и зимние фестивали до 3 января 2027 года.\",\"supported\":true,\"evidence\":[1,10]},{\"claim\":\"Здесь доступны походы, катание на каяках, верховая езда и велосипедные маршруты.\",\"supported\":true,\"evidence\":[2,3,4,5,6,7,8]},{\"claim\":\"В программе фестивали с живыми выступлениями, рынками и мастер-классами, а также экскурсии по историческим местам и фермерским хозяйствам.\",\"supported\":true,\"evidence\":[9,11,12,13,14,15,16,17,18]},{\"claim\":\"Добраться можно автобусом за 25 дирхам или на машине.\",\"supported\":true,\"evidence\":[19]},{\"claim\":\"Рекомендуется бронировать жильё заранее, особенно в выходные и праздничные дни.\",\"supported\":true,\"evidence\":[19]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2316,
-        "completion_tokens": 244,
-        "total_tokens": 2560,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_9794e99c3d"
-    }
-  },
-  "11001f59daf1dd4754b80d8905cf9c20008e6029a416edfc1900dd777f261cfa": {
-    "saved_at": "2026-12-16T04:09:36.313755+00:00",
-    "result": {
-      "id": "chatcmpl-EvacXVvLn7jRweBgZoHGWu7QCpQde",
-      "object": "chat.completion",
-      "created": 1797394173,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"Ajman will end cash payments on buses from January 15, 2027.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"From January 15, 2027, passengers in Ajman will only be able to pay bus fares using bank cards, digital wallets, and the Masaar Money card.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"In 2025, Ajman was the first emirate in the UAE to introduce contactless payment on public transport.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"In the first six months of 2026, Ajman buses carried nearly 2 million passengers, a 7% increase compared to the previous year.\",\"supported\":true,\"evidence\":[3]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1197,
-        "completion_tokens": 183,
-        "total_tokens": 1380,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_ce94230e8c"
-    }
-  },
-  "ca4fd9bd72b50b09375a95c4ccef1d1abea3960467a45ae1036826865f990cfd": {
-    "saved_at": "2026-12-16T05:24:22.603762+00:00",
-    "result": {
-      "id": "chatcmpl-EvbmuQqpEPPfaJwDMAQdZmIQRvhED",
-      "object": "chat.completion",
-      "created": 1797398660,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai has become home to 16 unicorn companies with a combined valuation of AED244.4 billion.\",\"supported\":true,\"evidence\":[0,2,3,6]},{\"claim\":\"These startups have raised approximately AED58.7 billion ($16 billion) in investments.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The Dubai Startup Guide 2026 helps entrepreneurs establish and grow businesses in the emirate's digital economy, including AI, fintech, gaming, and other sectors.\",\"supported\":true,\"evidence\":[1,2,6,10,11]},{\"claim\":\"Dubai hosts 87% of all UAE startups that have successfully raised funding.\",\"supported\":true,\"evidence\":[9]},{\"claim\":\"Minister Omar Sultan Al Olama noted that Dubai's leadership vision creates conditions for new generations of unicorns and the development of innovative industries.\",\"supported\":true,\"evidence\":[3,4,6]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1752,
-        "completion_tokens": 213,
-        "total_tokens": 1965,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_9794e99c3d"
-    }
-  },
-  "dba026f2ba7cdf941e583c8bd2dfdabdaeee154841a240dfa619fa94770798c1": {
-    "saved_at": "2026-12-16T09:24:22.856396+00:00",
-    "result": {
-      "id": "chatcmpl-EvfX9GvqgCfZd5vIIz74SiB0NH19r",
-      "object": "chat.completion",
-      "created": 1797413059,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В аэропорту Дубая открылся первый рождественский рынок.\",\"supported\":true,\"evidence\":[0,2,4]},{\"claim\":\"До 3 января 2027 года в терминале 3, зал B, работает первый в истории аэропорта DXB рождественский рынок.\",\"supported\":true,\"evidence\":[3,4]},{\"claim\":\"Пассажиры могут посетить мастер-классы, купить сезонные угощения и подарки, а также встретиться с Санта-Клаусом и его эльфами.\",\"supported\":true,\"evidence\":[3,5,6]},{\"claim\":\"В центре рынка работает зона Make a Wish, где гости могут оставить праздничные пожелания и получить сюрпризы из автоматов с шарами.\",\"supported\":true,\"evidence\":[7,8,9]},{\"claim\":\"По всему терминалу проходят праздничные флешмобы с розыгрышами призов.\",\"supported\":true,\"evidence\":[11]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1527,
-        "completion_tokens": 235,
-        "total_tokens": 1762,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_30b7833abb"
-    }
-  },
-  "65dfe00091ced16810bfecfd89b2f98e38fad559854924bec8f27628eee26c0f": {
-    "saved_at": "2026-12-16T12:58:09.959234+00:00",
-    "result": {
-      "id": "chatcmpl-Evis3glpsupJig1iGTFuf0HUJaHdN",
-      "object": "chat.completion",
-      "created": 1797425887,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The duty-free limit for gifts brought into Dubai is 3000 dirhams.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Passengers arriving in Dubai are allowed to bring personal gifts valued up to 3000 dirhams without paying customs duties.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The gifts must be intended for personal use and not in commercial quantities.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"If the value of gifts exceeds 3000 dirhams, they must be declared to customs.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"There is a mobile application called iDeclare available for passengers to electronically submit customs declarations.\",\"supported\":true,\"evidence\":[3]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 997,
-        "completion_tokens": 180,
-        "total_tokens": 1177,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_9794e99c3d"
-    }
-  },
   "4c9aad96ad6de68036a614383089fd1fc44fe058fc176ed40a5c3308ce7feb5b": {
     "saved_at": "2026-12-16T21:29:57.016131+00:00",
     "result": {
@@ -1232,6 +998,45 @@
         "prompt_tokens": 1637,
         "completion_tokens": 197,
         "total_tokens": 1834,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "191dc1f7b7c7cce3474121d13abb0c7bdc4c03ef7a3cddb6a3e4518aad3d543b": {
+    "saved_at": "2026-12-23T13:24:51.355657+00:00",
+    "result": {
+      "id": "chatcmpl-EyGciNiayxHg8bfo7OEtJcOhsCJFA",
+      "object": "chat.completion",
+      "created": 1798032288,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The 37th meeting of the Dubai Free Zones Council was held under the chairmanship of Sheikh Ahmed bin Saeed Al Maktoum.\",\"supported\":true,\"evidence\":[0,2]},{\"claim\":\"The meeting discussed initiatives to strengthen regulatory compliance and develop the labor regulation system in free zones.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The Council reviewed the expansion of the End-of-Service Benefits Savings Scheme for free zone workers.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The Council approved the development of digital integration to protect workers' rights.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Measures to control the trade of tobacco products and improve cooperation between authorities were discussed.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1083,
+        "completion_tokens": 180,
+        "total_tokens": 1263,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
