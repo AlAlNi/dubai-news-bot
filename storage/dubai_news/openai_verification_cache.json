@@ -1051,5 +1051,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "70ff47dde67a12856f3eaeced67ab50788a4afbb4254f81d1654b7d4b2bc9c1e": {
+    "saved_at": "2026-12-23T16:24:54.720442+00:00",
+    "result": {
+      "id": "chatcmpl-EyJQwpDG5lSnOaeFdhzmJSqj9zVB9",
+      "object": "chat.completion",
+      "created": 1798043090,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Digital Dubai представил единую платформу Dubai Skills для обучения и развития навыков с помощью искусственного интеллекта.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"В первой фазе сервис доступен сотрудникам государственных учреждений.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Позже платформа расширится на студентов, жителей и граждан.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Платформа объединяет обучение, навыки и сертификаты в одном цифровом пространстве.\",\"supported\":true,\"evidence\":[1,10]},{\"claim\":\"Платформа позволяет пользователям создавать персонализированные программы и получать подтверждения квалификаций.\",\"supported\":true,\"evidence\":[5,6,7,10]},{\"claim\":\"Платформа интегрирована с национальной системой UAE PASS для удобного доступа.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Цель инициативы — создать непрерывное обучение и повысить готовность к изменениям на рынке труда и в экономике Дубая.\",\"supported\":true,\"evidence\":[1,3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2133,
+        "completion_tokens": 254,
+        "total_tokens": 2387,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
