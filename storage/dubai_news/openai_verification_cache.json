@@ -1,43 +1,4 @@
 {
-  "5258e40813b7f60071e0252dbf36e4b5acccb6e09f3a103e96aba2e139163d52": {
-    "saved_at": "2026-12-17T09:24:21.370517+00:00",
-    "result": {
-      "id": "chatcmpl-Ew20hlDJtlcjVUm9Xg2bMq31TkzqG",
-      "object": "chat.completion",
-      "created": 1797499459,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Municipality expands private waste services to 67 areas.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Dubai Municipality is expanding its project to outsource waste segregation, collection and transportation operations across 67 residential areas.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Services will be provided by companies Dulsco and Imdaad using modern technologies and more than 1,150 workers.\",\"supported\":true,\"evidence\":[2,4,9]},{\"claim\":\"Residents will be provided with more than 105 thousand containers for separate waste collection.\",\"supported\":true,\"evidence\":[8]},{\"claim\":\"This will improve efficiency and support the sustainable waste management strategy until 2041.\",\"supported\":true,\"evidence\":[3,8]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1852,
-        "completion_tokens": 180,
-        "total_tokens": 2032,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_30b7833abb"
-    }
-  },
   "cbbe7ef6de3613dfb4c011a9dbbde40270afb66ae47a8ca8f8c35694c0cd8bee": {
     "saved_at": "2026-12-17T14:56:04.117026+00:00",
     "result": {
@@ -1076,6 +1037,45 @@
         "prompt_tokens": 938,
         "completion_tokens": 145,
         "total_tokens": 1083,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "7c0aebf81fd618dac36c40e7854bdfeee098feacd130be2ab043ae6bb5109892": {
+    "saved_at": "2026-12-24T13:24:35.200687+00:00",
+    "result": {
+      "id": "chatcmpl-Eyd5zW9PluNoBhsr9FFXpoKh360v9",
+      "object": "chat.completion",
+      "created": 1798118671,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In January 2027, Dubai will host international sporting competitions, cultural festivals, and entertainment events.\",\"supported\":true,\"evidence\":[1,2,4,5,6,7]},{\"claim\":\"The 32nd Dubai Shopping Festival will continue until 17 January with promotions, shows, and family activities.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The Dubai Marathon will take place on 17 January.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The Hero Dubai Desert Classic golf tournament will feature international golfers.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"The Dubai Darts Masters will be held.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"Concerts by Russian and Arab performers will be held.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Art festivals and active lifestyle events will take place in various city districts.\",\"supported\":true,\"evidence\":[7]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2425,
+        "completion_tokens": 217,
+        "total_tokens": 2642,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
