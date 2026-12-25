@@ -1,43 +1,4 @@
 {
-  "9e8074be5b28a9ac8965a920b57245d05f30625708e0545e4914197d1bca54b2": {
-    "saved_at": "2026-12-18T09:24:22.979829+00:00",
-    "result": {
-      "id": "chatcmpl-EwOUEwn4VXNk4QKkI41cZSTVURiUl",
-      "object": "chat.completion",
-      "created": 1797585858,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai, a new speed management system will take effect on 1 March 2027.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The maximum speed for delivery motorcycles will be limited to 100 km/h.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The maximum speed for buses and heavy vehicles will be limited to 80 km/h.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The system includes the introduction of a speed assessment tool to adjust speed limits.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The speed limit in school zones will be reduced to 30 km/h with the use of smart pedestrian crossings.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Road signs and radar settings will be updated to strictly match the established speed limits without a speed buffer.\",\"supported\":true,\"evidence\":[2,16,18]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2076,
-        "completion_tokens": 210,
-        "total_tokens": 2286,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "ad91f1c3ae69930124571843333a1c3a9dead3834bdc557a6c63fc3b68123763": {
     "saved_at": "2026-12-18T10:10:37.055361+00:00",
     "result": {
@@ -959,6 +920,45 @@
         "prompt_tokens": 1839,
         "completion_tokens": 155,
         "total_tokens": 1994,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "2ab61267d905797fd38c3a7993e3341cbc12e37417cf5137c3a91933056d4cf9": {
+    "saved_at": "2026-12-25T09:25:01.337937+00:00",
+    "result": {
+      "id": "chatcmpl-EyvpikKcNSm5Xmi62ylqK8esH4ZDg",
+      "object": "chat.completion",
+      "created": 1798190698,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Маршрут Orange Line в Рас-эль-Хайме продлен до Al Kharan Roundabout.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Количество остановок увеличено с 16 до 31.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Новый маршрут охватывает 18 км в одну сторону и 19,6 км в обратную.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Маршрут включает районы Al Kharan, Al Dhait и Sheikh Saqr City.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Автобусы ходят с интервалом в 60 минут, всего 15 рейсов в каждом направлении с 06:30 до 22:20.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Маршрут соединяется с Red и Green линиями, а также с пятью другими городскими маршрутами через Nakheel Bus Station.\",\"supported\":true,\"evidence\":[1]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1017,
+        "completion_tokens": 233,
+        "total_tokens": 1250,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
