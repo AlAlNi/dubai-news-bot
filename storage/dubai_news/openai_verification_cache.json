@@ -1,43 +1,4 @@
 {
-  "ad91f1c3ae69930124571843333a1c3a9dead3834bdc557a6c63fc3b68123763": {
-    "saved_at": "2026-12-18T10:10:37.055361+00:00",
-    "result": {
-      "id": "chatcmpl-EwPCzjFgo63tgrIzu8oIzvjJjgX7y",
-      "object": "chat.completion",
-      "created": 1797588633,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В рамках 1 Billion Followers Summit названы 10 фильмов, прошедших в следующий этап крупнейшего в мире конкурса AI Film Award.\",\"supported\":true,\"evidence\":[0,1,7,8]},{\"claim\":\"Премия привлекла более 8 000 заявок из 138 стран.\",\"supported\":true,\"evidence\":[1,4]},{\"claim\":\"Пять фильмов, набравших больше всего голосов публики, будут оценены жюри.\",\"supported\":true,\"evidence\":[2,10]},{\"claim\":\"Пять фильмов будут показаны в кинотеатрах VOX в Дубае 6 января 2027 года.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Победитель получит главный приз на саммите с 8 по 10 января.\",\"supported\":true,\"evidence\":[10]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1845,
-        "completion_tokens": 208,
-        "total_tokens": 2053,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "76ea89cc550eef4e6af3417547e7e350612dd4f88017745470c0f955324be64f": {
     "saved_at": "2026-12-18T16:24:46.455763+00:00",
     "result": {
@@ -959,6 +920,45 @@
         "prompt_tokens": 1017,
         "completion_tokens": 233,
         "total_tokens": 1250,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "040437873ea42e6fa4dd258d3af4d99c34fd96a59a836318442d4e99ba9378f0": {
+    "saved_at": "2026-12-25T16:24:35.828441+00:00",
+    "result": {
+      "id": "chatcmpl-Ez2NkaJjkdtP37cdTUxazD9HeEmhI",
+      "object": "chat.completion",
+      "created": 1798215872,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"С 1 января 2027 года в Дубае начнёт работу Центр по спорам аренды, который будет рассматривать конфликты между арендодателями и арендаторами.\",\"supported\":true,\"evidence\":[0,1,2,5,6,29]},{\"claim\":\"Центр будет подчиняться Судебному совету Дубая и обеспечит судебное разбирательство с участием судей.\",\"supported\":true,\"evidence\":[5,8]},{\"claim\":\"Закон № 31 от 2026 года требует обязательной регистрации всех договоров аренды в Земельном департаменте Дубая.\",\"supported\":true,\"evidence\":[22,23]},{\"claim\":\"Арендодатели должны уведомлять арендаторов о выселении минимум за три месяца, кроме случаев угрозы жизни или имуществу, когда выселение возможно без предупреждения.\",\"supported\":true,\"evidence\":[24]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2376,
+        "completion_tokens": 225,
+        "total_tokens": 2601,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
