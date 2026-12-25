@@ -1,160 +1,4 @@
 {
-  "cbbe7ef6de3613dfb4c011a9dbbde40270afb66ae47a8ca8f8c35694c0cd8bee": {
-    "saved_at": "2026-12-17T14:56:04.117026+00:00",
-    "result": {
-      "id": "chatcmpl-Ew7BgrK9OcVQu1tTalnQ9JxEsWHro",
-      "object": "chat.completion",
-      "created": 1797519360,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"From September 8, 2027, new shared housing requirements will come into effect in Dubai.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The law regulates who can rent out rooms and bed spaces and where shared housing is permitted.\",\"supported\":true,\"evidence\":[1,4]},{\"claim\":\"Only property owners with the necessary permits and licensed companies can legally rent out shared accommodation.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Tenants are prohibited from independently subletting rooms or bed spaces.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"More than 44 areas in Dubai are designated for shared housing, but buildings must meet safety standards and have permits.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Family and individual shared housing cannot be combined in the same building.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"Before renting, it is recommended to check for permits, compliance with standards, and rental contract conditions.\",\"supported\":true,\"evidence\":[9]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1827,
-        "completion_tokens": 235,
-        "total_tokens": 2062,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_a21b65cf4d"
-    }
-  },
-  "47226fabb78c745dd72a0d03ee8a1bf83a077be1810f9ed731abb8e21b4177ee": {
-    "saved_at": "2026-12-17T14:56:15.710171+00:00",
-    "result": {
-      "id": "chatcmpl-Ew7BtBVoiCBZCBQ2kYK6gajgLx0y0",
-      "object": "chat.completion",
-      "created": 1797519373,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In the UAE, government employees' maternity leave rules were updated to allow mothers to take two paid hours per day to care for their child until the child reaches one year old instead of six months.\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"The existing 90-day paid maternity leave for government workers remains in place.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"A 10-day marriage leave was introduced for both male and female Emirati employees.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"Additional leave days are granted for the birth of multiple children or children with special needs.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"Parents with four or more children can take up to 12 days of family empowerment leave per year to support their family.\",\"supported\":true,\"evidence\":[8,9]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1228,
-        "completion_tokens": 200,
-        "total_tokens": 1428,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_a21b65cf4d"
-    }
-  },
-  "62ba774785f490724340a07531b4d22347f618abcda343ea8da31ad89a0860ff": {
-    "saved_at": "2026-12-17T19:28:22.010714+00:00",
-    "result": {
-      "id": "chatcmpl-EwBRD0Mqp8QWKJ3HIaAYB8H0iTn0F",
-      "object": "chat.completion",
-      "created": 1797535699,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"In Global Village in Dubai on December 17 at 9:00 PM there will be a free Avengers drone light show.\",\"supported\":true,\"evidence\":[1,12]},{\"claim\":\"Above the park's lagoon will appear a giant image of a character from the film made of green and white lights.\",\"supported\":true,\"evidence\":[3,12]},{\"claim\":\"The show is timed to coincide with the film's release in UAE cinemas on December 16.\",\"supported\":true,\"evidence\":[3,4,12]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1199,
-        "completion_tokens": 134,
-        "total_tokens": 1333,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_a21b65cf4d"
-    }
-  },
-  "a28d89ea486b0b6c80f848bedfe8f63deff973561de738bbffde58381ae36747": {
-    "saved_at": "2026-12-18T03:05:10.143342+00:00",
-    "result": {
-      "id": "chatcmpl-EwIZFfTlyMizdrdNeCKadNrcZhvyj",
-      "object": "chat.completion",
-      "created": 1797563105,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The Emirates Drug Establishment approved the first locally manufactured CAR-T therapy in the UAE for leukemia.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The therapy is called AD-X71 and is for the treatment of acute lymphoblastic leukemia.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"AD-X71 was developed in Abu Dhabi.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The therapy uses CAR-T cell technology.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The therapy passed quality and safety checks.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"AD-X71 is manufactured locally at ADSCC using international technologies.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"This approval is a step towards developing personalized medicine and reducing dependence on foreign supplies.\",\"supported\":true,\"evidence\":[1]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1690,
-        "completion_tokens": 204,
-        "total_tokens": 1894,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "231af57bb9ba8e448d0b62aee52f08ab82c35cfe04aa92014a7ab608d30f8e09": {
     "saved_at": "2026-12-18T04:58:57.890472+00:00",
     "result": {
@@ -1076,6 +920,45 @@
         "prompt_tokens": 2425,
         "completion_tokens": 217,
         "total_tokens": 2642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "cac6d80ecf305987453270fa0846fb60e97da17222c20bebc8ba7534be7365f2": {
+    "saved_at": "2026-12-25T04:27:16.368804+00:00",
+    "result": {
+      "id": "chatcmpl-EyrBZjfMHpvP1AzVdG3YsNwNEF2OS",
+      "object": "chat.completion",
+      "created": 1798172833,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае официально запустили Единый контактный центр правительства\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"С 24 декабря 2026 года жители и бизнес могут обращаться в единый контактный центр правительства Дубая по номеру 600-04 или через цифровые каналы\",\"supported\":true,\"evidence\":[1,15]},{\"claim\":\"Центр объединяет услуги нескольких государственных ведомств\",\"supported\":true,\"evidence\":[1,7]},{\"claim\":\"Центр позволяет получать информацию, отслеживать запросы, оставлять отзывы и жалобы\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Центр работает круглосуточно на арабском и английском языках\",\"supported\":true,\"evidence\":[15]},{\"claim\":\"Для ряда услуг можно пройти весь процесс онлайн\",\"supported\":true,\"evidence\":[1,9]},{\"claim\":\"За время пилотного запуска центр обработал более 90 тысяч звонков и 30 тысяч онлайн-чатов\",\"supported\":true,\"evidence\":[1]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2002,
+        "completion_tokens": 252,
+        "total_tokens": 2254,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
