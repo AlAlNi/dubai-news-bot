@@ -1,43 +1,4 @@
 {
-  "231af57bb9ba8e448d0b62aee52f08ab82c35cfe04aa92014a7ab608d30f8e09": {
-    "saved_at": "2026-12-18T04:58:57.890472+00:00",
-    "result": {
-      "id": "chatcmpl-EwKLNde0wLPZaA2I6jqWafiZOl90H",
-      "object": "chat.completion",
-      "created": 1797569933,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"From December 17 to January 4, daily drone shows will take place at Global Village in Dubai.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"On December 17 at 9pm, there will be a special drone show with 1000 drones dedicated to the Marvel film Avengers: Doomsday.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"From December 19 to January 4 at 8pm, there will be 15-minute drone shows with 600 drones featuring festive scenes until December 30 and New Year scenes from December 31 to January 4.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"A festive market with gifts and treats will be open until December 30 at Global Village.\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"On New Year's night, there will be seven countdowns for different countries with fireworks and live music.\",\"supported\":true,\"evidence\":[3,4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1087,
-        "completion_tokens": 230,
-        "total_tokens": 1317,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "9e8074be5b28a9ac8965a920b57245d05f30625708e0545e4914197d1bca54b2": {
     "saved_at": "2026-12-18T09:24:22.979829+00:00",
     "result": {
@@ -959,6 +920,45 @@
         "prompt_tokens": 2002,
         "completion_tokens": 252,
         "total_tokens": 2254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "cbdd1229aa99ed67efa7bd6ffca514bda0eb55b8d869c73ce7c8a981f068f304": {
+    "saved_at": "2026-12-25T07:24:38.562767+00:00",
+    "result": {
+      "id": "chatcmpl-EytxEpGN1ATbIRPOy0ikmiD13hjYa",
+      "object": "chat.completion",
+      "created": 1798183476,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"National Media Authority of UAE issued regulations for media and bloggers covering social events.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Coverage requires obtaining an Advertiser Permit and coordination with local authorities.\",\"supported\":true,\"evidence\":[1,3,4]},{\"claim\":\"Rules prohibit distortion of events using AI.\",\"supported\":true,\"evidence\":[4,5]},{\"claim\":\"Rules require respecting privacy of participants, national symbols, and cultural heritage.\",\"supported\":true,\"evidence\":[1,6]},{\"claim\":\"Violators face fines and administrative penalties.\",\"supported\":true,\"evidence\":[9,10,11]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1839,
+        "completion_tokens": 155,
+        "total_tokens": 1994,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
