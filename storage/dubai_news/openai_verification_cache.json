@@ -1,43 +1,4 @@
 {
-  "fd3f109fc827b95402f207ec00037759bd102ad5c7f59ac317fdeb6d17777807": {
-    "saved_at": "2026-12-19T04:48:32.486355+00:00",
-    "result": {
-      "id": "chatcmpl-EwgesiRviIQLJjbqM8mtBgXhJ772A",
-      "object": "chat.completion",
-      "created": 1797655710,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai Police fined 286 motorists for improper use of car horns in the last three months.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The fine amount was 400 dirhams and four black points were assigned.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Violations are recorded using new technology that automatically sends data to a police control center.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Police urge drivers to use horns only to warn of danger and to be patient behind the wheel.\",\"supported\":true,\"evidence\":[5,8]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1014,
-        "completion_tokens": 144,
-        "total_tokens": 1158,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "61f0c1462ad0f6107e0ea392637135a9737eeda7d484bc8869e194c7c9662494": {
     "saved_at": "2026-12-19T09:24:42.334999+00:00",
     "result": {
@@ -959,6 +920,45 @@
         "prompt_tokens": 722,
         "completion_tokens": 124,
         "total_tokens": 846,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "c8c069bbb0d88c6adeddf98247558def871c8cee5020017d03a28174b2cb2a0e": {
+    "saved_at": "2026-12-26T06:53:23.881636+00:00",
+    "result": {
+      "id": "chatcmpl-EzFwXtEykJ85m1ytEmuokjNVugjS1",
+      "object": "chat.completion",
+      "created": 1798268001,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В воскресенье, 27 декабря, в Дубае пройдёт велогонка Emirati Men’s Amateur Race в рамках чемпионата Al Salam Cycling Championship.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Движение на нескольких дорогах будет временно приостановлено с 13:20.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Трасса Al Qudra будет закрыта на время гонки.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Организаторы просят водителей планировать поездки заранее и учитывать возможные задержки.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"В гонке примут участие от 150 до 200 любителей.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Дистанция составит 156 км с финишем в Saih Al Salam.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1039,
+        "completion_tokens": 220,
+        "total_tokens": 1259,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
