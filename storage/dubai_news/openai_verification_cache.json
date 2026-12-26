@@ -895,5 +895,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "5fdd06d100343deb287967f8923977bbf3bf91f41bbf276976c9a296fc6b5398": {
+    "saved_at": "2026-12-26T13:53:06.137983+00:00",
+    "result": {
+      "id": "chatcmpl-EzMUh1VUIoSE8xO56GkO3FtfHi2qU",
+      "object": "chat.completion",
+      "created": 1798293183,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The 11th Hatta Honey Festival and the 4th Hatta Agricultural Festival will be held together.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The festivals will take place from 26 December 2026 to 2 January 2027 at Hatta Wedding Hall.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The organizer is Dubai Municipality.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"More than 70 beekeepers and 40 farms are expected to participate.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"The program includes honey tastings, honey quality competitions, an auction of rare varieties, and more than 14 workshops.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"The events support the winter tourism season and introduce visitors to Hatta's agricultural heritage.\",\"supported\":true,\"evidence\":[14,15]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1374,
+        "completion_tokens": 208,
+        "total_tokens": 1582,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
