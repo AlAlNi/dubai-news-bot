@@ -1,43 +1,4 @@
 {
-  "76ea89cc550eef4e6af3417547e7e350612dd4f88017745470c0f955324be64f": {
-    "saved_at": "2026-12-18T16:24:46.455763+00:00",
-    "result": {
-      "id": "chatcmpl-EwV35vdX2AwNkIafZdIVYDrfGL5mf",
-      "object": "chat.completion",
-      "created": 1797611083,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai, January 1, 2027, is declared a holiday.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The Dubai government announced that New Year's Day will be a holiday for government employees on Friday, January 1, 2027.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Return to work is scheduled for Monday, January 4, 2027.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"An exception is made for employees working shifts or providing services to the public to maintain continuity of service.\",\"supported\":true,\"evidence\":[3,4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 833,
-        "completion_tokens": 154,
-        "total_tokens": 987,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "fd3f109fc827b95402f207ec00037759bd102ad5c7f59ac317fdeb6d17777807": {
     "saved_at": "2026-12-19T04:48:32.486355+00:00",
     "result": {
@@ -959,6 +920,45 @@
         "prompt_tokens": 2376,
         "completion_tokens": 225,
         "total_tokens": 2601,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "ae0a0fb5a16fd075bf984745b06c9b81d63313592fcf466bff83f625242bf4b2": {
+    "saved_at": "2026-12-26T04:22:21.863574+00:00",
+    "result": {
+      "id": "chatcmpl-EzDaOopNgZOtFgFxwZAv0rGsigPls",
+      "object": "chat.completion",
+      "created": 1798258940,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"Temporary traffic diversion on the exit from Sheikh Mohammed bin Zayed Road to Al Khail Road towards Deira due to roadworks.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The diversion will be from December 25 at 11pm to December 28 at 5am.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Motorists are advised to plan routes in advance and use alternative paths to avoid delays.\",\"supported\":true,\"evidence\":[3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 722,
+        "completion_tokens": 124,
+        "total_tokens": 846,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
