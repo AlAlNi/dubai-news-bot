@@ -934,5 +934,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "26b1d5406a6f8b2a020bd2c4954697c4e2a3bca4030d885ed848537d3627075c": {
+    "saved_at": "2026-12-26T18:31:57.917300+00:00",
+    "result": {
+      "id": "chatcmpl-EzQqYELAcwy6rKPyVKMrhSi6jUwyj",
+      "object": "chat.completion",
+      "created": 1798309914,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Шаукат Рана Мухаммад Рафии начал фотографировать в 8 лет.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Он собрал более 200 000 снимков, тысячи документов и артефактов, отражающих жизнь Дубая с 1960-х годов.\",\"supported\":true,\"evidence\":[3,6,7,11]},{\"claim\":\"Его частный музей в районе Мирдиф открыт для публики и содержит уникальные исторические материалы, включая документы с 1958 года.\",\"supported\":true,\"evidence\":[4,7,8,11,12]},{\"claim\":\"Рафии отмечен наградой Dubai Heritage 2026 за вклад в сохранение наследия эмирата.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Среди его снимков — строительство порта Рашид, аэропорта и Всемирного торгового центра, а также моменты повседневной жизни жителей.\",\"supported\":true,\"evidence\":[18,6]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1937,
+        "completion_tokens": 241,
+        "total_tokens": 2178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
