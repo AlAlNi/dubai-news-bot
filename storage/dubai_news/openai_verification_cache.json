@@ -973,5 +973,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "00225133973b096a8cfd7533f4a717289b6666d19343b6ceb722b10a57654b96": {
+    "saved_at": "2026-12-26T22:32:20.283441+00:00",
+    "result": {
+      "id": "chatcmpl-EzUbBJrtFbDBrB86ffrKKLMd08hPX",
+      "object": "chat.completion",
+      "created": 1798324337,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Liwa International Festival 2027 entered its third week with a packed program including the return of Nitro Circus with a new Crossover show on 26 and 27 December.\",\"supported\":true,\"evidence\":[0,1,5]},{\"claim\":\"Visitors can see motocross, BMX, UTV racing, and other entertainment.\",\"supported\":true,\"evidence\":[1,4,5]},{\"claim\":\"The festival features a Heritage Village with traditional Emirati crafts and games.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"At Tal Moreeb, there are dune races and shows, as well as community sports events.\",\"supported\":true,\"evidence\":[3,5]},{\"claim\":\"On 31 December, Liwa Village will host a concert featuring Hamad Al Ameri and Majid Al Mohandis, along with fireworks and light shows.\",\"supported\":true,\"evidence\":[6]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1400,
+        "completion_tokens": 211,
+        "total_tokens": 1611,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
