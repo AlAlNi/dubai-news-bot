@@ -1,43 +1,4 @@
 {
-  "2da5dbe3093513adf41f2d641d09f59c3c92f446dae538d55aab7ea2e12ffd17": {
-    "saved_at": "2026-12-20T07:19:42.330022+00:00",
-    "result": {
-      "id": "chatcmpl-Ex5UhzSXeXbrJ5GmjwEFppr4rVLZ8",
-      "object": "chat.completion",
-      "created": 1797751179,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the Russian post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Власти Дубая и Абу-Даби представили 15 цифровых проектов с искусственным интеллектом для упрощения процедур и улучшения соцобслуживания.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Среди них — система Unified Family File для проактивной социальной поддержки.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Платформа Social Welfare анализирует аудиоданные общения с клиентами.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"В Абу-Даби проекты включают Financial Resilience Lab для оценки финансовой устойчивости семей.\",\"supported\":true,\"evidence\":[6]},{\"claim\":\"В Абу-Даби проекты включают платформу Munjez для ускорения обработки заявок через TAMM с помощью ИИ.\",\"supported\":true,\"evidence\":[7]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1330,
-        "completion_tokens": 199,
-        "total_tokens": 1529,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "78d179fd154e187d0b2746a8335adfdf2315a1add8dcea76172b29b4207a0cbc": {
     "saved_at": "2026-12-20T13:24:34.095864+00:00",
     "result": {
@@ -998,6 +959,45 @@
         "prompt_tokens": 2012,
         "completion_tokens": 316,
         "total_tokens": 2328,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "08af152eb33f6412701b9da79e25baedcc13c238dacd7c1e8b5e33df69fbc1cc": {
+    "saved_at": "2026-12-27T09:24:27.534678+00:00",
+    "result": {
+      "id": "chatcmpl-EzemDTY5h1IwlyGIz7F5h4bpfwqq2",
+      "object": "chat.completion",
+      "created": 1798363461,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"In Dubai and Abu Dhabi on December 26 and 27 there will be concerts, comedy shows, and light shows.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Comedian Sharon Verma will perform at the Emirates International Theatre.\",\"supported\":true,\"evidence\":[3,5,6]},{\"claim\":\"Singer Bessan Ismail will perform at the Dubai Festival City Mall festival stage.\",\"supported\":true,\"evidence\":[10,11]},{\"claim\":\"At The Beach JBR and Bluewaters there are daily light shows, fireworks, and drone shows until January 17.\",\"supported\":true,\"evidence\":[6,7,8,9]},{\"claim\":\"Dubai Parks and Resorts will have a festive fireworks display on December 26 at 9:30 pm.\",\"supported\":true,\"evidence\":[20,22]},{\"claim\":\"Beach Canteen at Nessnass Beach offers more than 50 food and beverage concepts.\",\"supported\":true,\"evidence\":[13,14,15]},{\"claim\":\"In Abu Dhabi, Bawabat Al Sharq Mall has a winter park with a ski slide and games.\",\"supported\":true,\"evidence\":[23,24,26,27,28]},{\"claim\":\"Prices and schedules are specified in the source.\",\"supported\":true,\"evidence\":[6,9,13,17,19,22,28,33,35]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2555,
+        "completion_tokens": 311,
+        "total_tokens": 2866,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
