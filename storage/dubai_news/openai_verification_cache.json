@@ -1,43 +1,4 @@
 {
-  "d0376f3e948cdc629cdebf3bfa09ec566325495c2e942534c49bbdb4dc3cd50b": {
-    "saved_at": "2026-12-20T04:05:15.921954+00:00",
-    "result": {
-      "id": "chatcmpl-Ex2SW88bi9A1ZYcQZWSeApNUeUXfn",
-      "object": "chat.completion",
-      "created": 1797739512,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the Russian post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Jake Paul will perform a free open boxing workout in Dubai.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"The workout will take place on Monday, December 21, 2026.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"The workout will be held at Nessnass Beach in Jumeirah, at etisalat Beach Canteen.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"The workout starts at 6:00 PM.\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"Entry to the workout is free and on a first-come, first-served basis.\",\"supported\":true,\"evidence\":[2,3]},{\"claim\":\"Other combat sports stars will also perform at the event.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The event is part of the Dubai Shopping Festival.\",\"supported\":true,\"evidence\":[1,3]},{\"claim\":\"The workout precedes Jake Paul's fight against Cédric Doumbé on December 24 at Coca-Cola Arena.\",\"supported\":true,\"evidence\":[1,3]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1082,
-        "completion_tokens": 261,
-        "total_tokens": 1343,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "2da5dbe3093513adf41f2d641d09f59c3c92f446dae538d55aab7ea2e12ffd17": {
     "saved_at": "2026-12-20T07:19:42.330022+00:00",
     "result": {
@@ -998,6 +959,45 @@
         "prompt_tokens": 1400,
         "completion_tokens": 211,
         "total_tokens": 1611,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "b9dcec17909f06f03e110acea649abd2b42a375da62cfd5c9d4bb90b03ff0662": {
+    "saved_at": "2026-12-27T04:18:58.354700+00:00",
+    "result": {
+      "id": "chatcmpl-Eza0cWAIp3Ox6KvEBVdpMqqqAFbuc",
+      "object": "chat.completion",
+      "created": 1798345134,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"Все утверждения в посте напрямую подтверждаются соответствующими частями источника.\",\"claims\":[{\"claim\":\"С 1 января в ОАЭ вступают в силу новые федеральные правила дорожного движения, включая требования к водителям, регистрации транспорта и безопасности детей в автомобилях.\",\"supported\":true,\"evidence\":[3,4,5,6]},{\"claim\":\"С 1 января в Дубае вводится разрешение за 500 дирхамов для свадебных фотографов и видеографов.\",\"supported\":true,\"evidence\":[7]},{\"claim\":\"1 января объявлен выходным днем для государственных и частных сотрудников.\",\"supported\":true,\"evidence\":[10]},{\"claim\":\"7 января отмечается День основателя Зайда, посвященный памяти первого президента ОАЭ.\",\"supported\":true,\"evidence\":[11,12]},{\"claim\":\"Школы откроются после зимних каникул 4 января.\",\"supported\":true,\"evidence\":[13]},{\"claim\":\"С января вводятся ограничения на демонстрацию нездоровых продуктов в супермаркетах Абу-Даби.\",\"supported\":true,\"evidence\":[14]},{\"claim\":\"С января вводятся новые правила по возврату НДС при крупных наличных платежах.\",\"supported\":true,\"evidence\":[15,16]},{\"claim\":\"Год 2027 объявлен Годом устойчивости, направленным на укрепление национальной готовности и социальной ответственности.\",\"supported\":true,\"evidence\":[17]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2012,
+        "completion_tokens": 316,
+        "total_tokens": 2328,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
