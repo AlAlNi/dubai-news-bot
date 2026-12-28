@@ -1051,5 +1051,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "fedceef4c6e61b3c51d01d8a9f7bff446ed0b1229c4d607faff1b209d1d2043a": {
+    "saved_at": "2026-12-28T19:47:40.775176+00:00",
+    "result": {
+      "id": "chatcmpl-F0AyvRoryGkiV8rGHcdO4FG3XG8Qp",
+      "object": "chat.completion",
+      "created": 1798487257,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The third Mleiha Wheat Festival started in Sharjah.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The festival takes place at the Wheat Farm in Mleiha and will continue until December 31.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"The event combines learning and entertainment, raises awareness of food security, and introduces projects of the Sharjah Department of Agriculture and Livestock.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"The program includes a livestock breeders forum, an art competition, and live creation of artworks at the festival site.\",\"supported\":true,\"evidence\":[7,11,12,14]},{\"claim\":\"Winners of the art competition will be chosen by online voting on December 29 and 30, with awards given at the closing ceremony.\",\"supported\":true,\"evidence\":[15,16]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1259,
+        "completion_tokens": 205,
+        "total_tokens": 1464,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
