@@ -1012,5 +1012,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "a326aec69de48c94a310eb41610fd1b5ad334e908647eb17b10541c532dfe8ed": {
+    "saved_at": "2026-12-28T16:24:44.732756+00:00",
+    "result": {
+      "id": "chatcmpl-F07oX5t1DXJDPGYv2o6b63tllGmU0",
+      "object": "chat.completion",
+      "created": 1798475081,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The first Global Readiness Summit will be held in Dubai.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The summit will take place on 13-14 January 2027 at Dubai World Trade Centre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The summit is dedicated to national preparedness and resilience.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The event will be held as part of the Intersec Global exhibition.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The summit will discuss six strategic priorities including crisis management, use of technology to prevent threats, border security, and international cooperation.\",\"supported\":true,\"evidence\":[2,10]},{\"claim\":\"Speakers include representatives from the UAE, Gulf countries, Germany, Bangladesh, and international organizations.\",\"supported\":true,\"evidence\":[3,4,5,7,10]},{\"claim\":\"Discussions will cover protection of critical infrastructure and ensuring business continuity.\",\"supported\":true,\"evidence\":[2,7]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1643,
+        "completion_tokens": 235,
+        "total_tokens": 1878,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
