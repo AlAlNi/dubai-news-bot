@@ -1,43 +1,4 @@
 {
-  "188caeb09cf968860b51a475ebc3ab99069dd0581372c235ff4fdb05be8cfb23": {
-    "saved_at": "2026-12-21T13:24:39.993108+00:00",
-    "result": {
-      "id": "chatcmpl-ExXfQFBVtIhju2SNntMpaQ6Ez5wN5",
-      "object": "chat.completion",
-      "created": 1797859476,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai surpassed its 2030 clean energy targets four years ahead of schedule.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"Clean energy now accounts for 25.8% of Dubai's total energy consumption.\",\"supported\":true,\"evidence\":[0,1,2]},{\"claim\":\"The Mohammed bin Rashid Al Maktoum Solar Park is the world's largest single-site solar park.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The solar park's capacity is planned to increase to 9,460 MW by 2030.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"DEWA aims to increase the share of clean energy to 39.8% by 2030 and to 100% by 2050.\",\"supported\":true,\"evidence\":[1,4]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1295,
-        "completion_tokens": 196,
-        "total_tokens": 1491,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "6cf81e52d7d6207a32351e484b93be601cadfc062913b411799d4d001adc0d76": {
     "saved_at": "2026-12-22T04:23:29.139603+00:00",
     "result": {
@@ -998,6 +959,45 @@
         "prompt_tokens": 1919,
         "completion_tokens": 216,
         "total_tokens": 2135,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "a07223f4fcc5e37c55cd788bd6914e363f68497f0cd0b5e18f2487baa36ad241": {
+    "saved_at": "2026-12-28T13:24:46.563390+00:00",
+    "result": {
+      "id": "chatcmpl-F050NbPI5ei7fgBpsU800xIBbSFdV",
+      "object": "chat.completion",
+      "created": 1798464283,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"Fix Dessert Chocolatier opened its first permanent shop outside the airport in Dubai.\",\"supported\":true,\"evidence\":[0,1,2,5]},{\"claim\":\"The shop is called House of Fix and is located at The Square in Nad Al Sheba.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Previously, the company sold products only online, at the airport, and at temporary locations.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"The shop offers the full range of chocolate bars and exclusive desserts and drinks, including a frozen version of the famous chocolate bar.\",\"supported\":true,\"evidence\":[3,4]},{\"claim\":\"The founders started the business in Dubai in 2021.\",\"supported\":true,\"evidence\":[9]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1245,
+        "completion_tokens": 182,
+        "total_tokens": 1427,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
