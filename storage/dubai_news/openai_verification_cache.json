@@ -1,43 +1,4 @@
 {
-  "6cf81e52d7d6207a32351e484b93be601cadfc062913b411799d4d001adc0d76": {
-    "saved_at": "2026-12-22T04:23:29.139603+00:00",
-    "result": {
-      "id": "chatcmpl-ExlhGLu3zfN0llDcerEigisbdtNsz",
-      "object": "chat.completion",
-      "created": 1797913406,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Власти Дубая приняли Указ №36 2026 года, который регулирует отпуска по беременности, родам, отцовству и уходу за приёмными детьми для сотрудников правительства.\",\"supported\":true,\"evidence\":[1,2,3,4]},{\"claim\":\"Женщины получают 90 дней оплачиваемого декретного отпуска с возможностью продления на 30 дней.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Мужчины получают 7 дней оплачиваемого отцовского отпуска.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"При рождении двойни или более детей сроки отпуска увеличиваются.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Предусмотрены оплачиваемые перерывы для ухода за ребёнком до двух лет.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Предусмотрены меры поддержки для сотрудников с детьми с инвалидностью.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1973,
-        "completion_tokens": 233,
-        "total_tokens": 2206,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "2f6cc98838b91382c54e572c54a682d1d80a60ae2a2162651d41e55741408a70": {
     "saved_at": "2026-12-22T04:46:31.330792+00:00",
     "result": {
@@ -1076,6 +1037,84 @@
         "prompt_tokens": 1259,
         "completion_tokens": 205,
         "total_tokens": 1464,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "d33b7332bede9f5cd3ac797092be508819bfcf27953ab62c0135bde71ab6dd43": {
+    "saved_at": "2026-12-29T04:38:21.722525+00:00",
+    "result": {
+      "id": "chatcmpl-F0JGUmjeD5FQAWrXWZSrAC0TG66gv",
+      "object": "chat.completion",
+      "created": 1798519098,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":false,\"reason\":\"The post contains several factual claims not fully supported or contradicted by the source text, including the mention of mandatory helmet wearing for electric scooters and bicycles, which is not stated in the source.\",\"claims\":[{\"claim\":\"From January 1, 2027, 10 new laws will come into force in the UAE.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Among them are changes in labor legislation providing fines for sham establishments.\",\"supported\":true,\"evidence\":[26,27,28,29,30,31,32]},{\"claim\":\"New rules on maternity leave are included.\",\"supported\":true,\"evidence\":[33]},{\"claim\":\"There are norms on protecting victims' data in criminal proceedings.\",\"supported\":true,\"evidence\":[42,43,44,45]},{\"claim\":\"Conditions for conditional early release of convicts are introduced.\",\"supported\":true,\"evidence\":[48,49,50,51,52,53,54]},{\"claim\":\"A Federal Authority for Artificial Intelligence and Data will be established.\",\"supported\":true,\"evidence\":[5,61,62]},{\"claim\":\"Traffic rules will be supplemented with norms for electric scooters and electric bicycles, including mandatory helmet wearing and speed limits.\",\"supported\":false,\"evidence\":[67,68,69,74,75]},{\"claim\":\"Mandatory helmet wearing is introduced for electric scooters and bicycles.\",\"supported\":false,\"evidence\":[]},{\"claim\":\"Speed limits for electric scooters and bicycles are introduced.\",\"supported\":true,\"evidence\":[74]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3372,
+        "completion_tokens": 318,
+        "total_tokens": 3690,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "0b69da070549467974e1eca483d8ed1769a5662176341bb41c479e7d6a023298": {
+    "saved_at": "2026-12-29T04:38:31.583698+00:00",
+    "result": {
+      "id": "chatcmpl-F0JGf83wgrFBbiPBl4tj8wKQ6A1VL",
+      "object": "chat.completion",
+      "created": 1798519109,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai's Roads and Transport Authority (RTA) will implement AI-based systems to predict congestion and suggest diversions during the 2027 New Year's celebrations.\",\"supported\":true,\"evidence\":[1,2,7,8]},{\"claim\":\"Drivers will be guided by smart signs and screens throughout the emirate.\",\"supported\":true,\"evidence\":[3,8,11]},{\"claim\":\"RTA has developed scenarios to adjust traffic lights and manage traffic during emergencies.\",\"supported\":true,\"evidence\":[4,10,11]},{\"claim\":\"The Unified Control Centre will integrate data from more than 10,000 cameras and process over 4 billion data points daily to ensure smooth traffic flow.\",\"supported\":true,\"evidence\":[5]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1702,
+        "completion_tokens": 176,
+        "total_tokens": 1878,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
