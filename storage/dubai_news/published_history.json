@@ -1,149 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "Parkonic announces free parking in Abu Dhabi, Dubai and Sharjah for Eid Al Etihad",
-      "text": "Free parking will be available at a variety of malls, commercial sites and streets across Abu Dhabi , Dubai and Sharjah during the Eid Al Etihad holidays on December 2 and 3. Parking operator Parkonic announced the move, although motorists have been urged to check signs for other parking restrictions. Parkonic will ensure free parking at five locations in the capital: Motorists in Dubai can enjoy free parking at locations including: The offer covers three locations in the emirate: Eid Al Etihad celebrations will span all seven emirates, with dozens of venues hosting public events under the theme Belonging in Unity. Firework displays have been planned at various sites across the country. The free parking offer applies only to selected Parkonic-operated locations and does not cover all public parking areas in the three emirates.",
-      "url": "https://www.thenationalnews.com/news/uae/2026/11/29/parkonic-announces-free-parking-in-abu-dhabi-dubai-and-sharjah-for-eid-al-etihad/",
-      "published_at": "2026-11-29T13:13:23.432000+00:00"
-    },
-    "source_published_at": "2026-11-29T13:13:23.432000+00:00",
-    "source_retrieved_at": "2026-11-30T04:59:01.066908+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the Russian post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "Free parking will be available in Abu Dhabi, Dubai, and Sharjah during Eid Al Etihad on December 2 and 3.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Free parking will be available at several malls, commercial zones, and streets in Abu Dhabi, Dubai, and Sharjah.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The free parking offer applies only to selected Parkonic-operated parking locations and does not cover all public parking areas.",
-          "supported": true,
-          "evidence": [
-            5
-          ]
-        },
-        {
-          "claim": "Motorists are advised to pay attention to road signs and restrictions.",
-          "supported": true,
-          "evidence": [
-            2
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "Parkonic announces free parking in Abu Dhabi, Dubai and Sharjah for Eid Al Etihad"
-        },
-        {
-          "id": 1,
-          "text": "Free parking will be available at a variety of malls, commercial sites and streets across Abu Dhabi , Dubai and Sharjah during the Eid Al Etihad holidays on December 2 and 3."
-        },
-        {
-          "id": 2,
-          "text": "Parking operator Parkonic announced the move, although motorists have been urged to check signs for other parking restrictions."
-        },
-        {
-          "id": 3,
-          "text": "Parkonic will ensure free parking at five locations in the capital: Motorists in Dubai can enjoy free parking at locations including: The offer covers three locations in the emirate: Eid Al Etihad celebrations will span all seven emirates, with dozens of venues hosting public events under the theme Belonging in Unity."
-        },
-        {
-          "id": 4,
-          "text": "Firework displays have been planned at various sites across the country."
-        },
-        {
-          "id": 5,
-          "text": "The free parking offer applies only to selected Parkonic-operated locations and does not cover all public parking areas in the three emirates."
-        }
-      ],
-      "source_hash": "aa5254f00849ab4116c8954b43183156db613c05d455576769891901c2599fda",
-      "summary_hash": "d623f204227fd69754ff74f45c4d089229418c608dc396eddaf11eda4a8a1299",
-      "checked_at": "2026-11-30T04:59:12.586598+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "thenationalnews.com",
-    "title": "Parkonic announces free parking in Abu Dhabi, Dubai and Sharjah for Eid Al Etihad",
-    "summary_ru": "<b>🚗 Бесплатная парковка в Абу-Даби, Дубае и Шардже на Eid Al Etihad</b>\n\n📅 В праздники Eid Al Etihad 2 и 3 декабря в нескольких торговых центрах, коммерческих зонах и на улицах Абу-Даби, Дубая и Шарджи будет доступна бесплатная парковка.\n\nАкция действует только на выбранных парковках Parkonic и не распространяется на все общественные места. Водителям рекомендуют обращать внимание на дорожные знаки и ограничения.",
-    "published": "2026-11-30T04:59:09.153854+00:00",
-    "source_urls": [
-      "https://www.thenationalnews.com/news/uae/2026/11/29/parkonic-announces-free-parking-in-abu-dhabi-dubai-and-sharjah-for-eid-al-etihad/"
-    ],
-    "lang": "en",
-    "content_hash": "05b57d4e10953b0813c3547f3ba99f7e",
-    "strict_hash": "05b57d4e10953b0813c3547f3ba99f7e",
-    "fuzzy_hash": "7b77d2b1c87d33869cdc414d48617343",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о бесплатной парковке в ОАЭ во время праздника имеет общественную значимость и относится к сфере услуг и транспорта."
-      }
-    },
-    "image_url": "",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-11-30T04:59:36.427262+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1820
-    },
-    "published_at": "2026-11-30T04:59:36.442310+00:00",
-    "source_url": "https://www.thenationalnews.com/news/uae/2026/11/29/parkonic-announces-free-parking-in-abu-dhabi-dubai-and-sharjah-for-eid-al-etihad",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "RTA completes all bridge works under Al Qudra Road development project",
       "text": "DUBAI, 29th November, 2026 (WAM) -- Dubai’s Roads and Transport Authority (RTA) on Sunday completed all bridge works under Al Qudra Road Key Intersections Development Project, opening three bridges and two loop ramps spanning 2,660 metres at the intersection of Al Qudra Road and Sheikh Zayed bin Hamdan Al Nahyan Street. Al Qudra Road extends from its intersection with Sheikh Mohammed bin Zayed Road, through Sheikh Zayed bin Hamdan Al Nahyan Street, to Emirates Road.The newly opened bridges and ramps enable free-flowing traffic without disruption in all directions, saving seven minutes of the time previously spent waiting. They also increase the intersection’s capacity by 150%, from 7,800 to 19,400 vehicles per hour, improving traffic flow along one of Dubai’s key road corridors.The opening marks the completion of all bridge works under Al Qudra Road Development Project, which includes enhancing several key intersections and constructing bridges stretching 4,750 metres, in addition to improving and expanding 11.6 kilometres of Al Qudra Road.The improvements help increase the road’s capacity by 33%, from 12,000 to 16,000 vehicles per hour in both directions, and reduce journey time by 70%, from 10 minutes to three. They further ease travel for the more than 400,000 residents and visitors in the areas served by the project.The completed works at the intersection of Al Qudra Road and Sheikh Zayed bin Hamdan Al Nahyan Street comprise three bridges and two loop ramps.Mattar Al Tayer, Director General, Chairman of the Board of Executive Directors, Roads and Transport Authority, affirmed that the completion of all works under the Al Qudra Road Key Intersections Development Project represents a distinctive addition to Dubai’s road network. The achievement also reflects RTA’s commitment to translating the wise leadership’s directives into action by continuing to develop integrated, sustainable infrastructure that keeps pace with rapid urban and population growth and enhances the efficiency of the mobility system and quality of life.Al Qudra Road Development Project serves several residential communities and development areas, including Arabian Ranches 1 and 2, Dubai Motor City, Dubai Studio City, Akoya, Mudon, DAMAC Hills, The Sustainable City, Town Square, Mira and DAMAC Hills 2.Early this year, RTA opened a 1,200-metre bridge with four lanes in each direction at the intersection of Al Qudra Road and the road linking Arabian Ranches with Dubai Studio City, as part of Al Qudra Road Key Intersections Development Project.The bridge improved traffic flow along Al Qudra Road and the connecting road between Arabian Ranches and Dubai Studio City, increasing capacity from 6,600 to 19,200 vehicles per hour and reducing waiting time at the intersection by approximately 55%, from 113 seconds to 52 seconds.",
       "url": "https://www.wam.ae/en/article/c3i01ir-rta-completes-all-bridge-works-under-qudra-road",
@@ -20835,6 +20692,239 @@
     },
     "published_at": "2026-12-30T04:51:08.283460+00:00",
     "source_url": "https://www.wam.ae/en/article/c3zv1ok-abu-dhabi-introduce-new-index-based-framework-for",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "Dubai unveils three new residency options for property investors through Taskeen",
+      "text": "Dubai has launched three real estate investor residency services through the Taskeen platform, allowing eligible property owners to apply for residence visas from two to 10 years. The three residency options include a two-year permit for property investors, a five-year permit for retired property investors and a 10-year Golden Visa for eligible real estate investors. All three categories allow applicants to sponsor their families, subject to applicable regulations. The new service is fully digital, letting investors submit residency applications in less than five minutes, the Dubai Media Office said. The two-year residency option is available to those who have full ownership of their properties. For jointly owned properties, an applicant's share must be at least Dh400,000 ($108,910). Applicants can apply independently without establishing a business or having a sponsor. The five-year residency is available to retired property investors aged 55 and above who own property in Dubai. They must hold real estate investments worth at least Dh1 million. Investors who own one or more qualifying properties worth at least Dh2 million can apply for a ten-year residency. Mortgaged properties may qualify if investors meet the documentation and eligibility criteria. The General Directorate of Identity and Foreigners Affairs, Dubai, in collaboration with the Dubai Land Department, said the services are supported by direct data exchange between the two entities. This will help with instant verification of property ownership and eligibility and reduce the need for supporting documents. Real estate investors can use the official Dubai Residency website at any time by choosing Taskeen – Real Estate Investor Residence.' Then they select the right residency category, complete the application, and upload a personal photo and a copy of their passport. Additional documents may be required depending on the applicant's circumstances. Applications can also be submitted through Amer centres across Dubai. Fees vary by residency category and application type. The initiative forms part of Dubai's efforts to strengthen government integration, streamline administrative procedures and attract international investors, supporting the objectives of the Dubai Economic Agenda D33.",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/",
+      "published_at": "2026-12-30T02:00:01+00:00"
+    },
+    "source_published_at": "2026-12-30T02:00:01+00:00",
+    "source_retrieved_at": "2026-12-30T05:18:59.063736+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "Dubai launched three new residency visa types for investors through the Taskeen platform.",
+          "supported": true,
+          "evidence": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "Residency visas are available for 2, 5, or 10 years for property owners in Dubai.",
+          "supported": true,
+          "evidence": [
+            1,
+            2
+          ]
+        },
+        {
+          "claim": "The two-year visa is available to owners with full ownership or a share of at least 400,000 dirhams.",
+          "supported": true,
+          "evidence": [
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "The five-year visa is for retirees over 55 years old with investments of at least 1 million dirhams.",
+          "supported": true,
+          "evidence": [
+            8,
+            9
+          ]
+        },
+        {
+          "claim": "The ten-year Golden Visa is for investors with property worth at least 2 million dirhams.",
+          "supported": true,
+          "evidence": [
+            2,
+            10
+          ]
+        },
+        {
+          "claim": "Applications can be submitted online in 5 minutes.",
+          "supported": true,
+          "evidence": [
+            4,
+            14
+          ]
+        },
+        {
+          "claim": "Applicants can sponsor their families.",
+          "supported": true,
+          "evidence": [
+            3
+          ]
+        },
+        {
+          "claim": "Documents are verified automatically through data exchange between the Dubai Land Department and immigration authorities.",
+          "supported": true,
+          "evidence": [
+            12,
+            13
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Dubai unveils three new residency options for property investors through Taskeen"
+        },
+        {
+          "id": 1,
+          "text": "Dubai has launched three real estate investor residency services through the Taskeen platform, allowing eligible property owners to apply for residence visas from two to 10 years."
+        },
+        {
+          "id": 2,
+          "text": "The three residency options include a two-year permit for property investors, a five-year permit for retired property investors and a 10-year Golden Visa for eligible real estate investors."
+        },
+        {
+          "id": 3,
+          "text": "All three categories allow applicants to sponsor their families, subject to applicable regulations."
+        },
+        {
+          "id": 4,
+          "text": "The new service is fully digital, letting investors submit residency applications in less than five minutes, the Dubai Media Office said."
+        },
+        {
+          "id": 5,
+          "text": "The two-year residency option is available to those who have full ownership of their properties."
+        },
+        {
+          "id": 6,
+          "text": "For jointly owned properties, an applicant's share must be at least Dh400,000 ($108,910)."
+        },
+        {
+          "id": 7,
+          "text": "Applicants can apply independently without establishing a business or having a sponsor."
+        },
+        {
+          "id": 8,
+          "text": "The five-year residency is available to retired property investors aged 55 and above who own property in Dubai."
+        },
+        {
+          "id": 9,
+          "text": "They must hold real estate investments worth at least Dh1 million."
+        },
+        {
+          "id": 10,
+          "text": "Investors who own one or more qualifying properties worth at least Dh2 million can apply for a ten-year residency."
+        },
+        {
+          "id": 11,
+          "text": "Mortgaged properties may qualify if investors meet the documentation and eligibility criteria."
+        },
+        {
+          "id": 12,
+          "text": "The General Directorate of Identity and Foreigners Affairs, Dubai, in collaboration with the Dubai Land Department, said the services are supported by direct data exchange between the two entities."
+        },
+        {
+          "id": 13,
+          "text": "This will help with instant verification of property ownership and eligibility and reduce the need for supporting documents."
+        },
+        {
+          "id": 14,
+          "text": "Real estate investors can use the official Dubai Residency website at any time by choosing Taskeen – Real Estate Investor Residence.' Then they select the right residency category, complete the application, and upload a personal photo and a copy of their passport."
+        },
+        {
+          "id": 15,
+          "text": "Additional documents may be required depending on the applicant's circumstances."
+        },
+        {
+          "id": 16,
+          "text": "Applications can also be submitted through Amer centres across Dubai."
+        },
+        {
+          "id": 17,
+          "text": "Fees vary by residency category and application type."
+        },
+        {
+          "id": 18,
+          "text": "The initiative forms part of Dubai's efforts to strengthen government integration, streamline administrative procedures and attract international investors, supporting the objectives of the Dubai Economic Agenda D33."
+        }
+      ],
+      "source_hash": "7d049b850ea77abe69a2dc03ac200291b67bd0f93fb0a464f22a97acc997e713",
+      "summary_hash": "516ba2f90e781ad75e1e09e6da042fc54baff3d0d0d4246134ee9e21010f0f00",
+      "checked_at": "2026-12-30T05:19:13.924158+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "thenationalnews.com",
+    "title": "Dubai unveils three new residency options for property investors through Taskeen",
+    "summary_ru": "<b>🏙 В Дубае запустили три новых вида резидентских виз для инвесторов</b>\n\n🏠 Через платформу Taskeen теперь можно оформить вид на жительство на 2, 5 или 10 лет для владельцев недвижимости в Дубае.\n\n📍 Двухлетняя виза доступна владельцам недвижимости с полной собственностью или долей от 400 тыс. дирхамов. Пятилетняя — для пенсионеров старше 55 лет с инвестициями от 1 млн дирхамов. Десятилетняя \"Золотая виза\" — для инвесторов с недвижимостью от 2 млн дирхамов.\n\nЗаявки подаются онлайн за 5 минут, можно спонсировать семью, а документы проверяются автоматически через обмен данными между Департаментом земель и миграционной службой.",
+    "published": "2026-12-30T05:19:08.073028+00:00",
+    "source_urls": [
+      "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen/"
+    ],
+    "lang": "en",
+    "content_hash": "4dc02e91c24de2bf3d425cd88ace812d",
+    "strict_hash": "4dc02e91c24de2bf3d425cd88ace812d",
+    "fuzzy_hash": "79da596b8c958744f67dcc315908e7d8",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "tomorrow_changes"
+    },
+    "content_format": "tomorrow_changes",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о запуске новых видов резидентских виз для инвесторов в недвижимость в Дубае соответствует тематике транспорта, жилья и услуг."
+      }
+    },
+    "image_url": "",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2026-12-30T05:19:42.703836+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1933,
+      "animated_headline": false,
+      "with_image": false
+    },
+    "published_at": "2026-12-30T05:19:42.716124+00:00",
+    "source_url": "https://www.thenationalnews.com/news/uae/2026/12/30/dubai-unveils-three-new-residency-options-for-property-investors-through-taskeen",
     "summary": "",
     "summary_en": "",
     "source_names": [],
