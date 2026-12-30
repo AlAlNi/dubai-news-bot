@@ -1,82 +1,4 @@
 {
-  "191dc1f7b7c7cce3474121d13abb0c7bdc4c03ef7a3cddb6a3e4518aad3d543b": {
-    "saved_at": "2026-12-23T13:24:51.355657+00:00",
-    "result": {
-      "id": "chatcmpl-EyGciNiayxHg8bfo7OEtJcOhsCJFA",
-      "object": "chat.completion",
-      "created": 1798032288,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"The 37th meeting of the Dubai Free Zones Council was held under the chairmanship of Sheikh Ahmed bin Saeed Al Maktoum.\",\"supported\":true,\"evidence\":[0,2]},{\"claim\":\"The meeting discussed initiatives to strengthen regulatory compliance and develop the labor regulation system in free zones.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The Council reviewed the expansion of the End-of-Service Benefits Savings Scheme for free zone workers.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"The Council approved the development of digital integration to protect workers' rights.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Measures to control the trade of tobacco products and improve cooperation between authorities were discussed.\",\"supported\":true,\"evidence\":[2]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 1083,
-        "completion_tokens": 180,
-        "total_tokens": 1263,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
-  "70ff47dde67a12856f3eaeced67ab50788a4afbb4254f81d1654b7d4b2bc9c1e": {
-    "saved_at": "2026-12-23T16:24:54.720442+00:00",
-    "result": {
-      "id": "chatcmpl-EyJQwpDG5lSnOaeFdhzmJSqj9zVB9",
-      "object": "chat.completion",
-      "created": 1798043090,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Digital Dubai представил единую платформу Dubai Skills для обучения и развития навыков с помощью искусственного интеллекта.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"В первой фазе сервис доступен сотрудникам государственных учреждений.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Позже платформа расширится на студентов, жителей и граждан.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Платформа объединяет обучение, навыки и сертификаты в одном цифровом пространстве.\",\"supported\":true,\"evidence\":[1,10]},{\"claim\":\"Платформа позволяет пользователям создавать персонализированные программы и получать подтверждения квалификаций.\",\"supported\":true,\"evidence\":[5,6,7,10]},{\"claim\":\"Платформа интегрирована с национальной системой UAE PASS для удобного доступа.\",\"supported\":true,\"evidence\":[5]},{\"claim\":\"Цель инициативы — создать непрерывное обучение и повысить готовность к изменениям на рынке труда и в экономике Дубая.\",\"supported\":true,\"evidence\":[1,3]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2133,
-        "completion_tokens": 254,
-        "total_tokens": 2387,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "8e7668e893cd47fee1eb10238eea200b2e5a74d4d2d049828670d367bc54af55": {
     "saved_at": "2026-12-24T04:50:03.334941+00:00",
     "result": {
@@ -1310,6 +1232,45 @@
         "prompt_tokens": 1325,
         "completion_tokens": 171,
         "total_tokens": 1496,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "6c62986644059780e0f96f7b1019702bf68c6684c5c28984097240d5b3b636c6": {
+    "saved_at": "2026-12-30T20:29:19.262367+00:00",
+    "result": {
+      "id": "chatcmpl-F0uaKDGT8BGKLmhOqGqk1HpC0bqcf",
+      "object": "chat.completion",
+      "created": 1798662556,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Dubai insurance companies for motor and work-related injury coverage must cover medical costs for respective accidents.\",\"supported\":true,\"evidence\":[1,9]},{\"claim\":\"Medical bills for road traffic accidents must be paid by the motor insurance company.\",\"supported\":true,\"evidence\":[2,4]},{\"claim\":\"Medical expenses for workplace injuries must be paid by the employer or relevant insurer.\",\"supported\":true,\"evidence\":[9,11]},{\"claim\":\"Rules came into effect on December 23.\",\"supported\":true,\"evidence\":[17]},{\"claim\":\"Healthcare providers must direct claims to the correct insurer and cannot charge multiple insurers for the same service.\",\"supported\":true,\"evidence\":[3,14]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1258,
+        "completion_tokens": 168,
+        "total_tokens": 1426,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
