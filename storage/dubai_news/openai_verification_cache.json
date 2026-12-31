@@ -1324,5 +1324,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "80a158d66d903b302d8adb6311054b2ddec55023977b525ffdda7f74d56ba633": {
+    "saved_at": "2026-12-31T04:09:04.088980+00:00",
+    "result": {
+      "id": "chatcmpl-F11lF2r6liZN4pjl9nI0IbriBED79",
+      "object": "chat.completion",
+      "created": 1798690141,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"New driving licence rules in the UAE take effect on January 1, 2027.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The new rules regulate issuance and renewal of driving licences, medical requirements, and standards for drivers and vehicles.\",\"supported\":true,\"evidence\":[1,5,6]},{\"claim\":\"Licence validity depends on age and citizenship: 10 years for UAE and GCC citizens, 5 years for other residents.\",\"supported\":true,\"evidence\":[9,10]},{\"claim\":\"Drivers must provide a medical fitness report and meet new eyesight requirements.\",\"supported\":true,\"evidence\":[14,17,21]},{\"claim\":\"There are limits on the number of medical examinations and conditions for licence renewal after long expiry.\",\"supported\":true,\"evidence\":[31,32,33,34]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 194,
+        "total_tokens": 2238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
