@@ -1,1 +1,140 @@
-[]
+[
+  {
+    "source_snapshot": {
+      "title": "DXB expects 7.2 million passengers in January 2027",
+      "text": "DUBAI, 30th December, 2026 (WAM) -- Dubai International Airport (DXB) is expected to handle 7.2 million passengers in January 2027, including more than three million in the first 12 days of the year, as strong demand for winter travel continues.In a statement today, Dubai Airports said it expected daily passenger traffic to average 232,000 in January, peaking at around 265,000 on Sunday, 3rd January.Arrivals are forecast to account for 51 percent of total passenger traffic and departures for 49 percent, broadly in line with travel patterns recorded in December 2026.DXB enters the new year with a stronger international network following the resumption of services by British Airways, Air France, Lufthansa, Eurowings, Aegean Airlines and Philippine Airlines over the past two months. Qatar Airways and Ethiopian Airlines have expanded their operations beyond 2025 levels.Dubai Airports is working closely with airlines, government authorities and airport service teams across the oneDXB community to help passengers move smoothly through the airport.The airport operator encouraged eligible passengers to use Smart Gates to speed up their journey through DXB. The contactless system typically allows both arriving and departing passengers to clear passport control in a matter of seconds.International travellers with biometric passports can check their eligibility using the Smart Gates PreCheck tool, available online or by scanning QR codes at key locations across all DXB terminals.",
+      "url": "https://www.wam.ae/en/article/c40gh1g-dxb-expects-72-million-passengers-january-2027",
+      "published_at": "2026-12-30T09:43:34+00:00"
+    },
+    "source_published_at": "2026-12-30T09:43:34+00:00",
+    "source_retrieved_at": "2026-12-31T22:24:35.510522+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source passages.",
+      "claims": [
+        {
+          "claim": "DXB ожидает 7,2 млн пассажиров в январе 2027",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Аэропорт Дубая прогнозирует обслуживание 7,2 миллиона пассажиров в январе 2027 года, включая более трёх миллионов в первые 12 дней месяца",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Среднесуточный пассажиропоток составит около 232 тысяч человек, с пиком в 265 тысяч 3 января",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Прибытия займут 51% от общего трафика, вылеты — 49%",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "В аэропорту отмечают расширение международных рейсов, включая возобновление полётов British Airways, Air France и других авиакомпаний",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Пассажирам рекомендуют использовать бесконтактные Smart Gates для ускоренного прохождения паспортного контроля",
+          "supported": true,
+          "evidence": [
+            2,
+            3
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "DXB expects 7.2 million passengers in January 2027"
+        },
+        {
+          "id": 1,
+          "text": "DUBAI, 30th December, 2026 (WAM) -- Dubai International Airport (DXB) is expected to handle 7.2 million passengers in January 2027, including more than three million in the first 12 days of the year, as strong demand for winter travel continues.In a statement today, Dubai Airports said it expected daily passenger traffic to average 232,000 in January, peaking at around 265,000 on Sunday, 3rd January.Arrivals are forecast to account for 51 percent of total passenger traffic and departures for 49 percent, broadly in line with travel patterns recorded in December 2026.DXB enters the new year with a stronger international network following the resumption of services by British Airways, Air France, Lufthansa, Eurowings, Aegean Airlines and Philippine Airlines over the past two months."
+        },
+        {
+          "id": 2,
+          "text": "Qatar Airways and Ethiopian Airlines have expanded their operations beyond 2025 levels.Dubai Airports is working closely with airlines, government authorities and airport service teams across the oneDXB community to help passengers move smoothly through the airport.The airport operator encouraged eligible passengers to use Smart Gates to speed up their journey through DXB."
+        },
+        {
+          "id": 3,
+          "text": "The contactless system typically allows both arriving and departing passengers to clear passport control in a matter of seconds.International travellers with biometric passports can check their eligibility using the Smart Gates PreCheck tool, available online or by scanning QR codes at key locations across all DXB terminals."
+        }
+      ],
+      "source_hash": "2dcc884c4b10e8bd15c478ba774bc0047884f0c641a8b6e171fa366eacd27d34",
+      "summary_hash": "c0caedc61607b0e8a2c6b672a7ea9461e2e23da6e6fa44d8bc4d5cd35173531d",
+      "checked_at": "2026-12-31T22:25:02.133628+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "wam.ae",
+    "title": "DXB expects 7.2 million passengers in January 2027",
+    "summary_ru": "<b>🚇 DXB ожидает 7,2 млн пассажиров в январе 2027</b>\n\n📅 Аэропорт Дубая прогнозирует обслуживание 7,2 миллиона пассажиров в январе 2027 года, включая более трёх миллионов в первые 12 дней месяца. Среднесуточный пассажиропоток составит около 232 тысяч человек, с пиком в 265 тысяч 3 января.\n\n✈️ Прибытия займут 51% от общего трафика, вылеты — 49%. В аэропорту отмечают расширение международных рейсов, включая возобновление полётов British Airways, Air France и других авиакомпаний.\n\n💳 Пассажирам рекомендуют использовать бесконтактные Smart Gates для ускоренного прохождения паспортного контроля.",
+    "published": "2026-12-31T22:24:44.718339+00:00",
+    "source_urls": [
+      "https://www.wam.ae/en/article/c40gh1g-dxb-expects-72-million-passengers-january-2027"
+    ],
+    "lang": "en",
+    "content_hash": "3032806b10a1302169950bb0427835e8",
+    "strict_hash": "3032806b10a1302169950bb0427835e8",
+    "fuzzy_hash": "dadbf304d086def032d9e8ef891e7f1f",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "approved_by_editor",
+    "editorial_decision": "approved",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 100,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о прогнозе пассажиропотока аэропорта Дубая в январе 2027 года соответствует тематике транспорта и туризма."
+      }
+    },
+    "image_url": "https://www.wam.ae/assets/images/logo/logo.png",
+    "slot_target": "evening"
+  }
+]

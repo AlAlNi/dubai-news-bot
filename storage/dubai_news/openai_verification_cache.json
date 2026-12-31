@@ -1285,5 +1285,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "3392e589d455a6fd519bc8ec1df011d47e8e704b5ac24b2c00c3f9444f8ea299": {
+    "saved_at": "2026-12-31T22:25:02.133643+00:00",
+    "result": {
+      "id": "chatcmpl-F1IrrRoimnBhItNzXhQeMvu4ldGnB",
+      "object": "chat.completion",
+      "created": 1798755899,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source passages.\",\"claims\":[{\"claim\":\"DXB ожидает 7,2 млн пассажиров в январе 2027\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Аэропорт Дубая прогнозирует обслуживание 7,2 миллиона пассажиров в январе 2027 года, включая более трёх миллионов в первые 12 дней месяца\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Среднесуточный пассажиропоток составит около 232 тысяч человек, с пиком в 265 тысяч 3 января\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Прибытия займут 51% от общего трафика, вылеты — 49%\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"В аэропорту отмечают расширение международных рейсов, включая возобновление полётов British Airways, Air France и других авиакомпаний\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Пассажирам рекомендуют использовать бесконтактные Smart Gates для ускоренного прохождения паспортного контроля\",\"supported\":true,\"evidence\":[2,3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 981,
+        "completion_tokens": 263,
+        "total_tokens": 1244,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
