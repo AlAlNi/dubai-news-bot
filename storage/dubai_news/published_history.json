@@ -1,144 +1,6 @@
 [
   {
     "source_snapshot": {
-      "title": "UAE petrol, diesel prices for December 2026 announced",
-      "text": "ABU DHABI, 30th November, 2026 (WAM) -- The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for December 2026.Petrol prices fell by up to 22 percent, while diesel prices fell by 11 percent compared with November.The prices were set under the UAE's monthly fuel pricing mechanism, which tracks movements in global energy prices and reflects changes in the domestic market. The approved prices are as follows:E-Plus “91”: AED3.09 per litre.Special “95”: AED3.16 per litre.Super “98”: AED3.28 per litre.Diesel: AED4.24 per litre.",
-      "url": "https://www.wam.ae/en/article/c3ilgt6-uae-petrol-diesel-prices-for-december-2026",
-      "published_at": "2026-11-30T08:20:53+00:00"
-    },
-    "source_published_at": "2026-11-30T08:20:53+00:00",
-    "source_retrieved_at": "2026-12-01T07:24:40.609108+00:00",
-    "source_verification": {
-      "version": 1,
-      "status": "approved",
-      "reason": "All factual claims in the post are directly supported by the source text.",
-      "claims": [
-        {
-          "claim": "The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for December 2026.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Petrol prices fell by up to 22 percent compared with November.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "Diesel prices fell by 11 percent compared with November.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The prices were set under the UAE's monthly fuel pricing mechanism, which tracks movements in global energy prices and reflects changes in the domestic market.",
-          "supported": true,
-          "evidence": [
-            1
-          ]
-        },
-        {
-          "claim": "The prices per litre are: E-Plus 91 — 3.09 AED, Special 95 — 3.16 AED, Super 98 — 3.28 AED, diesel — 4.24 AED.",
-          "supported": true,
-          "evidence": [
-            2
-          ]
-        }
-      ],
-      "evidence_passages": [
-        {
-          "id": 0,
-          "text": "UAE petrol, diesel prices for December 2026 announced"
-        },
-        {
-          "id": 1,
-          "text": "ABU DHABI, 30th November, 2026 (WAM) -- The Gasoline and Diesel Prices Follow-up Committee approved the fuel prices for December 2026.Petrol prices fell by up to 22 percent, while diesel prices fell by 11 percent compared with November.The prices were set under the UAE's monthly fuel pricing mechanism, which tracks movements in global energy prices and reflects changes in the domestic market."
-        },
-        {
-          "id": 2,
-          "text": "The approved prices are as follows:E-Plus “91”: AED3.09 per litre.Special “95”: AED3.16 per litre.Super “98”: AED3.28 per litre.Diesel: AED4.24 per litre."
-        }
-      ],
-      "source_hash": "81c25afb24b68fc4b5f687ff32e307b2f063e8a23b8e55c42917f7c3b2a8c45b",
-      "summary_hash": "03183c61badcf7b363a57fa0199342e1b59ba4f5845b5aee4647f83b80716823",
-      "checked_at": "2026-12-01T07:25:06.072631+00:00",
-      "model": "gpt-4.1-mini-2025-04-14",
-      "provider": "openai",
-      "api_calls": 1,
-      "cached": false
-    },
-    "source_name": "wam.ae",
-    "title": "UAE petrol, diesel prices for December 2026 announced",
-    "summary_ru": "<b>🚗 Цены на бензин и дизель в ОАЭ снизились в декабре 2026</b>\n\n💰 Комитет по контролю за ценами на топливо утвердил новые тарифы на декабрь 2026 года. Цены на бензин упали до 22%, дизель подешевел на 11% по сравнению с ноябрем.\n\nСтоимость топлива установлена по механизму, учитывающему мировые цены и ситуацию на внутреннем рынке. Цены за литр: E-Plus 91 — 3,09 AED, Special 95 — 3,16 AED, Super 98 — 3,28 AED, дизель — 4,24 AED.",
-    "published": "2026-12-01T07:24:59.886557+00:00",
-    "source_urls": [
-      "https://www.wam.ae/en/article/c3ilgt6-uae-petrol-diesel-prices-for-december-2026"
-    ],
-    "lang": "en",
-    "content_hash": "fe2edcbca4392d7fd97af8c1fc16921f",
-    "strict_hash": "fe2edcbca4392d7fd97af8c1fc16921f",
-    "fuzzy_hash": "1b1b9702a033d5c0f1fe5b9f61236059",
-    "method": "digest_import",
-    "source_priority": 3,
-    "workflow_state": "published",
-    "editorial_decision": "published_by_editor",
-    "newsroom_profile": {
-      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
-      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
-      "tasks": [
-        "Оперативный поиск новостей",
-        "Фактчекинг и дедупликация",
-        "Подготовка понятных постов",
-        "Редакторское одобрение перед публикацией",
-        "Подготовка к рекламной монетизации"
-      ],
-      "daily_quota": {
-        "important_operational": 1,
-        "practical_life": 1
-      }
-    },
-    "editorial_metrics": {
-      "quality_score": 90,
-      "ad_readiness_score": 100,
-      "ad_ready": true,
-      "ad_min_quality_score": 75,
-      "monetization_stage": "ready_for_direct_ads",
-      "safety_format": "standard_news"
-    },
-    "content_format": "standard_news",
-    "roles": {
-      "journalist": {
-        "status": "completed",
-        "action": "collected_and_summarized"
-      },
-      "editor": {
-        "status": "approved",
-        "action": "approved_for_publication",
-        "reason": "Новость о снижении цен на бензин и дизель в ОАЭ в декабре 2026 года соответствует тематике транспорта и услуг."
-      }
-    },
-    "image_url": "",
-    "slot_target": "morning",
-    "publication": {
-      "published_at": "2026-12-01T07:25:30.607377+00:00",
-      "telegram_channel_id": "@rudubainews",
-      "message_id": 1823
-    },
-    "published_at": "2026-12-01T07:25:30.620807+00:00",
-    "source_url": "https://www.wam.ae/en/article/c3ilgt6-uae-petrol-diesel-prices-for-december-2026",
-    "summary": "",
-    "summary_en": "",
-    "source_names": [],
-    "language": "",
-    "top_image": "",
-    "keywords": []
-  },
-  {
-    "source_snapshot": {
       "title": "Dubai residents can renew or cancel residency visas through WhatsApp",
       "text": "Dubai residents will be able to renew or cancel their residency visas through WhatsApp from December 7, as the emirate expands its use of artificial intelligence for government services. An AI-powered service called Salama that allows residents to complete visa procedures without visiting a service centre has been introduced by the emirate's General Directorate of Residency and Foreigners Affairs (GDRFA). Residency permit renewals can take as little as one minute through the service, which is available via the WhatsApp 04 313 9999, Mohammed Al Marri, director general of GDRFA- Dubai , said on Tuesday. “The new service is part of the efforts in Dubai to use digital technology to simplify government procedures and improve the customer experience,” Lt Gen Al Marri said. Customers can also pay transaction fees through WhatsApp using Apple Pay or bank cards. The authority plans to introduce instalment payments through Tabby in the future. Lt Gen Al Marri said the details and privacy of customers using the service would be protected. The service, which will be fully available from December 7, will allow residents to communicate with Salama through WhatsApp and verify their identity using UAE Pass. They can then review their details before applying to renew or cancel their residence permits. Applications can also be made on behalf of spouses, children and other dependants registered under the resident's sponsorship. Applicants need to submit documents including a copy of their passport and a photograph to complete the transaction. “It is a full process journey through WhatsApp. A customer can follow the transaction and receive notification on WhatsApp,” Fatima Al Mazrouei, director of the project management office at GDRFA-Dubai, told The National. “We have a plan in place to expand Salama to include additional transactions and services next year. “Once the customer applies for the service, the system will send the form so the customer can review, fill in and submit it. Payment can also be made through the Salama AI service.” GDRFA-Dubai said its wider use of artificial intelligence had helped to speed up processing some immigration services to as little as 10 seconds, while cutting visits to customer service centres by 70 per cent. Officials also outlined plans to use AI to give travellers arriving in the emirate personalised welcome messages. The initiative, called Dubai Welcomes You, creates greetings based on travellers' interests and personalises them with their names within seconds. The messages will appear on immigration officers' screens when passengers reach passport control, allowing officers to welcome travellers or congratulate them on special occasions in person, the authority said. The initiative reflects Dubai's wider ambition to use AI to improve the visitor experience and make government services more personalised.",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/01/dubai-residents-can-renew-or-cancel-residency-visas-through-whatsapp/",
@@ -21832,6 +21694,152 @@
     },
     "published_at": "2026-12-31T04:09:33.069359+00:00",
     "source_url": "https://www.emirates247.com/uae/uaes-new-driving-licence-rules-take-effect-january-1-validity-eye-tests-and-renewal-requirements-explained/9388",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "Ras Al Khaimah: Jebel Jais introduces Dh50 vehicle entry fee from January 1",
+      "text": "Dubai: Visitors heading to Jebel Jais in Ras Al Khaimah will pay a new entry fee of Dh50 per vehicle from January 1, 2027, replacing the existing charge of Dh20 per person.The new fee will cover everyone travelling in the vehicle and help fund the maintenance and protection of the mountain, including its trails, natural habitats and visitor safety measures.What does the new entry fee include?The Dh50 vehicle entry fee includes access to Jais Viewing Deck Park, with no separate booking required.The entry fee will apply daily from 7am to 7pm..Get updated faster and for FREE: Download the Gulf News app now - simply click here. .Who is exempt from the entry fee?The following visitors will not be required to pay the entry fee:Cyclists and pedestrians.Guests with a confirmed booking for Red Rock BBQ, Bear Grylls Explorers Camp or Jebel Jais activities. Booking confirmation must be shown at the checkpoint.Visitors with confirmed bookings must present their booking confirmation at the checkpoint to qualify for the exemption..Jebel Jais reopened earlier this monthThe new entry fee comes just weeks after Jebel Jais reopened to visitors on December 8, following a prolonged closure due to unstable weather earlier this year.The phased reopening saw Jais Viewing Deck Park and Red Rock BBQ resume operations, with Bear Grylls Explorers Camp also welcoming visitors.However, reopening dates for other attractions, including Jais Flight, the world's longest zipline, and Jais Sledder, have yet to be announced..Why is Jebel Jais popular during winter?Part of the Hajar mountain range, Jebel Jais is the UAE’s highest mountain, rising 1,934 metres above sea level. Temperatures are typically 10°C lower than in other parts of Ras Al Khaimah. The cooler weather makes it a popular winter destination for residents and tourists looking to enjoy scenic mountain views, hiking and outdoor adventure activities.Jebel Jais is also home to more than 100km of hiking trails, as well as cycling routes and viewing platforms overlooking the Hajar Mountains and the Arabian Gulf..UAE weather update: Cloudy skies, rough seas as temperature drops to 5.2°C in Jebel Jais.Ras Al Khaimah plans electric air taxi services linking Al Marjan Island and Jebel Jais in 2027.Ras Al Khaimah New Year’s Eve 2027: Fireworks, road closures, parking and where to watch.RAK New Year’s Eve 2027: Last-minute guide to roads, parking and banned items",
+      "url": "https://gulfnews.com/uae/ras-al-khaimah-jebel-jais-introduces-dh50-vehicle-entry-fee-from-january-1-1.500800583",
+      "published_at": "2026-12-30T11:02:52+00:00"
+    },
+    "source_published_at": "2026-12-30T11:02:52+00:00",
+    "source_retrieved_at": "2026-12-31T08:45:25.045836+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "From January 1, 2027, an entry fee of Dh50 per vehicle will be charged for Jebel Jais in Ras Al Khaimah.",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Previously, a fee of Dh20 per person was charged.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "The fee covers access to Jais Viewing Deck Park and helps fund mountain maintenance and visitor safety.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Exemptions are made for cyclists, pedestrians, and guests with confirmed bookings for events.",
+          "supported": true,
+          "evidence": [
+            2
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "Ras Al Khaimah: Jebel Jais introduces Dh50 vehicle entry fee from January 1"
+        },
+        {
+          "id": 1,
+          "text": "Dubai: Visitors heading to Jebel Jais in Ras Al Khaimah will pay a new entry fee of Dh50 per vehicle from January 1, 2027, replacing the existing charge of Dh20 per person.The new fee will cover everyone travelling in the vehicle and help fund the maintenance and protection of the mountain, including its trails, natural habitats and visitor safety measures.What does the new entry fee include?The Dh50 vehicle entry fee includes access to Jais Viewing Deck Park, with no separate booking required.The entry fee will apply daily from 7am to 7pm..Get updated faster and for FREE: Download the Gulf News app now - simply click here."
+        },
+        {
+          "id": 2,
+          "text": ".Who is exempt from the entry fee?The following visitors will not be required to pay the entry fee:Cyclists and pedestrians.Guests with a confirmed booking for Red Rock BBQ, Bear Grylls Explorers Camp or Jebel Jais activities."
+        },
+        {
+          "id": 3,
+          "text": "Booking confirmation must be shown at the checkpoint.Visitors with confirmed bookings must present their booking confirmation at the checkpoint to qualify for the exemption..Jebel Jais reopened earlier this monthThe new entry fee comes just weeks after Jebel Jais reopened to visitors on December 8, following a prolonged closure due to unstable weather earlier this year.The phased reopening saw Jais Viewing Deck Park and Red Rock BBQ resume operations, with Bear Grylls Explorers Camp also welcoming visitors.However, reopening dates for other attractions, including Jais Flight, the world's longest zipline, and Jais Sledder, have yet to be announced..Why is Jebel Jais popular during winter?Part of the Hajar mountain range, Jebel Jais is the UAE’s highest mountain, rising 1,934 metres above sea level."
+        },
+        {
+          "id": 4,
+          "text": "Temperatures are typically 10°C lower than in other parts of Ras Al Khaimah."
+        },
+        {
+          "id": 5,
+          "text": "The cooler weather makes it a popular winter destination for residents and tourists looking to enjoy scenic mountain views, hiking and outdoor adventure activities.Jebel Jais is also home to more than 100km of hiking trails, as well as cycling routes and viewing platforms overlooking the Hajar Mountains and the Arabian Gulf..UAE weather update: Cloudy skies, rough seas as temperature drops to 5.2°C in Jebel Jais.Ras Al Khaimah plans electric air taxi services linking Al Marjan Island and Jebel Jais in 2027.Ras Al Khaimah New Year’s Eve 2027: Fireworks, road closures, parking and where to watch.RAK New Year’s Eve 2027: Last-minute guide to roads, parking and banned items"
+        }
+      ],
+      "source_hash": "409a1a755d017c8c0053e50fb19719ba8d754496420db14d29155bace890ff82",
+      "summary_hash": "489913a7980ba86d709dd8c47578d7a2814c6a23bed3f3a1b2285156664ade9a",
+      "checked_at": "2026-12-31T08:45:38.565339+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "gulfnews.com",
+    "title": "Ras Al Khaimah: Jebel Jais introduces Dh50 vehicle entry fee from January 1",
+    "summary_ru": "<b>🚗 В Рас-эль-Хайме вводят плату за въезд на Джебель Джейс</b>\n\n📅 С 1 января 2027 года за въезд на Джебель Джейс будет взиматься плата в размере Dh50 с каждого автомобиля. Ранее взималась плата Dh20 с человека.\n\n🏦 Плата покрывает доступ к парку Jais Viewing Deck и помогает финансировать обслуживание горы и безопасность посетителей. Исключения сделаны для велосипедистов, пешеходов и гостей с подтверждёнными бронированиями на мероприятия.",
+    "published": "2026-12-31T08:45:34.554659+00:00",
+    "source_urls": [
+      "https://gulfnews.com/uae/ras-al-khaimah-jebel-jais-introduces-dh50-vehicle-entry-fee-from-january-1-1.500800583"
+    ],
+    "lang": "en",
+    "content_hash": "b729e86753a7e48aa730a48227ad5abd",
+    "strict_hash": "b729e86753a7e48aa730a48227ad5abd",
+    "fuzzy_hash": "577885facc4f6489f9a1f18edd3d625f",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 75,
+      "ad_readiness_score": 85,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "service_update"
+    },
+    "content_format": "service_update",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о введении новой платы за въезд на Джебель Джейс в Рас-эль-Хайме с 1 января 2027 года относится к теме туризма и транспорта."
+      }
+    },
+    "image_url": "https://media.assettype.com/gulfnews%2F2026-12-30%2Fomj38kqb%2FJais-Viewing-Deck-Park.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+    "slot_target": "evening",
+    "publication": {
+      "published_at": "2026-12-31T08:46:06.802186+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1939,
+      "animated_headline": false,
+      "with_image": true
+    },
+    "published_at": "2026-12-31T08:46:06.814397+00:00",
+    "source_url": "https://gulfnews.com/uae/ras-al-khaimah-jebel-jais-introduces-dh50-vehicle-entry-fee-from-january-1-1.500800583",
     "summary": "",
     "summary_en": "",
     "source_names": [],
