@@ -1324,5 +1324,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "8279bec93c4f8bd41a084535fe8418c2e0dbaa52379198d4feac3b410a655cad": {
+    "saved_at": "2027-01-01T03:23:28.675822+00:00",
+    "result": {
+      "id": "chatcmpl-F1NWeedzFJYgHwSyCXozNsmEvp0nS",
+      "object": "chat.completion",
+      "created": 1798773804,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":false,\"reason\":\"The post incorrectly states the truck ban starts at 18:00, but the source says it starts at 18:00 (6pm) on December 31. The post also states roads around Burj Khalifa close from 16:00, which is supported, but the truck ban timing is inconsistent. The post omits the truck ban end time of 3am on January 1 explicitly. The post's claim about the metro running nonstop for 44 hours is supported, as is the closure of Burj Khalifa/Dubai Mall Metro Station at 17:00. The post's recommendation to plan trips and use public transport is supported. However, the incorrect start time for the truck ban and incomplete timing details cause rejection.\",\"claims\":[{\"claim\":\"From 18:00 on December 31 to 3:00 on January 1, trucks will be banned on roads leading to New Year's celebration venues in Dubai including Downtown, Burj Khalifa, Global Village and others.\",\"supported\":false,\"evidence\":[1]},{\"claim\":\"Roads around Burj Khalifa will close in phases starting from 16:00.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Private cars will be banned from entering JBR from 16:00.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Dubai Metro will run nonstop for 44 hours from 5am December 31 to 1am January 2.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Burj Khalifa/Dubai Mall Metro Station will close at 17:00 on December 31.\",\"supported\":true,\"evidence\":[4]},{\"claim\":\"It is recommended to plan trips in advance and use public transport.\",\"supported\":true,\"evidence\":[3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1112,
+        "completion_tokens": 370,
+        "total_tokens": 1482,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
