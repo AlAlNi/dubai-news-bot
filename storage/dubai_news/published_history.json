@@ -22157,5 +22157,156 @@
     "language": "",
     "top_image": "",
     "keywords": []
+  },
+  {
+    "source_snapshot": {
+      "title": "UAE fuel prices to fall in January 2027",
+      "text": "ABU DHABI, 31st December, 2026 (WAM) -- The UAE Fuel Price Committee has announced lower fuel prices for January 2027 compared to December 2026, covering all three grades of petrol and diesel.Prices for E-Plus 91 fell by 6.8%, Special 95 by 6.6% and Super 98 by 6.4%, while diesel prices declined by 16.5%.The prices were set in accordance with the UAE's monthly pricing mechanism, which reflects global fuel price movements.The committee set retail fuel prices for January 2027 as follows:- Super 98: AED3.07 per litre.- Special 95: AED2.95 per litre.- E-Plus 91: AED2.88 per litre.- Diesel: AED3.54 per litre.",
+      "url": "https://www.wam.ae/en/article/c411xfg-uae-fuel-prices-fall-january-2027",
+      "published_at": "2026-12-31T19:44:41+00:00"
+    },
+    "source_published_at": "2026-12-31T19:44:41+00:00",
+    "source_retrieved_at": "2027-01-01T04:57:00.692280+00:00",
+    "source_verification": {
+      "version": 1,
+      "status": "approved",
+      "reason": "All factual claims in the post are directly supported by the source text.",
+      "claims": [
+        {
+          "claim": "Fuel prices in the UAE will fall in January 2027 compared to December 2026.",
+          "supported": true,
+          "evidence": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Prices for E-Plus 91 will decrease by 6.8%.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Prices for Special 95 will decrease by 6.6%.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Prices for Super 98 will decrease by 6.4%.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Diesel prices will decrease by 16.5%.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "New retail prices are: Super 98 at AED 3.07 per litre, Special 95 at AED 2.95 per litre, E-Plus 91 at AED 2.88 per litre, and diesel at AED 3.54 per litre.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        },
+        {
+          "claim": "Prices are set according to the UAE's monthly pricing mechanism reflecting global fuel price trends.",
+          "supported": true,
+          "evidence": [
+            1
+          ]
+        }
+      ],
+      "evidence_passages": [
+        {
+          "id": 0,
+          "text": "UAE fuel prices to fall in January 2027"
+        },
+        {
+          "id": 1,
+          "text": "ABU DHABI, 31st December, 2026 (WAM) -- The UAE Fuel Price Committee has announced lower fuel prices for January 2027 compared to December 2026, covering all three grades of petrol and diesel.Prices for E-Plus 91 fell by 6.8%, Special 95 by 6.6% and Super 98 by 6.4%, while diesel prices declined by 16.5%.The prices were set in accordance with the UAE's monthly pricing mechanism, which reflects global fuel price movements.The committee set retail fuel prices for January 2027 as follows:- Super 98: AED3.07 per litre.- Special 95: AED2.95 per litre.- E-Plus 91: AED2.88 per litre.- Diesel: AED3.54 per litre."
+        }
+      ],
+      "source_hash": "377c5f43ccb03e30d0fc1e95d7fb62e72ecbfd8efd2a68ff9efe1f03da74d2d0",
+      "summary_hash": "353c23a7caa573024f8e249e238c113d8f95207286ebab7f81d9d6b2d3a33a44",
+      "checked_at": "2027-01-01T04:57:16.386885+00:00",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "api_calls": 1,
+      "cached": false
+    },
+    "source_name": "wam.ae",
+    "title": "UAE fuel prices to fall in January 2027",
+    "summary_ru": "<b>🚗 Цены на топливо в ОАЭ снизятся в январе 2027 года</b>\n\n💰 Цены на все виды бензина и дизельное топливо в ОАЭ упадут в январе 2027 года по сравнению с декабрем 2026 года. Стоимость E-Plus 91 снизится на 6,8%, Special 95 — на 6,6%, Super 98 — на 6,4%, а дизель подешевеет на 16,5%.\n\n<b>Новые розничные цены:</b> Super 98 — 3,07 дирхамов за литр, Special 95 — 2,95 дирхамов, E-Plus 91 — 2,88 дирхамов, дизель — 3,54 дирхамов.\n\nЦены установлены в соответствии с ежемесячным механизмом ценообразования, отражающим мировые тенденции.",
+    "published": "2027-01-01T04:57:10.729815+00:00",
+    "source_urls": [
+      "https://www.wam.ae/en/article/c411xfg-uae-fuel-prices-fall-january-2027"
+    ],
+    "lang": "en",
+    "content_hash": "f4bf7efe1cf7deb55d694ace0b229309",
+    "strict_hash": "f4bf7efe1cf7deb55d694ace0b229309",
+    "fuzzy_hash": "ab824a6780227c0fee54b803659e9714",
+    "method": "digest_import",
+    "source_priority": 3,
+    "workflow_state": "published",
+    "editorial_decision": "published_by_editor",
+    "newsroom_profile": {
+      "mission": "Давать русскоязычным жителям Дубая проверенные и полезные новости без шума и кликбейта.",
+      "goal": "Сформировать устойчивое медиа в Telegram с контролем качества и прозрачной редактурой.",
+      "tasks": [
+        "Оперативный поиск новостей",
+        "Фактчекинг и дедупликация",
+        "Подготовка понятных постов",
+        "Редакторское одобрение перед публикацией",
+        "Подготовка к рекламной монетизации"
+      ],
+      "daily_quota": {
+        "important_operational": 1,
+        "practical_life": 1
+      }
+    },
+    "editorial_metrics": {
+      "quality_score": 90,
+      "ad_readiness_score": 100,
+      "ad_ready": true,
+      "ad_min_quality_score": 75,
+      "monetization_stage": "ready_for_direct_ads",
+      "safety_format": "standard_news"
+    },
+    "content_format": "standard_news",
+    "roles": {
+      "journalist": {
+        "status": "completed",
+        "action": "collected_and_summarized"
+      },
+      "editor": {
+        "status": "approved",
+        "action": "approved_for_publication",
+        "reason": "Новость о снижении цен на топливо в ОАЭ в январе 2027 года соответствует тематике транспорта и услуг."
+      }
+    },
+    "image_url": "",
+    "slot_target": "morning",
+    "publication": {
+      "published_at": "2027-01-01T04:57:42.836311+00:00",
+      "telegram_channel_id": "@rudubainews",
+      "message_id": 1942,
+      "animated_headline": false,
+      "with_image": false
+    },
+    "published_at": "2027-01-01T04:57:42.845501+00:00",
+    "source_url": "https://www.wam.ae/en/article/c411xfg-uae-fuel-prices-fall-january-2027",
+    "summary": "",
+    "summary_en": "",
+    "source_names": [],
+    "language": "",
+    "top_image": "",
+    "keywords": []
   }
 ]
