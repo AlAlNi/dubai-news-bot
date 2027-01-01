@@ -1,43 +1,4 @@
 {
-  "cac6d80ecf305987453270fa0846fb60e97da17222c20bebc8ba7534be7365f2": {
-    "saved_at": "2026-12-25T04:27:16.368804+00:00",
-    "result": {
-      "id": "chatcmpl-EyrBZjfMHpvP1AzVdG3YsNwNEF2OS",
-      "object": "chat.completion",
-      "created": 1798172833,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"В Дубае официально запустили Единый контактный центр правительства\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"С 24 декабря 2026 года жители и бизнес могут обращаться в единый контактный центр правительства Дубая по номеру 600-04 или через цифровые каналы\",\"supported\":true,\"evidence\":[1,15]},{\"claim\":\"Центр объединяет услуги нескольких государственных ведомств\",\"supported\":true,\"evidence\":[1,7]},{\"claim\":\"Центр позволяет получать информацию, отслеживать запросы, оставлять отзывы и жалобы\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Центр работает круглосуточно на арабском и английском языках\",\"supported\":true,\"evidence\":[15]},{\"claim\":\"Для ряда услуг можно пройти весь процесс онлайн\",\"supported\":true,\"evidence\":[1,9]},{\"claim\":\"За время пилотного запуска центр обработал более 90 тысяч звонков и 30 тысяч онлайн-чатов\",\"supported\":true,\"evidence\":[1]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2002,
-        "completion_tokens": 252,
-        "total_tokens": 2254,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "cbdd1229aa99ed67efa7bd6ffca514bda0eb55b8d869c73ce7c8a981f068f304": {
     "saved_at": "2026-12-25T07:24:38.562767+00:00",
     "result": {
@@ -1349,6 +1310,45 @@
         "prompt_tokens": 1112,
         "completion_tokens": 370,
         "total_tokens": 1482,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "1017661586a045d39c527e48c0ca9295089ef27f3887321f7dc6224568aa633e": {
+    "saved_at": "2027-01-01T04:57:16.386902+00:00",
+    "result": {
+      "id": "chatcmpl-F1OzRKPo395UopIPqhOqbDkLJIhcR",
+      "object": "chat.completion",
+      "created": 1798779433,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Fuel prices in the UAE will fall in January 2027 compared to December 2026.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"Prices for E-Plus 91 will decrease by 6.8%.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Prices for Special 95 will decrease by 6.6%.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Prices for Super 98 will decrease by 6.4%.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Diesel prices will decrease by 16.5%.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"New retail prices are: Super 98 at AED 3.07 per litre, Special 95 at AED 2.95 per litre, E-Plus 91 at AED 2.88 per litre, and diesel at AED 3.54 per litre.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Prices are set according to the UAE's monthly pricing mechanism reflecting global fuel price trends.\",\"supported\":true,\"evidence\":[1]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 861,
+        "completion_tokens": 256,
+        "total_tokens": 1117,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
