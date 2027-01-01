@@ -1,43 +1,4 @@
 {
-  "040437873ea42e6fa4dd258d3af4d99c34fd96a59a836318442d4e99ba9378f0": {
-    "saved_at": "2026-12-25T16:24:35.828441+00:00",
-    "result": {
-      "id": "chatcmpl-Ez2NkaJjkdtP37cdTUxazD9HeEmhI",
-      "object": "chat.completion",
-      "created": 1798215872,
-      "model": "gpt-4.1-mini-2025-04-14",
-      "choices": [
-        {
-          "index": 0,
-          "message": {
-            "role": "assistant",
-            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"С 1 января 2027 года в Дубае начнёт работу Центр по спорам аренды, который будет рассматривать конфликты между арендодателями и арендаторами.\",\"supported\":true,\"evidence\":[0,1,2,5,6,29]},{\"claim\":\"Центр будет подчиняться Судебному совету Дубая и обеспечит судебное разбирательство с участием судей.\",\"supported\":true,\"evidence\":[5,8]},{\"claim\":\"Закон № 31 от 2026 года требует обязательной регистрации всех договоров аренды в Земельном департаменте Дубая.\",\"supported\":true,\"evidence\":[22,23]},{\"claim\":\"Арендодатели должны уведомлять арендаторов о выселении минимум за три месяца, кроме случаев угрозы жизни или имуществу, когда выселение возможно без предупреждения.\",\"supported\":true,\"evidence\":[24]}]}",
-            "refusal": null,
-            "annotations": []
-          },
-          "logprobs": null,
-          "finish_reason": "stop"
-        }
-      ],
-      "usage": {
-        "prompt_tokens": 2376,
-        "completion_tokens": 225,
-        "total_tokens": 2601,
-        "prompt_tokens_details": {
-          "cached_tokens": 0,
-          "audio_tokens": 0
-        },
-        "completion_tokens_details": {
-          "reasoning_tokens": 0,
-          "audio_tokens": 0,
-          "accepted_prediction_tokens": 0,
-          "rejected_prediction_tokens": 0
-        }
-      },
-      "service_tier": "default",
-      "system_fingerprint": "fp_b313bb00a6"
-    }
-  },
   "ae0a0fb5a16fd075bf984745b06c9b81d63313592fcf466bff83f625242bf4b2": {
     "saved_at": "2026-12-26T04:22:21.863574+00:00",
     "result": {
@@ -1349,6 +1310,45 @@
         "prompt_tokens": 1405,
         "completion_tokens": 195,
         "total_tokens": 1600,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
+  },
+  "4f974142336c75d9ac07514f1a8b625f88538ad68da01188c600f24b4a74fcf6": {
+    "saved_at": "2027-01-01T19:22:27.674522+00:00",
+    "result": {
+      "id": "chatcmpl-F1cUjjmuNjKZQvVfkGAh0m9qeVaTJ",
+      "object": "chat.completion",
+      "created": 1798831345,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"Some customer service centres in Dubai will operate with limited hours on Friday, January 1, 2027.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The centre at Terminal 3 of Dubai Airport will be open 24 hours.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The centres at Al Manara and Dubai International Airport Free Zone operate from 8:00 to 12:00.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"The centre at Al Aweer operates from 6:00 to 20:00.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Digital services and the Amer contact centre are available 24/7.\",\"supported\":true,\"evidence\":[2,3]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1083,
+        "completion_tokens": 179,
+        "total_tokens": 1262,
         "prompt_tokens_details": {
           "cached_tokens": 0,
           "audio_tokens": 0
