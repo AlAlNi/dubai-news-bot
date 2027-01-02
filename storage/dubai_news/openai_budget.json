@@ -805,7 +805,7 @@
       }
     },
     "2027-01": {
-      "reserved_microusd": 116160,
+      "reserved_microusd": 126720,
       "days": {
         "2027-01-01": {
           "calls": 10,
@@ -815,11 +815,11 @@
           "estimated_microusd": 9932
         },
         "2027-01-02": {
-          "calls": 1,
-          "reserved_microusd": 10560,
-          "input_tokens": 0,
-          "output_tokens": 0,
-          "estimated_microusd": 0
+          "calls": 2,
+          "reserved_microusd": 21120,
+          "input_tokens": 1813,
+          "output_tokens": 217,
+          "estimated_microusd": 1073
         }
       }
     }
