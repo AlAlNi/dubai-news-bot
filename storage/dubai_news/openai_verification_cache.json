@@ -1402,5 +1402,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "3d92e66ec3e46e173d79065b638d48a8dae27a2e422ce3f3ecae2a4887851d3f": {
+    "saved_at": "2027-01-02T13:11:25.690409+00:00",
+    "result": {
+      "id": "chatcmpl-F1tBDDniuNwFKplphHjtSsjPl9235",
+      "object": "chat.completion",
+      "created": 1798895483,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"GCAA activated operational response plans and procedures.\",\"supported\":true,\"evidence\":[0,1]},{\"claim\":\"The activation is in connection with regional developments.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Precautionary measures include delays, postponements, and rerouting of some flights.\",\"supported\":true,\"evidence\":[1]},{\"claim\":\"Passengers are advised to check flight status with airlines before going to the airport.\",\"supported\":true,\"evidence\":[1,2]},{\"claim\":\"Passengers are advised not to go to the airport without confirmation to avoid congestion.\",\"supported\":true,\"evidence\":[2]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 864,
+        "completion_tokens": 153,
+        "total_tokens": 1017,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
