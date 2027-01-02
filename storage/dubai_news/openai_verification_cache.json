@@ -1363,5 +1363,44 @@
       "service_tier": "default",
       "system_fingerprint": "fp_b313bb00a6"
     }
+  },
+  "4705e48b4e427d655bda906939a8d50a98c3081b8bdb52c438b68efb36de9847": {
+    "saved_at": "2027-01-02T00:58:47.228783+00:00",
+    "result": {
+      "id": "chatcmpl-F1hkCsD6j1kFGH1npOrFH2uDDz0OS",
+      "object": "chat.completion",
+      "created": 1798851524,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"supported\":true,\"reason\":\"All factual claims in the post are directly supported by the source text.\",\"claims\":[{\"claim\":\"С 1 июня 2026 года в Дубае изменится возраст совершеннолетия с 21 лунного года на 18 григорианских.\",\"supported\":true,\"evidence\":[3]},{\"claim\":\"Фонд Awqaf Dubai запустил программу Rushd для подготовки молодых взрослых к управлению финансами и имуществом.\",\"supported\":true,\"evidence\":[0,1,4]},{\"claim\":\"Программа разработана совместно с Университетом Хамдана бин Мохаммеда, Emirates Islamic и Harbor Real Estate.\",\"supported\":true,\"evidence\":[2]},{\"claim\":\"Программа предлагает обучение финансовому планированию, инвестиционные возможности и доступ к недвижимости с особыми условиями.\",\"supported\":true,\"evidence\":[4,8,9,11,12,13,15,16,17,18]},{\"claim\":\"По оценкам фонда, к концу 2027 года изменения затронут около 800 бенефициаров с активами почти в 224 млн дирхамов.\",\"supported\":true,\"evidence\":[5]}]}",
+            "refusal": null,
+            "annotations": []
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1281,
+        "completion_tokens": 255,
+        "total_tokens": 1536,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "service_tier": "default",
+      "system_fingerprint": "fp_b313bb00a6"
+    }
   }
 }
